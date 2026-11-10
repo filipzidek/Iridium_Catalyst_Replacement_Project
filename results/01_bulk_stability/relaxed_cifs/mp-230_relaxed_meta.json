@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-230",
+  "formula": "O16Sb8",
+  "n_atoms": 24,
+  "converged": true,
+  "wall_time_s": 12.571,
+  "energy_total_ev": -145.093843,
+  "energy_per_atom_ev": -6.045577,
+  "max_force_ev_a": 0.038638,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-230_relaxed.cif",
+  "e_hull_ev_per_atom": 0.0104,
+  "e_form_per_atom_ev": -1.8286,
+  "decomposition_products": [
+    "SbO2 (mp-1819-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-766361",
+  "formula": "Nb20O50",
+  "n_atoms": 70,
+  "converged": true,
+  "wall_time_s": 32.141,
+  "energy_total_ev": -626.47273,
+  "energy_per_atom_ev": -8.94961,
+  "max_force_ev_a": 0.047577,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-766361_relaxed.cif",
+  "e_hull_ev_per_atom": 0.01423,
+  "e_form_per_atom_ev": -3.01998,
+  "decomposition_products": [
+    "Nb2O5 (mp-581967-GGA)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

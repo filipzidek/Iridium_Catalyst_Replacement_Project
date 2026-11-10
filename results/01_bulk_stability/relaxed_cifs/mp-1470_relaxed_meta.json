@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-1470",
+  "formula": "Nb24O58",
+  "n_atoms": 82,
+  "converged": true,
+  "wall_time_s": 19.7,
+  "energy_total_ev": -738.29127,
+  "energy_per_atom_ev": -9.003552,
+  "max_force_ev_a": 0.044512,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1470_relaxed.cif",
+  "e_hull_ev_per_atom": 0.00587,
+  "e_form_per_atom_ev": -3.03322,
+  "decomposition_products": [
+    "Nb12O29 (mp-1470-GGA)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}
