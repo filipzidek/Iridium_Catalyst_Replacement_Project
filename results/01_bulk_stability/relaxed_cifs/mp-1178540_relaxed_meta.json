@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-1178540",
+  "formula": "Co8O16",
+  "n_atoms": 24,
+  "converged": true,
+  "wall_time_s": 72.266,
+  "energy_total_ev": -137.629429,
+  "energy_per_atom_ev": -5.73456,
+  "max_force_ev_a": 0.044838,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1178540_relaxed.cif",
+  "e_hull_ev_per_atom": 0.01032,
+  "e_form_per_atom_ev": -1.06211,
+  "decomposition_products": [
+    "CoO2 (mp-1400906-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

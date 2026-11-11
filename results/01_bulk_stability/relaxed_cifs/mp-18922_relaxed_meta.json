@@ -1,0 +1,21 @@
+{
+  "material_id": "mp-18922",
+  "formula": "Mn5O8",
+  "n_atoms": 13,
+  "converged": true,
+  "wall_time_s": 9.523,
+  "energy_total_ev": -96.645462,
+  "energy_per_atom_ev": -7.434266,
+  "max_force_ev_a": 0.048297,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-18922_relaxed.cif",
+  "e_hull_ev_per_atom": 0.03993,
+  "e_form_per_atom_ev": -1.92982,
+  "decomposition_products": [
+    "Mn2O3 (mp-1172875-GGA+U)",
+    "MnO2 (mp-644514-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

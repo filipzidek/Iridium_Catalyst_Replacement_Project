@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Sn4O4
+_chemical_formula_sum              "Sn4 O4"
+_cell_length_a       3.8644062784049655
+_cell_length_b       3.864406278404973
+_cell_length_c       10.322477250953197
+_cell_angle_alpha    89.99999999999999
+_cell_angle_beta     90.00000000000001
+_cell_angle_gamma    90.00852852036128
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sn  Sn1       1.0  0.738032511323243  0.2619674886767576  0.8632230727086634  1.0000
+  Sn  Sn2       1.0  0.261967488676758  0.7380325113232429  0.13677692729133617  1.0000
+  Sn  Sn3       1.0  0.7619674886767582  0.23803251132324263  0.3632230727086636  1.0000
+  Sn  Sn4       1.0  0.23803251132324318  0.7619674886767577  0.6367769272913358  1.0000
+  O   O1        1.0  0.2628286758536529  0.23717132414634792  0.2499999999999997  1.0000
+  O   O2        1.0  0.7371713241463485  0.7628286758536524  0.7499999999999996  1.0000
+  O   O3        1.0  0.2371713241463483  0.26282867585365255  0.7499999999999992  1.0000
+  O   O4        1.0  0.7628286758536528  0.7371713241463481  0.2500000000000002  1.0000

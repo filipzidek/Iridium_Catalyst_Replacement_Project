@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-556754",
+  "formula": "O10Ti6",
+  "n_atoms": 16,
+  "converged": true,
+  "wall_time_s": 23.418,
+  "energy_total_ev": -143.958103,
+  "energy_per_atom_ev": -8.997381,
+  "max_force_ev_a": 0.04062,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-556754_relaxed.cif",
+  "e_hull_ev_per_atom": 0.00866,
+  "e_form_per_atom_ev": -3.37347,
+  "decomposition_products": [
+    "Ti3O5 (mp-8057-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

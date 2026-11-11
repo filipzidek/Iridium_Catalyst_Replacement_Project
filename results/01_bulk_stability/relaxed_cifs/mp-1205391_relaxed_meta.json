@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-1205391",
+  "formula": "O16Sb4Ta4",
+  "n_atoms": 24,
+  "converged": true,
+  "wall_time_s": 33.366,
+  "energy_total_ev": -197.159218,
+  "energy_per_atom_ev": -8.214967,
+  "max_force_ev_a": 0.045291,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1205391_relaxed.cif",
+  "e_hull_ev_per_atom": 0.0,
+  "e_form_per_atom_ev": -2.70834,
+  "decomposition_products": [
+    "TaSbO4 (mp-1205391)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

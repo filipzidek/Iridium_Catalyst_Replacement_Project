@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-766093",
+  "formula": "Ni15O24Ti4",
+  "n_atoms": 43,
+  "converged": true,
+  "wall_time_s": 48.053,
+  "energy_total_ev": -260.397391,
+  "energy_per_atom_ev": -6.055753,
+  "max_force_ev_a": 0.040401,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-766093_relaxed.cif",
+  "e_hull_ev_per_atom": 0.03839,
+  "e_form_per_atom_ev": -1.81315,
+  "decomposition_products": [
+    "Ti4(Ni5O8)3 (mp-766093-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

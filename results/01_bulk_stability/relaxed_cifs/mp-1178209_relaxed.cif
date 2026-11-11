@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Fe2Sb2O8
+_chemical_formula_sum              "Fe2 Sb2 O8"
+_cell_length_a       5.57185
+_cell_length_b       5.71205975
+_cell_length_c       5.5713475500000005
+_cell_angle_alpha    60.81295942
+_cell_angle_beta     90.00005374
+_cell_angle_gamma    90.00003312999999
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.49999799999999994  5.0000000000362085e-06  0.49999799999999994  1.0000
+  Fe  Fe2       1.0  0.999999  1e-06  0.0  1.0000
+  Sb  Sb1       1.0  0.249996  0.4999999999999999  0.5  1.0000
+  Sb  Sb2       1.0  0.750008  0.5  0.0  1.0000
+  O   O1        1.0  0.250014  0.10250800000000004  0.698731  1.0000
+  O   O2        1.0  0.7499849999999999  0.10250799999999997  0.198767  1.0000
+  O   O3        1.0  0.250014  0.8974909999999999  0.30127  1.0000
+  O   O4        1.0  0.7499849999999999  0.8974909999999999  0.801234  1.0000
+  O   O5        1.0  0.0  0.41686299999999993  0.791567  1.0000
+  O   O6        1.0  0.5  0.41685199999999994  0.291573  1.0000
+  O   O7        1.0  0.5  0.583147  0.708428  1.0000
+  O   O8        1.0  0.0  0.583135  0.20843300000000003  1.0000

@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       TiNbO4
+_chemical_formula_sum              "Ti1 Nb1 O4"
+_cell_length_a       4.8036725167208765
+_cell_length_b       4.8036725167208765
+_cell_length_c       2.9887620494165783
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    91.22615686743053
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.49999999999999994  0.5000000000000001  0.49999999999999983  1.0000
+  Nb  Nb1       1.0  0.9999999999999999  2.4922821251510888e-17  7.55317042782333e-18  1.0000
+  O   O1        1.0  0.20808092525071697  0.7919190747492832  0.49999999999999983  1.0000
+  O   O2        1.0  0.7919190747492829  0.20808092525071706  0.49999999999999983  1.0000
+  O   O3        1.0  0.30312502818372705  0.3031250281837273  1.0391444448412627e-19  1.0000
+  O   O4        1.0  0.6968749718162729  0.6968749718162732  0.0  1.0000

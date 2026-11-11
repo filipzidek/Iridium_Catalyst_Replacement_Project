@@ -1,0 +1,21 @@
+{
+  "material_id": "mp-705588",
+  "formula": "Fe16O18",
+  "n_atoms": 34,
+  "converged": true,
+  "wall_time_s": 62.797,
+  "energy_total_ev": -226.057957,
+  "energy_per_atom_ev": -6.648763,
+  "max_force_ev_a": 0.042334,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-705588_relaxed.cif",
+  "e_hull_ev_per_atom": 0.07915,
+  "e_form_per_atom_ev": -1.46872,
+  "decomposition_products": [
+    "FeO (mp-1274279-GGA+U)",
+    "Fe2O3 (mp-19770-r2SCAN)"
+  ],
+  "bulk_pass": false,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

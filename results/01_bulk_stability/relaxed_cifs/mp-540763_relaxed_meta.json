@@ -1,0 +1,21 @@
+{
+  "material_id": "mp-540763",
+  "formula": "Mn8O16Ti4",
+  "n_atoms": 28,
+  "converged": true,
+  "wall_time_s": 23.252,
+  "energy_total_ev": -234.080101,
+  "energy_per_atom_ev": -8.360004,
+  "max_force_ev_a": 0.016997,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-540763_relaxed.cif",
+  "e_hull_ev_per_atom": 0.03507,
+  "e_form_per_atom_ev": -2.65609,
+  "decomposition_products": [
+    "TiMnO3 (mp-19082-r2SCAN)",
+    "MnO (mp-1232659-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

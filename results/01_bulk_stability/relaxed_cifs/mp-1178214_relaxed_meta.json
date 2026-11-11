@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-1178214",
+  "formula": "Fe4O12Sn4",
+  "n_atoms": 20,
+  "converged": true,
+  "wall_time_s": 9.667,
+  "energy_total_ev": -127.556032,
+  "energy_per_atom_ev": -6.377802,
+  "max_force_ev_a": 0.048337,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1178214_relaxed.cif",
+  "e_hull_ev_per_atom": 0.08231,
+  "e_form_per_atom_ev": -1.77651,
+  "decomposition_products": [
+    "FeSnO3 (mp-1178212-r2SCAN)"
+  ],
+  "bulk_pass": false,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

@@ -1,0 +1,22 @@
+{
+  "material_id": "mp-753348",
+  "formula": "Co4Fe2O8",
+  "n_atoms": 14,
+  "converged": true,
+  "wall_time_s": 3.815,
+  "energy_total_ev": -87.449524,
+  "energy_per_atom_ev": -6.246395,
+  "max_force_ev_a": 0.028815,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-753348_relaxed.cif",
+  "e_hull_ev_per_atom": 0.08281,
+  "e_form_per_atom_ev": -1.35372,
+  "decomposition_products": [
+    "Fe2O3 (mp-19770-r2SCAN)",
+    "CoO (mp-22408-r2SCAN)",
+    "Co3O4 (mp-1271793-GGA+U)"
+  ],
+  "bulk_pass": false,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Mn2Sn2O6
+_chemical_formula_sum              "Mn2 Sn2 O6"
+_cell_length_a       5.45773923
+_cell_length_b       5.71570121
+_cell_length_c       5.45904291
+_cell_angle_alpha    89.99914042
+_cell_angle_beta     59.99152320000001
+_cell_angle_gamma    61.49001909
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.271848  0.5921919999999999  0.864082  1.0000
+  Mn  Mn2       1.0  0.27229999999999993  0.09152299999999998  0.363842  1.0000
+  Sn  Sn1       1.0  0.7045600000000002  0.44304599999999994  0.147726  1.0000
+  Sn  Sn2       1.0  0.7044439999999998  0.943128  0.647784  1.0000
+  O   O1        1.0  0.19768599999999995  0.23840199999999995  0.7711729999999999  1.0000
+  O   O2        1.0  0.532906  0.238089  0.031182999999999995  1.0000
+  O   O3        1.0  0.7929350000000001  0.23842  0.435935  1.0000
+  O   O4        1.0  0.1976260000000003  0.7384959999999999  0.531082  1.0000
+  O   O5        1.0  0.5329219999999998  0.738191  0.935946  1.0000
+  O   O6        1.0  0.7927740000000001  0.738515  0.271247  1.0000

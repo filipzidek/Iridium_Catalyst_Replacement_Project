@@ -1,0 +1,27 @@
+data_image0
+_chemical_formula_structural       NiO
+_chemical_formula_sum              "Ni1 O1"
+_cell_length_a       2.9794044869814873
+_cell_length_b       2.9794035408938706
+_cell_length_c       2.9794037645612708
+_cell_angle_alpha    59.99999761832362
+_cell_angle_beta     60.000008113307835
+_cell_angle_gamma    60.000000079154724
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  2.8355037841940183e-16  2.506505030500668e-16  1.538993904227991e-07  1.0000
+  O   O1        1.0  0.4999999999999999  0.4999999999999997  0.5000008461006094  1.0000

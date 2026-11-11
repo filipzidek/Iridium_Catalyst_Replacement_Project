@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-547094",
+  "formula": "O8Ru2",
+  "n_atoms": 10,
+  "converged": true,
+  "wall_time_s": 118.694,
+  "energy_total_ev": -64.568629,
+  "energy_per_atom_ev": -6.456863,
+  "max_force_ev_a": 0.031878,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-547094_relaxed.cif",
+  "e_hull_ev_per_atom": 0.0,
+  "e_form_per_atom_ev": -1.19321,
+  "decomposition_products": [
+    "RuO4 (mp-547094)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

@@ -1,0 +1,21 @@
+{
+  "material_id": "mp-1306705",
+  "formula": "Mn4O16Ta4",
+  "n_atoms": 24,
+  "converged": true,
+  "wall_time_s": 11.503,
+  "energy_total_ev": -212.238655,
+  "energy_per_atom_ev": -8.843277,
+  "max_force_ev_a": 0.036396,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1306705_relaxed.cif",
+  "e_hull_ev_per_atom": 0.01548,
+  "e_form_per_atom_ev": -2.77581,
+  "decomposition_products": [
+    "Mn2O3 (mp-1172875-GGA+U)",
+    "Ta2O5 (mp-10390-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

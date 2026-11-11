@@ -1,0 +1,21 @@
+{
+  "material_id": "mp-769418",
+  "formula": "Fe16O42Ti12",
+  "n_atoms": 70,
+  "converged": true,
+  "wall_time_s": 137.554,
+  "energy_total_ev": -550.922353,
+  "energy_per_atom_ev": -7.870319,
+  "max_force_ev_a": 0.019335,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-769418_relaxed.cif",
+  "e_hull_ev_per_atom": 0.04374,
+  "e_form_per_atom_ev": -2.53988,
+  "decomposition_products": [
+    "TiFeO3 (mp-1277107-GGA+U)",
+    "Fe2O3 (mp-19770-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

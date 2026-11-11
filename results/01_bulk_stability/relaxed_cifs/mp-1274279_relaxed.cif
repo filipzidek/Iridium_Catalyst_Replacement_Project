@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Fe4O4
+_chemical_formula_sum              "Fe4 O4"
+_cell_length_a       3.1042238728848064
+_cell_length_b       5.384599780865929
+_cell_length_c       5.444089564718211
+_cell_angle_alpha    110.53372996515695
+_cell_angle_beta     90.99459088704226
+_cell_angle_gamma    90.02724049053826
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.500000034743004  9.634914202290054e-09  0.4999999889298726  1.0000
+  Fe  Fe2       1.0  5.548606793190875e-08  0.49999996060867  0.49999994910045586  1.0000
+  Fe  Fe3       1.0  0.9999999744506113  8.589828033723256e-09  6.5759144178675384e-09  1.0000
+  Fe  Fe4       1.0  0.500000588459932  0.4999999146370581  0.9999999360987776  1.0000
+  O   O1        1.0  0.9656141001637769  0.25091922241766523  0.7418052448570251  1.0000
+  O   O2        1.0  0.4656338838953853  0.2509145973734346  0.2418050910005581  1.0000
+  O   O3        1.0  0.03438585149792955  0.7490808422492122  0.2581948130237742  1.0000
+  O   O4        1.0  0.5343655113032928  0.7490854444892178  0.7581949704136237  1.0000

@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-31517",
+  "formula": "Co4O24Ta8",
+  "n_atoms": 36,
+  "converged": true,
+  "wall_time_s": 20.356,
+  "energy_total_ev": -323.323049,
+  "energy_per_atom_ev": -8.981196,
+  "max_force_ev_a": 0.046477,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-31517_relaxed.cif",
+  "e_hull_ev_per_atom": 0.01606,
+  "e_form_per_atom_ev": -2.89286,
+  "decomposition_products": [
+    "Ta2CoO6 (mp-31517-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

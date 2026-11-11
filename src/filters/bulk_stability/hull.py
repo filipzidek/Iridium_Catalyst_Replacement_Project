@@ -17,6 +17,45 @@ from pymatgen.core import Structure
 from pymatgen.entries.computed_entries import ComputedStructureEntry
 
 
+def build_candidate_parameters(structure: Structure, compat: MaterialsProject2020Compatibility) -> dict:
+    """Automatically constructs the expected calculation parameters for an arbitrary
+    crystal structure (including AI-generated crystals) so that pymatgen's
+    MaterialsProject2020Compatibility scheme applies all appropriate anion, oxide,
+    and Hubbard U mixing corrections without rejection.
+
+    Args:
+        structure: pymatgen Structure object.
+        compat: Initialized MaterialsProject2020Compatibility instance.
+
+    Returns:
+        Parameter dictionary matching Materials Project calculation conventions.
+    """
+    comp = structure.composition
+    sorted_elements = sorted((el for el in comp.elements if comp[el] > 0), key=lambda el: el.X)
+    most_electroneg = sorted_elements[-1].symbol if sorted_elements else "O"
+
+    # Query Materials Project canonical Hubbard U settings for the most electronegative anion
+    u_settings = compat.u_settings.get(most_electroneg, {})
+
+    active_hubbards = {}
+    for el in comp.elements:
+        if el.symbol in u_settings:
+            active_hubbards[el.symbol] = u_settings[el.symbol]
+
+    is_hubbard = bool(active_hubbards)
+    run_type = "GGA+U" if is_hubbard else "GGA"
+
+    return {
+        "run_type": run_type,
+        "is_hubbard": is_hubbard,
+        "hubbards": active_hubbards,
+        "potcar_spec": [
+            {"titel": f"PAW_PBE {el.symbol}", "hash": None}
+            for el in comp.elements
+        ],
+    }
+
+
 def evaluate_bulk_stability(
     meta_json_path: str,
     refs_cache_path: str = "data/mp_cache",
@@ -65,14 +104,6 @@ def evaluate_bulk_stability(
     struct = Structure.from_file(relaxed_cif)
     comp = struct.composition 
     candidate_elements = {el.symbol for el in comp.elements}
-    mock_parameters = {
-        "run_type": "GGA",  # Standard PBE functional
-        "is_hubbard": False,  # Non-Hubbard (or standard GGA)
-        "potcar_spec": [
-            {"titel": f"PAW_PBE {el.symbol}", "hash": None}
-            for el in struct.composition.elements
-        ],
-    }
 
     print(f"--- Evaluating Bulk Stability: {meta_data.get('material_id')} ---")
     print(
@@ -128,22 +159,29 @@ def evaluate_bulk_stability(
         f"Identified {len(competing_entries)} relevant competing phases in this chemical space."
     )
 
-    # 5. Create for the candidate and construct the Convex Hull
+    # 5. Create candidate entry and apply Materials Project compatibility corrections
+    compat = MaterialsProject2020Compatibility(check_potcar=False)
+    candidate_parameters = build_candidate_parameters(struct, compat)
 
     raw_candidate = ComputedStructureEntry(
         structure=struct,
         energy=meta_data["energy_total_ev"],
-        parameters=mock_parameters,
+        parameters=candidate_parameters,
         entry_id=meta_data.get("material_id", "candidate"),
     )
-    # Use check_potcar=False because ML potential energies lack VASP POTCAR files
-    compat = MaterialsProject2020Compatibility(check_potcar=False)
+
     candidate_entry = compat.process_entry(raw_candidate)
     if candidate_entry is None:
         print(
             f"Warning: Candidate entry {raw_candidate.entry_id} was filtered out by compatibility scheme."
         )
         candidate_entry = raw_candidate
+    else:
+        applied_corrections = [
+            f"{adj.name}: {adj.value:.3f} eV" for adj in candidate_entry.energy_adjustments
+        ]
+        if applied_corrections:
+            print(f"Applied MP2020 corrections ({len(applied_corrections)}): {', '.join(applied_corrections)}")
 
     # Construct PhaseDiagram combining competing references and the candidate
     pd = PhaseDiagram(competing_entries + [candidate_entry])

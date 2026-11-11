@@ -1,0 +1,21 @@
+{
+  "material_id": "mp-1276507",
+  "formula": "Co8Nb4O18",
+  "n_atoms": 30,
+  "converged": true,
+  "wall_time_s": 7.045,
+  "energy_total_ev": -223.454166,
+  "energy_per_atom_ev": -7.448472,
+  "max_force_ev_a": 0.049324,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1276507_relaxed.cif",
+  "e_hull_ev_per_atom": 0.03022,
+  "e_form_per_atom_ev": -2.07961,
+  "decomposition_products": [
+    "Nb2CoO6 (mp-504552-r2SCAN)",
+    "CoO (mp-22408-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

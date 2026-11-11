@@ -1,0 +1,21 @@
+{
+  "material_id": "mp-684679",
+  "formula": "O26Sb12",
+  "n_atoms": 38,
+  "converged": true,
+  "wall_time_s": 59.874,
+  "energy_total_ev": -227.684467,
+  "energy_per_atom_ev": -5.991696,
+  "max_force_ev_a": 0.044978,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-684679_relaxed.cif",
+  "e_hull_ev_per_atom": 0.03308,
+  "e_form_per_atom_ev": -1.77241,
+  "decomposition_products": [
+    "Sb2O5 (mp-1705-r2SCAN)",
+    "SbO2 (mp-1819-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

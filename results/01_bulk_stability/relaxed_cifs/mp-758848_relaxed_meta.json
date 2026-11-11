@@ -1,0 +1,22 @@
+{
+  "material_id": "mp-758848",
+  "formula": "NbO12Ti5",
+  "n_atoms": 18,
+  "converged": true,
+  "wall_time_s": 15.664,
+  "energy_total_ev": -161.62337,
+  "energy_per_atom_ev": -8.979076,
+  "max_force_ev_a": 0.042359,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-758848_relaxed.cif",
+  "e_hull_ev_per_atom": 0.02616,
+  "e_form_per_atom_ev": -3.38406,
+  "decomposition_products": [
+    "TiO2 (mp-390-r2SCAN)",
+    "TiNb3O6 (mp-29699-r2SCAN)",
+    "Nb12O29 (mp-1470-GGA)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

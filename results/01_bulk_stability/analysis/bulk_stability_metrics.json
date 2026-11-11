@@ -1,0 +1,386 @@
+{
+  "overall": {
+    "count": 379,
+    "mae": 0.02592187477127805,
+    "mean_error": 0.023831175819674724,
+    "rmse": 0.03999680595231438,
+    "median_abs_error": 0.016740009666651987,
+    "p90_abs_error": 0.06087,
+    "max_abs_error": 0.2539902457238097,
+    "min_abs_error": 0.0,
+    "avg_calc_e_hull": 0.04246382585751979,
+    "avg_mp_e_hull": 0.018632650037845064,
+    "median_mp_e_hull": 0.014706598571429197,
+    "std_mp_e_hull": 0.016629779611466874,
+    "mp_ground_state_count": 84,
+    "mp_ground_state_pct": 22.163588390501317,
+    "avg_n_atoms": 27.23746701846966,
+    "avg_wall_time_s": 29.913918205804748
+  },
+  "passes": {
+    "count": 245,
+    "mae": 0.013135689816845555,
+    "mean_error": 0.009901506540691836,
+    "rmse": 0.016821793713304414,
+    "median_abs_error": 0.01075,
+    "p90_abs_error": 0.02757,
+    "max_abs_error": 0.04801281658824763,
+    "min_abs_error": 0.0,
+    "avg_calc_e_hull": 0.02433730612244898,
+    "avg_mp_e_hull": 0.014435799581757145,
+    "median_mp_e_hull": 0.011319550408163792,
+    "std_mp_e_hull": 0.01440746636439351,
+    "mp_ground_state_count": 60,
+    "mp_ground_state_pct": 24.489795918367346,
+    "avg_n_atoms": 28.946938775510205,
+    "avg_wall_time_s": 31.97105714285714
+  },
+  "fails": {
+    "count": 134,
+    "mae": 0.04929960099393448,
+    "mean_error": 0.04929960099393448,
+    "rmse": 0.06330304030130807,
+    "median_abs_error": 0.0426139016071423,
+    "p90_abs_error": 0.08935,
+    "max_abs_error": 0.2539902457238097,
+    "min_abs_error": 0.0027443001388890373,
+    "avg_calc_e_hull": 0.07560559701492538,
+    "avg_mp_e_hull": 0.02630599602099089,
+    "median_mp_e_hull": 0.03066033178571459,
+    "std_mp_e_hull": 0.017651501572125014,
+    "mp_ground_state_count": 24,
+    "mp_ground_state_pct": 17.91044776119403,
+    "avg_n_atoms": 24.111940298507463,
+    "avg_wall_time_s": 26.15273134328358
+  },
+  "threshold_sensitivity": [
+    {
+      "threshold_ev_per_atom": 0.03,
+      "passed_count": 152,
+      "failed_count": 227,
+      "pass_rate_pct": 40.11
+    },
+    {
+      "threshold_ev_per_atom": 0.04,
+      "passed_count": 202,
+      "failed_count": 177,
+      "pass_rate_pct": 53.3
+    },
+    {
+      "threshold_ev_per_atom": 0.05,
+      "passed_count": 245,
+      "failed_count": 134,
+      "pass_rate_pct": 64.64
+    },
+    {
+      "threshold_ev_per_atom": 0.06,
+      "passed_count": 281,
+      "failed_count": 98,
+      "pass_rate_pct": 74.14
+    },
+    {
+      "threshold_ev_per_atom": 0.07,
+      "passed_count": 313,
+      "failed_count": 66,
+      "pass_rate_pct": 82.59
+    },
+    {
+      "threshold_ev_per_atom": 0.08,
+      "passed_count": 346,
+      "failed_count": 33,
+      "pass_rate_pct": 91.29
+    },
+    {
+      "threshold_ev_per_atom": 0.09,
+      "passed_count": 366,
+      "failed_count": 13,
+      "pass_rate_pct": 96.57
+    },
+    {
+      "threshold_ev_per_atom": 0.1,
+      "passed_count": 366,
+      "failed_count": 13,
+      "pass_rate_pct": 96.57
+    },
+    {
+      "threshold_ev_per_atom": 0.12,
+      "passed_count": 371,
+      "failed_count": 8,
+      "pass_rate_pct": 97.89
+    },
+    {
+      "threshold_ev_per_atom": 0.15,
+      "passed_count": 374,
+      "failed_count": 5,
+      "pass_rate_pct": 98.68
+    }
+  ],
+  "elements": [
+    {
+      "element": "O",
+      "total_materials": 379,
+      "passed": 245,
+      "failed": 134,
+      "pass_rate_pct": 64.64,
+      "mae_ev_per_atom": 0.0259,
+      "bias_ev_per_atom": 0.0238,
+      "rmse_ev_per_atom": 0.04,
+      "avg_mp_e_hull": 0.0186,
+      "avg_calc_e_hull": 0.0425
+    },
+    {
+      "element": "Ti",
+      "total_materials": 119,
+      "passed": 80,
+      "failed": 39,
+      "pass_rate_pct": 67.23,
+      "mae_ev_per_atom": 0.025,
+      "bias_ev_per_atom": 0.0221,
+      "rmse_ev_per_atom": 0.0394,
+      "avg_mp_e_hull": 0.0215,
+      "avg_calc_e_hull": 0.0436
+    },
+    {
+      "element": "Fe",
+      "total_materials": 100,
+      "passed": 54,
+      "failed": 46,
+      "pass_rate_pct": 54.0,
+      "mae_ev_per_atom": 0.0271,
+      "bias_ev_per_atom": 0.026,
+      "rmse_ev_per_atom": 0.0355,
+      "avg_mp_e_hull": 0.0248,
+      "avg_calc_e_hull": 0.0507
+    },
+    {
+      "element": "Mn",
+      "total_materials": 85,
+      "passed": 52,
+      "failed": 33,
+      "pass_rate_pct": 61.18,
+      "mae_ev_per_atom": 0.0252,
+      "bias_ev_per_atom": 0.0244,
+      "rmse_ev_per_atom": 0.0337,
+      "avg_mp_e_hull": 0.019,
+      "avg_calc_e_hull": 0.0434
+    },
+    {
+      "element": "Co",
+      "total_materials": 76,
+      "passed": 37,
+      "failed": 39,
+      "pass_rate_pct": 48.68,
+      "mae_ev_per_atom": 0.0354,
+      "bias_ev_per_atom": 0.0343,
+      "rmse_ev_per_atom": 0.0472,
+      "avg_mp_e_hull": 0.0177,
+      "avg_calc_e_hull": 0.052
+    },
+    {
+      "element": "Nb",
+      "total_materials": 69,
+      "passed": 62,
+      "failed": 7,
+      "pass_rate_pct": 89.86,
+      "mae_ev_per_atom": 0.0126,
+      "bias_ev_per_atom": 0.0072,
+      "rmse_ev_per_atom": 0.0154,
+      "avg_mp_e_hull": 0.0178,
+      "avg_calc_e_hull": 0.025
+    },
+    {
+      "element": "Ta",
+      "total_materials": 53,
+      "passed": 50,
+      "failed": 3,
+      "pass_rate_pct": 94.34,
+      "mae_ev_per_atom": 0.0146,
+      "bias_ev_per_atom": 0.0102,
+      "rmse_ev_per_atom": 0.0373,
+      "avg_mp_e_hull": 0.0173,
+      "avg_calc_e_hull": 0.0275
+    },
+    {
+      "element": "Sb",
+      "total_materials": 50,
+      "passed": 36,
+      "failed": 14,
+      "pass_rate_pct": 72.0,
+      "mae_ev_per_atom": 0.0174,
+      "bias_ev_per_atom": 0.0156,
+      "rmse_ev_per_atom": 0.0258,
+      "avg_mp_e_hull": 0.014,
+      "avg_calc_e_hull": 0.0297
+    },
+    {
+      "element": "Ni",
+      "total_materials": 40,
+      "passed": 22,
+      "failed": 18,
+      "pass_rate_pct": 55.0,
+      "mae_ev_per_atom": 0.032,
+      "bias_ev_per_atom": 0.0313,
+      "rmse_ev_per_atom": 0.0415,
+      "avg_mp_e_hull": 0.0179,
+      "avg_calc_e_hull": 0.0492
+    },
+    {
+      "element": "Sn",
+      "total_materials": 31,
+      "passed": 23,
+      "failed": 8,
+      "pass_rate_pct": 74.19,
+      "mae_ev_per_atom": 0.0228,
+      "bias_ev_per_atom": 0.0227,
+      "rmse_ev_per_atom": 0.035,
+      "avg_mp_e_hull": 0.0153,
+      "avg_calc_e_hull": 0.0381
+    },
+    {
+      "element": "Ru",
+      "total_materials": 5,
+      "passed": 3,
+      "failed": 2,
+      "pass_rate_pct": 60.0,
+      "mae_ev_per_atom": 0.0377,
+      "bias_ev_per_atom": 0.0376,
+      "rmse_ev_per_atom": 0.0624,
+      "avg_mp_e_hull": 0.0095,
+      "avg_calc_e_hull": 0.0472
+    },
+    {
+      "element": "Ir",
+      "total_materials": 2,
+      "passed": 2,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "mae_ev_per_atom": 0.0025,
+      "bias_ev_per_atom": 0.0025,
+      "rmse_ev_per_atom": 0.0035,
+      "avg_mp_e_hull": 0.0,
+      "avg_calc_e_hull": 0.0025
+    }
+  ],
+  "chemical_families": [
+    {
+      "family": "Iron-containing (Fe)",
+      "count": 100,
+      "passed": 54,
+      "failed": 46,
+      "pass_rate_pct": 54.0,
+      "mae": 0.0271,
+      "bias": 0.026,
+      "avg_mp_hull": 0.0248
+    },
+    {
+      "family": "Iron-free",
+      "count": 279,
+      "passed": 191,
+      "failed": 88,
+      "pass_rate_pct": 68.46,
+      "mae": 0.0255,
+      "bias": 0.0231,
+      "avg_mp_hull": 0.0164
+    },
+    {
+      "family": "Manganese-containing (Mn)",
+      "count": 85,
+      "passed": 52,
+      "failed": 33,
+      "pass_rate_pct": 61.18,
+      "mae": 0.0252,
+      "bias": 0.0244,
+      "avg_mp_hull": 0.019
+    },
+    {
+      "family": "Cobalt-containing (Co)",
+      "count": 76,
+      "passed": 37,
+      "failed": 39,
+      "pass_rate_pct": 48.68,
+      "mae": 0.0354,
+      "bias": 0.0343,
+      "avg_mp_hull": 0.0177
+    },
+    {
+      "family": "Nickel-containing (Ni)",
+      "count": 40,
+      "passed": 22,
+      "failed": 18,
+      "pass_rate_pct": 55.0,
+      "mae": 0.032,
+      "bias": 0.0313,
+      "avg_mp_hull": 0.0179
+    },
+    {
+      "family": "3d Transition Metal Oxides (Fe, Mn, Co, Ni)",
+      "count": 249,
+      "passed": 142,
+      "failed": 107,
+      "pass_rate_pct": 57.03,
+      "mae": 0.0286,
+      "bias": 0.0277,
+      "avg_mp_hull": 0.0201
+    },
+    {
+      "family": "4d/5d & Early TM Oxides (Ti, Nb, Ta, Zr, Ru, Ir) - No Fe/Mn/Co/Ni",
+      "count": 130,
+      "passed": 103,
+      "failed": 27,
+      "pass_rate_pct": 79.23,
+      "mae": 0.0208,
+      "bias": 0.0164,
+      "avg_mp_hull": 0.0158
+    },
+    {
+      "family": "Post-transition Oxides (Sn, Sb)",
+      "count": 81,
+      "passed": 59,
+      "failed": 22,
+      "pass_rate_pct": 72.84,
+      "mae": 0.0195,
+      "bias": 0.0183,
+      "avg_mp_hull": 0.0145
+    },
+    {
+      "family": "Ir or Ru Benchmark Oxides",
+      "count": 7,
+      "passed": 5,
+      "failed": 2,
+      "pass_rate_pct": 71.43,
+      "mae": 0.0276,
+      "bias": 0.0276,
+      "avg_mp_hull": 0.0068
+    },
+    {
+      "family": "Ternary Oxides (3 elements)",
+      "count": 219,
+      "passed": 144,
+      "failed": 75,
+      "pass_rate_pct": 65.75,
+      "mae": 0.0228,
+      "bias": 0.0211,
+      "avg_mp_hull": 0.0204
+    },
+    {
+      "family": "Quaternary Oxides (4 elements)",
+      "count": 16,
+      "passed": 16,
+      "failed": 0,
+      "pass_rate_pct": 100.0,
+      "mae": 0.0125,
+      "bias": 0.007,
+      "avg_mp_hull": 0.0171
+    },
+    {
+      "family": "Binary Oxides (2 elements)",
+      "count": 144,
+      "passed": 85,
+      "failed": 59,
+      "pass_rate_pct": 59.03,
+      "mae": 0.0322,
+      "bias": 0.0299,
+      "avg_mp_hull": 0.0161
+    }
+  ]
+}

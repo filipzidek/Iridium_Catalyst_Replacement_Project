@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-31908",
+  "formula": "Mn6Nb12O22",
+  "n_atoms": 40,
+  "converged": true,
+  "wall_time_s": 24.042,
+  "energy_total_ev": -357.658806,
+  "energy_per_atom_ev": -8.94147,
+  "max_force_ev_a": 0.035615,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-31908_relaxed.cif",
+  "e_hull_ev_per_atom": 0.00732,
+  "e_form_per_atom_ev": -2.44345,
+  "decomposition_products": [
+    "Mn3Nb6O11 (mp-31908-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

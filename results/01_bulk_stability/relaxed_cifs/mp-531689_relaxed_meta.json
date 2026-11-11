@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-531689",
+  "formula": "Ni12O36Ti12",
+  "n_atoms": 60,
+  "converged": true,
+  "wall_time_s": 90.971,
+  "energy_total_ev": -440.383147,
+  "energy_per_atom_ev": -7.339719,
+  "max_force_ev_a": 0.04626,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-531689_relaxed.cif",
+  "e_hull_ev_per_atom": 0.0405,
+  "e_form_per_atom_ev": -2.55622,
+  "decomposition_products": [
+    "TiNiO3 (mp-18732-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

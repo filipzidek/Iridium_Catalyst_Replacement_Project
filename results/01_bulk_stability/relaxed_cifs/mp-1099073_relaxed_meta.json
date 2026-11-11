@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-1099073",
+  "formula": "NbO32Ti15",
+  "n_atoms": 48,
+  "converged": true,
+  "wall_time_s": 7.507,
+  "energy_total_ev": -431.546689,
+  "energy_per_atom_ev": -8.990556,
+  "max_force_ev_a": 0.042685,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1099073_relaxed.cif",
+  "e_hull_ev_per_atom": 0.0,
+  "e_form_per_atom_ev": -3.47213,
+  "decomposition_products": [
+    "Ti15NbO32 (mp-1099073)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-754769",
+  "formula": "O16Ti8",
+  "n_atoms": 24,
+  "converged": true,
+  "wall_time_s": 42.7,
+  "energy_total_ev": -213.980114,
+  "energy_per_atom_ev": -8.915838,
+  "max_force_ev_a": 0.014375,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-754769_relaxed.cif",
+  "e_hull_ev_per_atom": 0.06469,
+  "e_form_per_atom_ev": -3.44337,
+  "decomposition_products": [
+    "TiO2 (mp-390-r2SCAN)"
+  ],
+  "bulk_pass": false,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Mn2CoO6
+_chemical_formula_sum              "Mn2 Co1 O6"
+_cell_length_a       6.524260162624805
+_cell_length_b       6.524260162624801
+_cell_length_c       5.859645392665094
+_cell_angle_alpha    76.09181953026875
+_cell_angle_beta     76.09181953026872
+_cell_angle_gamma    25.662103650476226
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.6659394322838578  0.6659394322838581  0.16949663141032537  1.0000
+  Mn  Mn2       1.0  0.33406056771614223  0.3340605677161419  0.8305033685896749  1.0000
+  Co  Co1       1.0  1.7016841861690788e-17  0.0  0.5  1.0000
+  O   O1        1.0  0.15294181178515115  0.15294181178515098  0.39321376305824524  1.0000
+  O   O2        1.0  0.4902165808345455  0.49021658083454533  0.7142759914878807  1.0000
+  O   O3        1.0  0.8231607369597961  0.8231607369597966  0.055016795256596626  1.0000
+  O   O4        1.0  0.5097834191654551  0.5097834191654543  0.28572400851211915  1.0000
+  O   O5        1.0  0.8470581882148487  0.8470581882148491  0.6067862369417548  1.0000
+  O   O6        1.0  0.1768392630402038  0.17683926304020361  0.9449832047434036  1.0000

@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       TaTiO4
+_chemical_formula_sum              "Ta1 Ti1 O4"
+_cell_length_a       4.768016443289487
+_cell_length_b       4.768016443289494
+_cell_length_c       3.025729243726994
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.84300124382568
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  3.5975579086849126e-16  6.091350851872864e-16  0.0  1.0000
+  Ti  Ti1       1.0  0.5000000000000002  0.5000000000000004  0.49999999999999994  1.0000
+  O   O1        1.0  0.20021923816178616  0.7997807618382144  0.5  1.0000
+  O   O2        1.0  0.7997807618382144  0.2002192381617869  0.4999999999999999  1.0000
+  O   O3        1.0  0.29829310021540717  0.29829310021540734  5.674112752184747e-17  1.0000
+  O   O4        1.0  0.7017068997845932  0.7017068997845933  2.564652804095719e-17  1.0000

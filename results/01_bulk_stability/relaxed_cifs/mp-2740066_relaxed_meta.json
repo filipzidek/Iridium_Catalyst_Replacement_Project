@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-2740066",
+  "formula": "Co23O32",
+  "n_atoms": 55,
+  "converged": true,
+  "wall_time_s": 69.646,
+  "energy_total_ev": -328.840363,
+  "energy_per_atom_ev": -5.978916,
+  "max_force_ev_a": 0.046945,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-2740066_relaxed.cif",
+  "e_hull_ev_per_atom": 0.07118,
+  "e_form_per_atom_ev": -1.20173,
+  "decomposition_products": [
+    "Co23O32 (mp-705564-GGA+U)"
+  ],
+  "bulk_pass": false,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

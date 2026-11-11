@@ -1,0 +1,21 @@
+{
+  "material_id": "mp-28231",
+  "formula": "Fe2O10Ti4",
+  "n_atoms": 16,
+  "converged": true,
+  "wall_time_s": 14.946,
+  "energy_total_ev": -134.502446,
+  "energy_per_atom_ev": -8.406403,
+  "max_force_ev_a": 0.023964,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-28231_relaxed.cif",
+  "e_hull_ev_per_atom": 0.02891,
+  "e_form_per_atom_ev": -2.99268,
+  "decomposition_products": [
+    "TiFeO3 (mp-1277107-GGA+U)",
+    "TiO2 (mp-390-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

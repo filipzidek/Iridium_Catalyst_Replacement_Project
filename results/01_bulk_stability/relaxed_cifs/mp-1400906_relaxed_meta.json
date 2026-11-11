@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-1400906",
+  "formula": "Co4O8",
+  "n_atoms": 12,
+  "converged": true,
+  "wall_time_s": 5.311,
+  "energy_total_ev": -68.100106,
+  "energy_per_atom_ev": -5.675009,
+  "max_force_ev_a": 0.036876,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1400906_relaxed.cif",
+  "e_hull_ev_per_atom": 0.06987,
+  "e_form_per_atom_ev": -1.00256,
+  "decomposition_products": [
+    "CoO2 (mp-1400906-r2SCAN)"
+  ],
+  "bulk_pass": false,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

@@ -1,0 +1,21 @@
+{
+  "material_id": "mp-754642",
+  "formula": "Fe2Mn4O8",
+  "n_atoms": 14,
+  "converged": true,
+  "wall_time_s": 15.595,
+  "energy_total_ev": -102.237005,
+  "energy_per_atom_ev": -7.302643,
+  "max_force_ev_a": 0.017645,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-754642_relaxed.cif",
+  "e_hull_ev_per_atom": 0.10432,
+  "e_form_per_atom_ev": -1.83894,
+  "decomposition_products": [
+    "Mn3O4 (mp-18759-r2SCAN)",
+    "Mn(FeO2)2 (mp-18750-r2SCAN)"
+  ],
+  "bulk_pass": false,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

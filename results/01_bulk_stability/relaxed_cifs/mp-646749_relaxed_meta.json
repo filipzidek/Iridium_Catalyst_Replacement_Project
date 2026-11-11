@@ -1,0 +1,21 @@
+{
+  "material_id": "mp-646749",
+  "formula": "Nb8Ni16O36",
+  "n_atoms": 60,
+  "converged": true,
+  "wall_time_s": 110.008,
+  "energy_total_ev": -409.176447,
+  "energy_per_atom_ev": -6.819607,
+  "max_force_ev_a": 0.033426,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-646749_relaxed.cif",
+  "e_hull_ev_per_atom": 0.03038,
+  "e_form_per_atom_ev": -2.05242,
+  "decomposition_products": [
+    "Nb2NiO6 (mp-22198-r2SCAN)",
+    "NiO (mp-19009-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

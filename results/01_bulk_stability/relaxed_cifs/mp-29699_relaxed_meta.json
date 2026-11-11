@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-29699",
+  "formula": "Nb6O12Ti2",
+  "n_atoms": 20,
+  "converged": true,
+  "wall_time_s": 9.969,
+  "energy_total_ev": -185.139166,
+  "energy_per_atom_ev": -9.256958,
+  "max_force_ev_a": 0.047025,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-29699_relaxed.cif",
+  "e_hull_ev_per_atom": 0.0231,
+  "e_form_per_atom_ev": -2.88044,
+  "decomposition_products": [
+    "TiNb3O6 (mp-29699-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

@@ -1,0 +1,20 @@
+{
+  "material_id": "mp-33009",
+  "formula": "Mn2O4",
+  "n_atoms": 6,
+  "converged": true,
+  "wall_time_s": 4.352,
+  "energy_total_ev": -42.539916,
+  "energy_per_atom_ev": -7.089986,
+  "max_force_ev_a": 0.043639,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-33009_relaxed.cif",
+  "e_hull_ev_per_atom": 0.07119,
+  "e_form_per_atom_ev": -1.75134,
+  "decomposition_products": [
+    "MnO2 (mp-644514-r2SCAN)"
+  ],
+  "bulk_pass": false,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

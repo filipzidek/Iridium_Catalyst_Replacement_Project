@@ -1,0 +1,21 @@
+{
+  "material_id": "mp-757698",
+  "formula": "FeMn23O32",
+  "n_atoms": 56,
+  "converged": true,
+  "wall_time_s": 43.719,
+  "energy_total_ev": -427.193305,
+  "energy_per_atom_ev": -7.628452,
+  "max_force_ev_a": 0.034504,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-757698_relaxed.cif",
+  "e_hull_ev_per_atom": 0.03226,
+  "e_form_per_atom_ev": -2.00475,
+  "decomposition_products": [
+    "Mn3O4 (mp-18759-r2SCAN)",
+    "Mn(FeO2)2 (mp-18750-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

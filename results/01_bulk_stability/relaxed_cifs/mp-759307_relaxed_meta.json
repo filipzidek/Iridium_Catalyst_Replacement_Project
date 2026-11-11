@@ -1,0 +1,21 @@
+{
+  "material_id": "mp-759307",
+  "formula": "Nb12O42Ti6",
+  "n_atoms": 60,
+  "converged": true,
+  "wall_time_s": 151.098,
+  "energy_total_ev": -537.416488,
+  "energy_per_atom_ev": -8.956941,
+  "max_force_ev_a": 0.024774,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-759307_relaxed.cif",
+  "e_hull_ev_per_atom": 0.0119,
+  "e_form_per_atom_ev": -3.16446,
+  "decomposition_products": [
+    "TiO2 (mp-390-r2SCAN)",
+    "Nb2O5 (mp-581967-GGA)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}

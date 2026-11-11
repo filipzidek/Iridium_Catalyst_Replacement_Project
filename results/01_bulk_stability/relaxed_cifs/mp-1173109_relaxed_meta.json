@@ -1,0 +1,21 @@
+{
+  "material_id": "mp-1173109",
+  "formula": "O4TaTi",
+  "n_atoms": 6,
+  "converged": true,
+  "wall_time_s": 4.493,
+  "energy_total_ev": -56.657208,
+  "energy_per_atom_ev": -9.442868,
+  "max_force_ev_a": 0.038742,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1173109_relaxed.cif",
+  "e_hull_ev_per_atom": 0.0201,
+  "e_form_per_atom_ev": -3.30849,
+  "decomposition_products": [
+    "Ti2O3 (mp-458-r2SCAN)",
+    "Ta2O5 (mp-10390-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.05
+}
