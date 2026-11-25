@@ -1,0 +1,44 @@
+{
+  "material_id": "mp-1219481",
+  "formula": "O13Sb6",
+  "chemsys": "O-Sb",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1219481_relaxed.cif",
+  "updated_at": "2026-11-25T11:26:07",
+  "summary": {
+    "bulk_pass": true,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 1,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "mp-1219481",
+    "formula": "O13Sb6",
+    "n_atoms": 19,
+    "converged": true,
+    "wall_time_s": 16.71,
+    "energy_total_ev": -113.685104,
+    "energy_per_atom_ev": -5.983427,
+    "max_force_ev_a": 0.031049,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1219481_relaxed.cif",
+    "e_hull_ev_per_atom": 0.04135,
+    "e_form_per_atom_ev": -1.76414,
+    "decomposition_products": [
+      "Sb2O5 (mp-1705-r2SCAN)",
+      "SbO2 (mp-1819-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.05,
+    "run_id": "legacy_seed"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "legacy_seed",
+      "timestamp": "2026-11-25T11:26:07",
+      "status": "ok"
+    }
+  ]
+}

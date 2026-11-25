@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-11-25_113254_iro2_tio2",
+  "created_at": "2026-11-25T11:32:54",
+  "stages": {
+    "pipeline_config": {
+      "stages": [
+        "all"
+      ],
+      "input_dir": null,
+      "cifs": [
+        "data/raw_cifs/benchmarks/mp-2723.cif"
+      ],
+      "input_csv": null,
+      "from_db": false,
+      "only_missing": false,
+      "sample": null,
+      "limit": null,
+      "model_size": "medium",
+      "test_mock": false,
+      "update_db": true
+    },
+    "bulk_stability": {
+      "input_dir": "data/raw_cifs/benchmarks",
+      "cifs": [
+        "data/raw_cifs/benchmarks/mp-2723.cif"
+      ],
+      "model_size": "medium",
+      "threshold_ev_per_atom": 0.08,
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "wall_time_s": 0.0
+    },
+    "acid_stability": {
+      "input_csv": "results\\runs\\2026-11-25_113254_iro2_tio2\\01_bulk_stability.csv",
+      "threshold_ev_per_atom": 0.1,
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "errors": 0,
+      "wall_time_s": 10.04
+    },
+    "surface_activity": {
+      "input_csv": "results\\runs\\2026-11-25_113254_iro2_tio2\\01_bulk_stability.csv",
+      "cifs": null,
+      "model_size": "medium",
+      "overpotential_threshold_V": 0.5,
+      "mock_mode": false,
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "wall_time_s": 108.37
+    }
+  },
+  "updated_at": "2026-11-25T11:35:09"
+}

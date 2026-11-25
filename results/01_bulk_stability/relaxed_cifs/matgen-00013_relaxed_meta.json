@@ -1,0 +1,38 @@
+{
+  "material_id": "matgen-00013",
+  "formula": "Mn2O4Ti2",
+  "n_atoms": 8,
+  "converged": true,
+  "wall_time_s": 7.914,
+  "energy_total_ev": -62.998738,
+  "energy_per_atom_ev": -7.874842,
+  "max_force_ev_a": 0.02512,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00013_relaxed.cif",
+  "e_hull_ev_per_atom": 0.73406,
+  "e_form_per_atom_ev": -1.89698,
+  "decomposition_products": [
+    "TiO2 (mp-390-r2SCAN)",
+    "Mn (mp-35-r2SCAN)"
+  ],
+  "bulk_pass": false,
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 1.76756,
+  "acid_delta_g_pbx_mean_ev_per_atom": 2.27841,
+  "acid_delta_g_pbx_max_ev_per_atom": 2.89215,
+  "acid_equilibrium_species": [
+    "MnO2(s)",
+    "MnO4[-1]",
+    "Mn[+2]",
+    "TiO2(s)"
+  ],
+  "pipeline_summary": {
+    "bulk_pass": false,
+    "acid_pass": false,
+    "surface_pass": null,
+    "filters_passed_count": 0,
+    "passed_all": false
+  }
+}

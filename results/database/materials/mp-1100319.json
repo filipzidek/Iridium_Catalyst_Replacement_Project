@@ -1,0 +1,44 @@
+{
+  "material_id": "mp-1100319",
+  "formula": "Ni15O16",
+  "chemsys": "Ni-O",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1100319_relaxed.cif",
+  "updated_at": "2026-11-25T11:26:07",
+  "summary": {
+    "bulk_pass": false,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 0,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "mp-1100319",
+    "formula": "Ni15O16",
+    "n_atoms": 31,
+    "converged": true,
+    "wall_time_s": 3.528,
+    "energy_total_ev": -151.461926,
+    "energy_per_atom_ev": -4.885869,
+    "max_force_ev_a": 0.046888,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1100319_relaxed.cif",
+    "e_hull_ev_per_atom": 0.06006,
+    "e_form_per_atom_ev": -1.11934,
+    "decomposition_products": [
+      "Ni3O4 (mp-656887-r2SCAN)",
+      "NiO (mp-19009-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.05,
+    "run_id": "legacy_seed"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "legacy_seed",
+      "timestamp": "2026-11-25T11:26:07",
+      "status": "ok"
+    }
+  ]
+}

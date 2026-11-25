@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-11-25_113254_iro2_tio2",
+  "settings": {
+    "overpotential_threshold_V": 0.5,
+    "max_miller_index": 1,
+    "model_size": "medium",
+    "mock_mode": false
+  },
+  "total": 1,
+  "passed": 0,
+  "failed": 1,
+  "wall_time_s": 108.37,
+  "results": [
+    {
+      "material_id": "mp-2723",
+      "formula": "IrO2",
+      "status": "ok",
+      "best_slab_id": "mp-2723_hkl_1_0_0_t00",
+      "best_site_type": "ontop_s00",
+      "slab_miller_index": [
+        1,
+        0,
+        0
+      ],
+      "dG_OH_eV": 0.8,
+      "dG_O_eV": 2.8,
+      "dG_OOH_eV": 4.0,
+      "wall_time_s": 108.317,
+      "dG1_eV": 0.8,
+      "dG2_eV": 2.0,
+      "dG3_eV": 1.2,
+      "dG4_eV": 0.92,
+      "limiting_potential_V": 2.0,
+      "overpotential_V": 0.77,
+      "overpotential_threshold_V": 0.5,
+      "surface_pass": false
+    }
+  ]
+}

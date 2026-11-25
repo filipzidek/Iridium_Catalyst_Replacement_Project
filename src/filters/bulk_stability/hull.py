@@ -59,7 +59,7 @@ def build_candidate_parameters(structure: Structure, compat: MaterialsProject202
 def evaluate_bulk_stability(
     meta_json_path: str,
     refs_cache_path: str = "data/mp_cache",
-    e_hull_threshold: float = 0.05,  # eV/atom threshold for bulk stability
+    e_hull_threshold: float = 0.08,  # eV/atom threshold for bulk stability
 ) -> dict:
     """Evaluates the thermodynamic stability of a relaxed crystal structure against
     a local Materials Project reference cache (file or directory).
@@ -69,7 +69,7 @@ def evaluate_bulk_stability(
           relaxation.
         refs_cache_path: Path to the offline cache directory (e.g. data/mp_cache)
           or a single .json/.gz cache file.
-        e_hull_threshold: Cutoff in eV/atom (default 0.05 eV/atom).
+        e_hull_threshold: Cutoff in eV/atom (default 0.08 eV/atom).
 
     Returns:
         Updated metadata dictionary.
@@ -241,8 +241,8 @@ def main():
     parser.add_argument(
         "--threshold",
         type=float,
-        default=0.05,
-        help="Energy above hull threshold (eV/atom)",
+        default=0.08,
+        help="Energy above hull threshold (eV/atom, default: 0.08)",
     )
     args = parser.parse_args()
 

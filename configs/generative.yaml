@@ -1,0 +1,40 @@
+# Configuration for De Novo Crystal Generation (MatterGen)
+# Ir_Replacement_Project - Stage 0 Generative Pipeline
+
+model:
+  pretrained_name: "chemical_system"
+  # Options:
+  # - "chemical_system" (composition/chemsys conditioned)
+  # - "chemical_system_energy_above_hull" (conditioned on chemsys + stability target)
+  # - "mattergen_base" (unconditional generation)
+  checkpoint_repo: "microsoft/mattergen"
+  cache_dir: "models/mattergen_checkpoints"
+  device: "cuda" # Automatically falls back to "cpu" if CUDA is unavailable
+
+sampling:
+  diffusion_guidance_factor: 2.0
+  batch_size: 2 # Tuned for 4GB NVIDIA RTX A1000 GPU VRAM footprint
+  num_batches: 1
+  target_energy_above_hull: 0.05 # eV/atom (when using chemical_system_energy_above_hull)
+  seed: 42
+
+validation:
+  min_interatomic_distance: 1.2 # Angstroms (prevents unphysical overlapping atomic coordinates)
+  min_volume_per_atom: 8.0 # Å³/atom
+  max_volume_per_atom: 45.0 # Å³/atom
+  require_oxygen: true # Strictly enforce oxide frameworks for catalyst screening
+
+output:
+  output_dir: "data/raw_cifs/generated"
+  prefix: "matgen"
+  digits: 5
+
+targets:
+  default_chemical_spaces:
+    - "Ti-Mn-O" # Rutile/ramsdellite; Ti passivates Mn lattice, suppresses permanganate dissolution
+    - "Ta-Co-O" # Trirutile/perovskite; extreme acid Pourbaix resistance protecting active Co sites
+    - "Sn-Sb-Ni-O" # Antimony-doped tin oxide (ATO) matrix with active Ni
+    - "Nb-Fe-O" # Columbite; wide acid stability at pH < 2, balanced intermediate binding
+    - "Ti-Ta-Co-O" # Quaternary dual-valve passivating matrix
+    - "Ti-Cr-Mn-O" # Quaternary rutile optimizing OER overpotentials
+    - "Ta-Sn-Mn-O" # High-covalency stannate/tantalate network

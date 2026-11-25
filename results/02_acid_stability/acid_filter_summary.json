@@ -1,0 +1,2033 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-11-25_113254_iro2_tio2",
+  "settings": {
+    "threshold_ev_per_atom": 0.1,
+    "ion_concentration_M": 1e-06,
+    "ph_range": [
+      0.0,
+      3.0
+    ],
+    "potential_rhe_range": [
+      1.23,
+      2.0
+    ]
+  },
+  "total": 1,
+  "passed": 1,
+  "failed": 0,
+  "errors": 0,
+  "wall_time_s": 10.04,
+  "results": [
+    {
+      "material_id": "mp-2723",
+      "formula": "Ir2O4",
+      "chemsys": "Ir",
+      "mode": "generated",
+      "status": "ok",
+      "acid_pass": true,
+      "delta_g_pbx_min_ev_per_atom": 0.0,
+      "delta_g_pbx_mean_ev_per_atom": 0.0,
+      "delta_g_pbx_max_ev_per_atom": 0.0,
+      "conservative_max_ev_per_atom": 0.0,
+      "stable_everywhere": true,
+      "acid_stability_threshold_ev_per_atom": 0.1,
+      "equilibrium_species": [
+        "IrO2(s)"
+      ],
+      "points_evaluated": 221,
+      "wall_time_s": 10.043,
+      "points": [
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.23,
+          "potential_V_SHE": 1.23,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.28,
+          "potential_V_SHE": 1.28,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.33,
+          "potential_V_SHE": 1.33,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.38,
+          "potential_V_SHE": 1.38,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.43,
+          "potential_V_SHE": 1.43,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.48,
+          "potential_V_SHE": 1.48,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.53,
+          "potential_V_SHE": 1.53,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.58,
+          "potential_V_SHE": 1.58,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.63,
+          "potential_V_SHE": 1.63,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.68,
+          "potential_V_SHE": 1.68,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.73,
+          "potential_V_SHE": 1.73,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.78,
+          "potential_V_SHE": 1.78,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.83,
+          "potential_V_SHE": 1.83,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.88,
+          "potential_V_SHE": 1.88,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.93,
+          "potential_V_SHE": 1.93,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 1.98,
+          "potential_V_SHE": 1.98,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.0,
+          "potential_V_RHE": 2.0,
+          "potential_V_SHE": 2.0,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.23,
+          "potential_V_SHE": 1.21521,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.28,
+          "potential_V_SHE": 1.26521,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.33,
+          "potential_V_SHE": 1.31521,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.38,
+          "potential_V_SHE": 1.3652099999999998,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.43,
+          "potential_V_SHE": 1.4152099999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.48,
+          "potential_V_SHE": 1.46521,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.53,
+          "potential_V_SHE": 1.51521,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.58,
+          "potential_V_SHE": 1.56521,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.63,
+          "potential_V_SHE": 1.6152099999999998,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.68,
+          "potential_V_SHE": 1.6652099999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.73,
+          "potential_V_SHE": 1.71521,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.78,
+          "potential_V_SHE": 1.76521,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.83,
+          "potential_V_SHE": 1.81521,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.88,
+          "potential_V_SHE": 1.8652099999999998,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.93,
+          "potential_V_SHE": 1.9152099999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 1.98,
+          "potential_V_SHE": 1.96521,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.25,
+          "potential_V_RHE": 2.0,
+          "potential_V_SHE": 1.98521,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.23,
+          "potential_V_SHE": 1.20042,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.28,
+          "potential_V_SHE": 1.25042,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.33,
+          "potential_V_SHE": 1.3004200000000001,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.38,
+          "potential_V_SHE": 1.35042,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.43,
+          "potential_V_SHE": 1.40042,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.48,
+          "potential_V_SHE": 1.45042,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.53,
+          "potential_V_SHE": 1.50042,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.58,
+          "potential_V_SHE": 1.5504200000000001,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.63,
+          "potential_V_SHE": 1.60042,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.68,
+          "potential_V_SHE": 1.65042,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.73,
+          "potential_V_SHE": 1.70042,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.78,
+          "potential_V_SHE": 1.75042,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.83,
+          "potential_V_SHE": 1.8004200000000001,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.88,
+          "potential_V_SHE": 1.85042,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.93,
+          "potential_V_SHE": 1.90042,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 1.98,
+          "potential_V_SHE": 1.95042,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.5,
+          "potential_V_RHE": 2.0,
+          "potential_V_SHE": 1.97042,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.23,
+          "potential_V_SHE": 1.18563,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.28,
+          "potential_V_SHE": 1.23563,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.33,
+          "potential_V_SHE": 1.28563,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.38,
+          "potential_V_SHE": 1.3356299999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.43,
+          "potential_V_SHE": 1.38563,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.48,
+          "potential_V_SHE": 1.43563,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.53,
+          "potential_V_SHE": 1.48563,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.58,
+          "potential_V_SHE": 1.53563,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.63,
+          "potential_V_SHE": 1.5856299999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.68,
+          "potential_V_SHE": 1.63563,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.73,
+          "potential_V_SHE": 1.68563,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.78,
+          "potential_V_SHE": 1.73563,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.83,
+          "potential_V_SHE": 1.78563,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.88,
+          "potential_V_SHE": 1.8356299999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.93,
+          "potential_V_SHE": 1.88563,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 1.98,
+          "potential_V_SHE": 1.93563,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 0.75,
+          "potential_V_RHE": 2.0,
+          "potential_V_SHE": 1.95563,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.23,
+          "potential_V_SHE": 1.1708399999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.28,
+          "potential_V_SHE": 1.22084,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.33,
+          "potential_V_SHE": 1.27084,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.38,
+          "potential_V_SHE": 1.3208399999999998,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.43,
+          "potential_V_SHE": 1.3708399999999998,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.48,
+          "potential_V_SHE": 1.4208399999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.53,
+          "potential_V_SHE": 1.47084,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.58,
+          "potential_V_SHE": 1.52084,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.63,
+          "potential_V_SHE": 1.5708399999999998,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.68,
+          "potential_V_SHE": 1.6208399999999998,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.73,
+          "potential_V_SHE": 1.6708399999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.78,
+          "potential_V_SHE": 1.72084,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.83,
+          "potential_V_SHE": 1.77084,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.88,
+          "potential_V_SHE": 1.8208399999999998,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.93,
+          "potential_V_SHE": 1.8708399999999998,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 1.98,
+          "potential_V_SHE": 1.9208399999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.0,
+          "potential_V_RHE": 2.0,
+          "potential_V_SHE": 1.94084,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.23,
+          "potential_V_SHE": 1.15605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.28,
+          "potential_V_SHE": 1.20605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.33,
+          "potential_V_SHE": 1.25605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.38,
+          "potential_V_SHE": 1.30605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.43,
+          "potential_V_SHE": 1.35605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.48,
+          "potential_V_SHE": 1.40605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.53,
+          "potential_V_SHE": 1.45605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.58,
+          "potential_V_SHE": 1.50605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.63,
+          "potential_V_SHE": 1.55605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.68,
+          "potential_V_SHE": 1.60605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.73,
+          "potential_V_SHE": 1.65605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.78,
+          "potential_V_SHE": 1.70605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.83,
+          "potential_V_SHE": 1.75605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.88,
+          "potential_V_SHE": 1.80605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.93,
+          "potential_V_SHE": 1.85605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 1.98,
+          "potential_V_SHE": 1.90605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.25,
+          "potential_V_RHE": 2.0,
+          "potential_V_SHE": 1.92605,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.23,
+          "potential_V_SHE": 1.14126,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.28,
+          "potential_V_SHE": 1.19126,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.33,
+          "potential_V_SHE": 1.24126,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.38,
+          "potential_V_SHE": 1.2912599999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.43,
+          "potential_V_SHE": 1.34126,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.48,
+          "potential_V_SHE": 1.39126,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.53,
+          "potential_V_SHE": 1.44126,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.58,
+          "potential_V_SHE": 1.49126,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.63,
+          "potential_V_SHE": 1.5412599999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.68,
+          "potential_V_SHE": 1.59126,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.73,
+          "potential_V_SHE": 1.64126,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.78,
+          "potential_V_SHE": 1.69126,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.83,
+          "potential_V_SHE": 1.74126,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.88,
+          "potential_V_SHE": 1.7912599999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.93,
+          "potential_V_SHE": 1.84126,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 1.98,
+          "potential_V_SHE": 1.89126,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.5,
+          "potential_V_RHE": 2.0,
+          "potential_V_SHE": 1.91126,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.23,
+          "potential_V_SHE": 1.12647,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.28,
+          "potential_V_SHE": 1.1764700000000001,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.33,
+          "potential_V_SHE": 1.2264700000000002,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.38,
+          "potential_V_SHE": 1.27647,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.43,
+          "potential_V_SHE": 1.32647,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.48,
+          "potential_V_SHE": 1.37647,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.53,
+          "potential_V_SHE": 1.4264700000000001,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.58,
+          "potential_V_SHE": 1.4764700000000002,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.63,
+          "potential_V_SHE": 1.52647,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.68,
+          "potential_V_SHE": 1.57647,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.73,
+          "potential_V_SHE": 1.62647,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.78,
+          "potential_V_SHE": 1.6764700000000001,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.83,
+          "potential_V_SHE": 1.7264700000000002,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.88,
+          "potential_V_SHE": 1.77647,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.93,
+          "potential_V_SHE": 1.82647,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 1.98,
+          "potential_V_SHE": 1.87647,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 1.75,
+          "potential_V_RHE": 2.0,
+          "potential_V_SHE": 1.89647,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.23,
+          "potential_V_SHE": 1.11168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.28,
+          "potential_V_SHE": 1.16168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.33,
+          "potential_V_SHE": 1.21168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.38,
+          "potential_V_SHE": 1.26168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.43,
+          "potential_V_SHE": 1.31168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.48,
+          "potential_V_SHE": 1.36168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.53,
+          "potential_V_SHE": 1.41168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.58,
+          "potential_V_SHE": 1.46168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.63,
+          "potential_V_SHE": 1.51168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.68,
+          "potential_V_SHE": 1.56168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.73,
+          "potential_V_SHE": 1.61168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.78,
+          "potential_V_SHE": 1.66168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.83,
+          "potential_V_SHE": 1.71168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.88,
+          "potential_V_SHE": 1.76168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.93,
+          "potential_V_SHE": 1.81168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 1.98,
+          "potential_V_SHE": 1.86168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.0,
+          "potential_V_RHE": 2.0,
+          "potential_V_SHE": 1.88168,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.23,
+          "potential_V_SHE": 1.09689,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.28,
+          "potential_V_SHE": 1.14689,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.33,
+          "potential_V_SHE": 1.19689,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.38,
+          "potential_V_SHE": 1.2468899999999998,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.43,
+          "potential_V_SHE": 1.2968899999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.48,
+          "potential_V_SHE": 1.34689,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.53,
+          "potential_V_SHE": 1.39689,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.58,
+          "potential_V_SHE": 1.44689,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.63,
+          "potential_V_SHE": 1.4968899999999998,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.68,
+          "potential_V_SHE": 1.5468899999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.73,
+          "potential_V_SHE": 1.59689,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.78,
+          "potential_V_SHE": 1.64689,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.83,
+          "potential_V_SHE": 1.69689,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.88,
+          "potential_V_SHE": 1.7468899999999998,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.93,
+          "potential_V_SHE": 1.7968899999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 1.98,
+          "potential_V_SHE": 1.84689,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.25,
+          "potential_V_RHE": 2.0,
+          "potential_V_SHE": 1.86689,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.23,
+          "potential_V_SHE": 1.0821,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.28,
+          "potential_V_SHE": 1.1321,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.33,
+          "potential_V_SHE": 1.1821000000000002,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.38,
+          "potential_V_SHE": 1.2321,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.43,
+          "potential_V_SHE": 1.2821,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.48,
+          "potential_V_SHE": 1.3321,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.53,
+          "potential_V_SHE": 1.3821,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.58,
+          "potential_V_SHE": 1.4321000000000002,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.63,
+          "potential_V_SHE": 1.4821,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.68,
+          "potential_V_SHE": 1.5321,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.73,
+          "potential_V_SHE": 1.5821,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.78,
+          "potential_V_SHE": 1.6321,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.83,
+          "potential_V_SHE": 1.6821000000000002,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.88,
+          "potential_V_SHE": 1.7321,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.93,
+          "potential_V_SHE": 1.7821,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 1.98,
+          "potential_V_SHE": 1.8321,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.5,
+          "potential_V_RHE": 2.0,
+          "potential_V_SHE": 1.8521,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.23,
+          "potential_V_SHE": 1.06731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.28,
+          "potential_V_SHE": 1.11731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.33,
+          "potential_V_SHE": 1.16731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.38,
+          "potential_V_SHE": 1.21731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.43,
+          "potential_V_SHE": 1.26731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.48,
+          "potential_V_SHE": 1.31731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.53,
+          "potential_V_SHE": 1.36731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.58,
+          "potential_V_SHE": 1.41731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.63,
+          "potential_V_SHE": 1.46731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.68,
+          "potential_V_SHE": 1.51731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.73,
+          "potential_V_SHE": 1.56731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.78,
+          "potential_V_SHE": 1.61731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.83,
+          "potential_V_SHE": 1.66731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.88,
+          "potential_V_SHE": 1.71731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.93,
+          "potential_V_SHE": 1.76731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 1.98,
+          "potential_V_SHE": 1.81731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 2.75,
+          "potential_V_RHE": 2.0,
+          "potential_V_SHE": 1.83731,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.23,
+          "potential_V_SHE": 1.05252,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.28,
+          "potential_V_SHE": 1.10252,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.33,
+          "potential_V_SHE": 1.15252,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.38,
+          "potential_V_SHE": 1.2025199999999998,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.43,
+          "potential_V_SHE": 1.2525199999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.48,
+          "potential_V_SHE": 1.30252,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.53,
+          "potential_V_SHE": 1.35252,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.58,
+          "potential_V_SHE": 1.40252,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.63,
+          "potential_V_SHE": 1.4525199999999998,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.68,
+          "potential_V_SHE": 1.5025199999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.73,
+          "potential_V_SHE": 1.55252,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.78,
+          "potential_V_SHE": 1.60252,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.83,
+          "potential_V_SHE": 1.65252,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.88,
+          "potential_V_SHE": 1.7025199999999998,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.93,
+          "potential_V_SHE": 1.7525199999999999,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 1.98,
+          "potential_V_SHE": 1.80252,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        },
+        {
+          "pH": 3.0,
+          "potential_V_RHE": 2.0,
+          "potential_V_SHE": 1.82252,
+          "delta_g_pbx_eV_per_atom": 0.0,
+          "equilibrium_species": [
+            "IrO2(s)"
+          ]
+        }
+      ]
+    }
+  ]
+}

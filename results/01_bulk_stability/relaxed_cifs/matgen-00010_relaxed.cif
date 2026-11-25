@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       TaSnO2
+_chemical_formula_sum              "Ta1 Sn1 O2"
+_cell_length_a       3.0511728363365864
+_cell_length_b       3.0511728363365824
+_cell_length_c       7.821851650760895
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000001883205
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.6666666677971009  0.33333333220289835  0.5000000000000002  1.0000
+  Sn  Sn1       1.0  2.4684966268457923e-10  0.9999999997531503  1.8385535598306162e-17  1.0000
+  O   O1        1.0  9.780245622623017e-10  0.9999999990219759  0.3465641017827594  1.0000
+  O   O2        1.0  9.780245469309861e-10  0.9999999990219759  0.6534358982172412  1.0000

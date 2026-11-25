@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-11-25_113254_iro2_tio2",
+  "total_candidates": 1,
+  "passed_all_count": 0,
+  "records": [
+    {
+      "material_id": "mp-2723",
+      "formula": "IrO2",
+      "n_atoms": 6,
+      "bulk_pass": true,
+      "bulk_e_hull_ev_per_atom": 0.00491,
+      "bulk_e_form_per_atom_ev": -1.25598,
+      "bulk_energy_total_ev": -42.256616,
+      "bulk_energy_per_atom_ev": -7.042769,
+      "bulk_converged": true,
+      "bulk_run_id": "2026-11-25_113254_iro2_tio2",
+      "chemsys": "Ir",
+      "acid_pass": true,
+      "acid_delta_g_pbx_min_ev_per_atom": 0.0,
+      "acid_delta_g_pbx_mean_ev_per_atom": 0.0,
+      "acid_delta_g_pbx_max_ev_per_atom": 0.0,
+      "acid_stable_everywhere": true,
+      "acid_equilibrium_species": "IrO2(s)",
+      "acid_run_id": "2026-11-25_113254_iro2_tio2",
+      "surface_pass": false,
+      "surface_overpotential_V": 0.77,
+      "surface_limiting_potential_V": 2.0,
+      "surface_best_slab": "mp-2723_hkl_1_0_0_t00",
+      "surface_best_site": "ontop_s00",
+      "surface_dG1_eV": 0.8,
+      "surface_dG2_eV": 2.0,
+      "surface_dG3_eV": 1.2,
+      "surface_dG4_eV": 0.92,
+      "surface_run_id": "2026-11-25_113254_iro2_tio2",
+      "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-2723_relaxed.cif",
+      "filters_passed_count": 2,
+      "passed_all": false
+    }
+  ]
+}

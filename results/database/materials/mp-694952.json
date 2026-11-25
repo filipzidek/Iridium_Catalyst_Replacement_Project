@@ -1,0 +1,44 @@
+{
+  "material_id": "mp-694952",
+  "formula": "Fe11O24Ti5",
+  "chemsys": "Fe-O-Ti",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-694952_relaxed.cif",
+  "updated_at": "2026-11-25T11:26:07",
+  "summary": {
+    "bulk_pass": false,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 0,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "mp-694952",
+    "formula": "Fe11O24Ti5",
+    "n_atoms": 40,
+    "converged": true,
+    "wall_time_s": 29.921,
+    "energy_total_ev": -301.54711,
+    "energy_per_atom_ev": -7.538678,
+    "max_force_ev_a": 0.04605,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-694952_relaxed.cif",
+    "e_hull_ev_per_atom": 0.05992,
+    "e_form_per_atom_ev": -2.28631,
+    "decomposition_products": [
+      "TiFeO3 (mp-1277107-GGA+U)",
+      "Fe2O3 (mp-19770-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.05,
+    "run_id": "legacy_seed"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "legacy_seed",
+      "timestamp": "2026-11-25T11:26:07",
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "material_id": "mp-1217936",
+  "formula": "FeMn2O6Ta",
+  "chemsys": "Fe-Mn-O-Ta",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1217936_relaxed.cif",
+  "updated_at": "2026-11-25T11:26:07",
+  "summary": {
+    "bulk_pass": true,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 1,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "mp-1217936",
+    "formula": "FeMn2O6Ta",
+    "n_atoms": 10,
+    "converged": true,
+    "wall_time_s": 9.734,
+    "energy_total_ev": -82.74839,
+    "energy_per_atom_ev": -8.274839,
+    "max_force_ev_a": 0.047984,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1217936_relaxed.cif",
+    "e_hull_ev_per_atom": 0.03609,
+    "e_form_per_atom_ev": -2.41136,
+    "decomposition_products": [
+      "Mn(FeO2)2 (mp-18750-r2SCAN)",
+      "Ta2MnO6 (mp-540716-r2SCAN)",
+      "Ta2Mn4O9 (mp-17993-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.05,
+    "run_id": "legacy_seed"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "legacy_seed",
+      "timestamp": "2026-11-25T11:26:07",
+      "status": "ok"
+    }
+  ]
+}

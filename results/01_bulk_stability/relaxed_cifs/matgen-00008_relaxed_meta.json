@@ -1,0 +1,22 @@
+{
+  "material_id": "matgen-00008",
+  "formula": "O16Ta2Ti6",
+  "n_atoms": 24,
+  "converged": true,
+  "wall_time_s": 9.827,
+  "energy_total_ev": -221.33532,
+  "energy_per_atom_ev": -9.222305,
+  "max_force_ev_a": 0.012683,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00008_relaxed.cif",
+  "e_hull_ev_per_atom": 0.0001,
+  "e_form_per_atom_ev": -3.41888,
+  "decomposition_products": [
+    "Ti3O5 (mp-8057-r2SCAN)",
+    "TiO2 (mp-390-r2SCAN)",
+    "Ta2O5 (mp-10390-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.08
+}

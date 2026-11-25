@@ -41,6 +41,7 @@ sys.path.insert(0, str(project_root / "src"))
 
 from filters.bulk_stability.hull import evaluate_bulk_stability
 from filters.bulk_stability.relaxer import relax_crystal
+from src.utils.run_manager import create_run_dir, update_run_manifest, upsert_database
 
 logger = logging.getLogger("bulk_filter")
 
@@ -102,7 +103,7 @@ def run_bulk_filter_single(
     fmax: float = 0.05,
     max_steps: int = 200,
     device: Optional[str] = None,
-    threshold: float = 0.05,
+    threshold: float = 0.08,
     force_rerun: bool = False,
     recompute_hull: bool = False,
 ) -> dict:
@@ -206,8 +207,8 @@ def main() -> None:
     parser.add_argument(
         "--threshold",
         type=float,
-        default=0.05,
-        help="E_hull pass/fail threshold in eV/atom (default: 0.05)",
+        default=0.08,
+        help="E_hull pass/fail threshold in eV/atom (default: 0.08)",
     )
     parser.add_argument(
         "--model-size",
@@ -242,6 +243,29 @@ def main() -> None:
         "--recompute-hull",
         action="store_true",
         help="Re-evaluate convex hull for already-relaxed CIFs without re-running MACE",
+    )
+    parser.add_argument(
+        "--run-dir",
+        type=str,
+        default=None,
+        help="Optional explicit run directory (used by run_screening_pipeline.py)",
+    )
+    parser.add_argument(
+        "--run-name",
+        type=str,
+        default=None,
+        help="Optional label for the run folder under results/runs/",
+    )
+    parser.add_argument(
+        "--results-dir",
+        type=str,
+        default="results",
+        help="Root results directory (default: results)",
+    )
+    parser.add_argument(
+        "--no-db-update",
+        action="store_true",
+        help="Do not upsert results into results/database/",
     )
     parser.add_argument(
         "-v",
@@ -339,16 +363,21 @@ def main() -> None:
     print(f"Failed: {failed_count}/{len(results)}")
     print(f"=======================================================\n")
 
-    # Save summary tables to results/01_bulk_stability/
+    # Save summary tables to run_dir AND latest-run summary in results/01_bulk_stability/
     summary_parent = out_path.parent
     csv_summary_path = summary_parent / "bulk_filter_summary.csv"
     json_summary_path = summary_parent / "bulk_filter_summary.json"
 
-    # JSON save
-    with open(json_summary_path, "w", encoding="utf-8") as f:
-        json.dump(results, f, indent=2)
+    if args.run_dir:
+        run_dir = Path(args.run_dir)
+        run_dir.mkdir(parents=True, exist_ok=True)
+        run_id = run_dir.name
+    else:
+        run_id, run_dir = create_run_dir(args.results_dir, run_name=args.run_name)
 
-    # CSV save
+    run_csv_path = run_dir / "01_bulk_stability.csv"
+    run_json_path = run_dir / "01_bulk_stability.json"
+
     fieldnames = [
         "material_id",
         "formula",
@@ -362,11 +391,43 @@ def main() -> None:
         "bulk_pass",
         "error",
     ]
-    with open(csv_summary_path, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames, extrasaction="ignore")
-        writer.writeheader()
-        writer.writerows(results)
 
+    for jpath in (json_summary_path, run_json_path):
+        with open(jpath, "w", encoding="utf-8") as f:
+            json.dump(results, f, indent=2)
+
+    for cpath in (csv_summary_path, run_csv_path):
+        with open(cpath, "w", newline="", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=fieldnames, extrasaction="ignore")
+            writer.writeheader()
+            writer.writerows(results)
+
+    update_run_manifest(
+        run_dir,
+        "bulk_stability",
+        {
+            "input_dir": str(args.input_dir) if args.input_dir else None,
+            "cifs": args.cifs,
+            "model_size": args.model_size,
+            "threshold_ev_per_atom": args.threshold,
+            "total": len(results),
+            "passed": passed_count,
+            "failed": failed_count,
+            "wall_time_s": round(total_time, 2),
+        },
+    )
+
+    if not args.no_db_update:
+        db_csv, _ = upsert_database(
+            results,
+            stage="bulk",
+            run_id=run_id,
+            results_dir=args.results_dir,
+            relaxed_cifs_dir=out_path,
+        )
+        print(f"Database updated: {db_csv}")
+
+    print(f"Run snapshot saved to: {run_dir}")
     print(f"Summary reports saved to:")
     print(f"  CSV:  {csv_summary_path.resolve()}")
     print(f"  JSON: {json_summary_path.resolve()}\n")

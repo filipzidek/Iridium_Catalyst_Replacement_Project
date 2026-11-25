@@ -1,0 +1,45 @@
+{
+  "material_id": "mp-752738",
+  "formula": "Co6Ni2O16",
+  "chemsys": "Co-Ni-O",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-752738_relaxed.cif",
+  "updated_at": "2026-11-25T11:26:07",
+  "summary": {
+    "bulk_pass": true,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 1,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "mp-752738",
+    "formula": "Co6Ni2O16",
+    "n_atoms": 24,
+    "converged": true,
+    "wall_time_s": 47.439,
+    "energy_total_ev": -130.811922,
+    "energy_per_atom_ev": -5.450497,
+    "max_force_ev_a": 0.003375,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-752738_relaxed.cif",
+    "e_hull_ev_per_atom": 0.04375,
+    "e_form_per_atom_ev": -0.96607,
+    "decomposition_products": [
+      "CoNiO3 (mp-1178424-r2SCAN)",
+      "CoO2 (mp-1400906-r2SCAN)",
+      "O2 (mp-12957-GGA)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.05,
+    "run_id": "legacy_seed"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "legacy_seed",
+      "timestamp": "2026-11-25T11:26:07",
+      "status": "ok"
+    }
+  ]
+}

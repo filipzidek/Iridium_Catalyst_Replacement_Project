@@ -1,0 +1,44 @@
+{
+  "material_id": "mp-19424",
+  "formula": "Co2O6Ti2",
+  "chemsys": "Co-O-Ti",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-19424_relaxed.cif",
+  "updated_at": "2026-11-25T11:26:07",
+  "summary": {
+    "bulk_pass": true,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 1,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "mp-19424",
+    "formula": "Co2O6Ti2",
+    "n_atoms": 10,
+    "converged": true,
+    "wall_time_s": 3.602,
+    "energy_total_ev": -78.155214,
+    "energy_per_atom_ev": -7.815521,
+    "max_force_ev_a": 0.034366,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-19424_relaxed.cif",
+    "e_hull_ev_per_atom": 0.04442,
+    "e_form_per_atom_ev": -2.58076,
+    "decomposition_products": [
+      "Ti2CoO5 (mp-753066-r2SCAN)",
+      "CoO (mp-22408-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.05,
+    "run_id": "legacy_seed"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "legacy_seed",
+      "timestamp": "2026-11-25T11:26:07",
+      "status": "ok"
+    }
+  ]
+}

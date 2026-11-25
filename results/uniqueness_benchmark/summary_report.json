@@ -1,0 +1,34 @@
+{
+  "benchmark_timestamp": "2026-11-24T17:39:25Z",
+  "total_crystals_generated": 2,
+  "confusion_matrix": {
+    "true_positives_correct_duplicate_flags": 0,
+    "false_positives_flagged_wrong_lost_discoveries": 0,
+    "true_negatives_correct_unique_passes": 0,
+    "false_negatives_escaped_duplicates": 2,
+    "precision": 0.0,
+    "recall": 0.0,
+    "false_reject_rate": 0.0
+  },
+  "ground_truth_totals": {
+    "total_actual_unique_crystals": 0,
+    "total_actual_duplicate_crystals": 2
+  },
+  "wall_time_seconds": {
+    "total_generation_time_s": 0.0,
+    "total_relaxation_time_s": 16.91,
+    "total_combined_time_s": 16.91,
+    "total_pre_check_time_s": 0.0,
+    "avg_generation_time_per_crystal_s": 0.0,
+    "avg_relaxation_time_per_crystal_s": 8.45,
+    "avg_pre_check_time_per_crystal_ms": 0.0,
+    "wasted_generation_time_on_duplicates_s": 0.0,
+    "wasted_relaxation_time_on_duplicates_s": 16.91
+  },
+  "early_rejection_tradeoff": {
+    "potential_relaxation_time_saved_s": 0.0,
+    "lost_unique_discoveries_count": 0,
+    "discovery_rate_without_early_rejection_per_gpu_hour": 0.0,
+    "discovery_rate_with_early_rejection_per_gpu_hour": 0.0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "material_id": "mp-3491",
+  "formula": "Nb4O16Sb4",
+  "chemsys": "Nb-O-Sb",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-3491_relaxed.cif",
+  "updated_at": "2026-11-25T11:26:07",
+  "summary": {
+    "bulk_pass": true,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 1,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "mp-3491",
+    "formula": "Nb4O16Sb4",
+    "n_atoms": 24,
+    "converged": true,
+    "wall_time_s": 24.577,
+    "energy_total_ev": -185.694759,
+    "energy_per_atom_ev": -7.737282,
+    "max_force_ev_a": 0.046326,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-3491_relaxed.cif",
+    "e_hull_ev_per_atom": 0.0,
+    "e_form_per_atom_ev": -2.52492,
+    "decomposition_products": [
+      "NbSbO4 (mp-3491)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.05,
+    "run_id": "legacy_seed"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "legacy_seed",
+      "timestamp": "2026-11-25T11:26:07",
+      "status": "ok"
+    }
+  ]
+}

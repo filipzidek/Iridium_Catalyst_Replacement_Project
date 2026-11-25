@@ -1,0 +1,2 @@
+material_id,formula,status,surface_pass,overpotential_V,limiting_potential_V,dG1_eV,dG2_eV,dG3_eV,dG4_eV,best_slab_id,best_site_type,wall_time_s,error
+mp-2723,IrO2,ok,False,0.77,2.0,0.8,2.0,1.2,0.92,mp-2723_hkl_1_0_0_t00,ontop_s00,108.317,

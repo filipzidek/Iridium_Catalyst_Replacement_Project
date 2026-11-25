@@ -1,0 +1,44 @@
+{
+  "material_id": "mp-1210013",
+  "formula": "Fe8Nb4O18",
+  "chemsys": "Fe-Nb-O",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1210013_relaxed.cif",
+  "updated_at": "2026-11-25T11:26:07",
+  "summary": {
+    "bulk_pass": true,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 1,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "mp-1210013",
+    "formula": "Fe8Nb4O18",
+    "n_atoms": 30,
+    "converged": true,
+    "wall_time_s": 16.071,
+    "energy_total_ev": -233.34379,
+    "energy_per_atom_ev": -7.778126,
+    "max_force_ev_a": 0.046335,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1210013_relaxed.cif",
+    "e_hull_ev_per_atom": 0.01948,
+    "e_form_per_atom_ev": -2.21764,
+    "decomposition_products": [
+      "FeO (mp-1274279-GGA+U)",
+      "Nb2FeO6 (mp-22366-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.05,
+    "run_id": "legacy_seed"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "legacy_seed",
+      "timestamp": "2026-11-25T11:26:07",
+      "status": "ok"
+    }
+  ]
+}

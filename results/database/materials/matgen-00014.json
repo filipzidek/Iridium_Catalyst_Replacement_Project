@@ -1,0 +1,79 @@
+{
+  "material_id": "matgen-00014",
+  "formula": "O4Ta2Ti2",
+  "chemsys": "O-Ta-Ti",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00014_relaxed.cif",
+  "updated_at": "2026-11-25T11:26:07",
+  "summary": {
+    "bulk_pass": false,
+    "acid_pass": false,
+    "surface_pass": null,
+    "filters_passed_count": 0,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "matgen-00014",
+    "formula": "O4Ta2Ti2",
+    "n_atoms": 8,
+    "converged": true,
+    "wall_time_s": 8.991,
+    "energy_total_ev": -73.354919,
+    "energy_per_atom_ev": -9.169365,
+    "max_force_ev_a": 0.024935,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00014_relaxed.cif",
+    "e_hull_ev_per_atom": 0.55202,
+    "e_form_per_atom_ev": -2.09828,
+    "decomposition_products": [
+      "Ti2O3 (mp-458-r2SCAN)",
+      "Ta (mp-569794-r2SCAN)",
+      "Ta2O5 (mp-10390-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "acid_pass": false,
+    "acid_delta_g_pbx_min_ev_per_atom": 3.15017,
+    "acid_delta_g_pbx_mean_ev_per_atom": 3.67024,
+    "acid_delta_g_pbx_max_ev_per_atom": 4.15722,
+    "acid_equilibrium_species": [
+      "TaO2[+1]",
+      "TiO2(s)"
+    ],
+    "pipeline_summary": {
+      "bulk_pass": false,
+      "acid_pass": false,
+      "surface_pass": null,
+      "filters_passed_count": 0,
+      "passed_all": false
+    },
+    "run_id": "legacy_seed"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "legacy_seed",
+      "timestamp": "2026-11-25T11:26:07",
+      "status": "ok"
+    },
+    {
+      "stage": "acid",
+      "run_id": "legacy_seed",
+      "timestamp": "2026-11-25T11:26:07",
+      "status": "ok"
+    }
+  ],
+  "filter_acid": {
+    "material_id": "matgen-00014",
+    "formula": "O4Ta2Ti2",
+    "acid_pass": false,
+    "delta_g_pbx_min_ev_per_atom": 3.15017,
+    "delta_g_pbx_mean_ev_per_atom": 3.67024,
+    "delta_g_pbx_max_ev_per_atom": 4.15722,
+    "equilibrium_species": [
+      "TaO2[+1]",
+      "TiO2(s)"
+    ],
+    "run_id": "legacy_seed"
+  }
+}

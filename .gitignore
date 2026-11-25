@@ -61,6 +61,7 @@ htmlcov/
 # Project-specific scratch & junk folders
 z-junk/
 scratch/
+reference_repos/
 *.log
 
 # Large data / cache files (uncomment if you do not want to track cached API downloads)

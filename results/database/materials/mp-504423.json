@@ -1,0 +1,43 @@
+{
+  "material_id": "mp-504423",
+  "formula": "Co4Mn6O16",
+  "chemsys": "Co-Mn-O",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-504423_relaxed.cif",
+  "updated_at": "2026-11-25T11:26:07",
+  "summary": {
+    "bulk_pass": false,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 0,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "mp-504423",
+    "formula": "Co4Mn6O16",
+    "n_atoms": 26,
+    "converged": true,
+    "wall_time_s": 50.416,
+    "energy_total_ev": -177.564441,
+    "energy_per_atom_ev": -6.829402,
+    "max_force_ev_a": 0.044437,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-504423_relaxed.cif",
+    "e_hull_ev_per_atom": 0.05782,
+    "e_form_per_atom_ev": -1.63243,
+    "decomposition_products": [
+      "Mn3(CoO4)2 (mp-504423-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.05,
+    "run_id": "legacy_seed"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "legacy_seed",
+      "timestamp": "2026-11-25T11:26:07",
+      "status": "ok"
+    }
+  ]
+}

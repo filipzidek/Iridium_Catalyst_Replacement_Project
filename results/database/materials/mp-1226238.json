@@ -1,0 +1,43 @@
+{
+  "material_id": "mp-1226238",
+  "formula": "Co14O24Sb4",
+  "chemsys": "Co-O-Sb",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1226238_relaxed.cif",
+  "updated_at": "2026-11-25T11:26:07",
+  "summary": {
+    "bulk_pass": false,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 0,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "mp-1226238",
+    "formula": "Co14O24Sb4",
+    "n_atoms": 42,
+    "converged": true,
+    "wall_time_s": 52.018,
+    "energy_total_ev": -256.435892,
+    "energy_per_atom_ev": -6.105616,
+    "max_force_ev_a": 0.034439,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1226238_relaxed.cif",
+    "e_hull_ev_per_atom": 0.08311,
+    "e_form_per_atom_ev": -1.44574,
+    "decomposition_products": [
+      "Co7(SbO6)2 (mp-685142-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.05,
+    "run_id": "legacy_seed"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "legacy_seed",
+      "timestamp": "2026-11-25T11:26:07",
+      "status": "ok"
+    }
+  ]
+}
