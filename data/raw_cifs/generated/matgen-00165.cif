@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Ta2Mn2SnO9
+_symmetry_space_group_name_H-M   P1
+_cell_length_a   5.17700747
+_cell_length_b   5.38933368
+_cell_length_c   7.58498764
+_cell_angle_alpha   73.83858197
+_cell_angle_beta   75.56367616
+_cell_angle_gamma   85.38941277
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta2Mn2SnO9
+_chemical_formula_sum   'Ta2 Mn2 Sn1 O9'
+_cell_volume   196.83099201
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.20807272  0.07296245  0.00626445  1
+  Ta  Ta1  1  0.88043940  0.36176267  0.68282303  1
+  Mn  Mn2  1  0.32043520  0.68095362  0.75706838  1
+  Mn  Mn3  1  0.97207928  0.92173290  0.42334306  1
+  Sn  Sn4  1  0.66475266  0.54091942  0.17824095  1
+  O  O5  1  0.00535584  0.42485720  0.92839418  1
+  O  O6  1  0.09402791  0.04963992  0.76265973  1
+  O  O7  1  0.17774430  0.62138641  0.55658209  1
+  O  O8  1  0.27709442  0.09991213  0.23390555  1
+  O  O9  1  0.41330600  0.76648962  0.96695455  1
+  O  O10  1  0.52854574  0.28541598  0.85170534  1
+  O  O11  1  0.68790770  0.71323198  0.59821668  1
+  O  O12  1  0.83759052  0.25538182  0.47566253  1
+  O  O13  1  0.89277297  0.86986256  0.17226493  1

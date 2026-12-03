@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       NiSnSbO4
+_chemical_formula_sum              "Ni1 Sn1 Sb1 O4"
+_cell_length_a       5.339376798786846
+_cell_length_b       5.370544296482665
+_cell_length_c       5.413375263402537
+_cell_angle_alpha    69.72490165135126
+_cell_angle_beta     62.269308615525276
+_cell_angle_gamma    67.43644745249019
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.8455953343921049  0.035716231921476986  0.6274397254061154  1.0000
+  Sn  Sn1       1.0  0.5482033646300567  0.8840095647667588  0.3194206730836486  1.0000
+  Sb  Sb1       1.0  0.0852152416556421  0.3255936817406724  0.9005727600935165  1.0000
+  O   O1        1.0  0.13069041411534496  0.23819425010528875  0.5610648077384693  1.0000
+  O   O2        1.0  0.46234139799861457  0.17024101904582356  0.9407535694453133  1.0000
+  O   O3        1.0  0.8228495034512757  0.137664527152453  0.24679365484864962  1.0000
+  O   O4        1.0  0.9362571337569666  0.7101419752675266  0.9192060293842793  1.0000

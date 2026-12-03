@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Nb3Fe3O10
+_symmetry_space_group_name_H-M   Cm
+_cell_length_a   11.92084621
+_cell_length_b   3.46673744
+_cell_length_c   9.34525299
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   96.98692958
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   8
+_chemical_formula_structural   Nb3Fe3O10
+_chemical_formula_sum   'Nb6 Fe6 O20'
+_cell_volume   383.33807814
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  2  0.15336190  0.50000000  0.34937063  1
+  Nb  Nb1  2  0.18389319  0.00000000  0.00785792  1
+  Nb  Nb2  2  0.37395841  0.50000000  0.83102947  1
+  Fe  Fe3  2  0.14217390  0.00000000  0.68080330  1
+  Fe  Fe4  2  0.40267938  0.50000000  0.22868097  1
+  Fe  Fe5  2  0.41550770  0.00000000  0.52520090  1
+  O  O6  2  0.02477302  0.00000000  0.95973992  1
+  O  O7  2  0.11604603  0.50000000  0.54073805  1
+  O  O8  2  0.13818185  0.00000000  0.25731114  1
+  O  O9  2  0.19623627  0.50000000  0.85616672  1
+  O  O10  2  0.23030443  0.50000000  0.12717319  1
+  O  O11  2  0.31362464  0.00000000  0.70136458  1
+  O  O12  2  0.31616186  0.50000000  0.41913021  1
+  O  O13  2  0.35259172  0.00000000  0.96859628  1
+  O  O14  2  0.47172369  0.50000000  0.67385685  1
+  O  O15  2  0.47266003  0.00000000  0.29921421  1

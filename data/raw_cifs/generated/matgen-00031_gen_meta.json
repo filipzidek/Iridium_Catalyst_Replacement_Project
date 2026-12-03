@@ -1,0 +1,14 @@
+{
+  "material_id": "matgen-00031",
+  "formula": "Ta12 Co1 O7",
+  "reduced_formula": "Ta12CoO7",
+  "chemsys": "Ta-Co-O",
+  "n_atoms": 20,
+  "generation_time_s": 125.749,
+  "is_predicted_duplicate": false,
+  "predicted_duplicate_of": null,
+  "pre_check_time_s": 0.0,
+  "rms_dist": null,
+  "audit_mode": true,
+  "timestamp": "2026-11-26T23:46:42Z"
+}

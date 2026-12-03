@@ -1,0 +1,14 @@
+{
+  "material_id": "matgen-00113",
+  "formula": "Nb2 Fe2 O8",
+  "reduced_formula": "NbFeO4",
+  "chemsys": "Nb-Fe-O",
+  "n_atoms": 12,
+  "generation_time_s": 105.5734,
+  "is_predicted_duplicate": false,
+  "predicted_duplicate_of": null,
+  "pre_check_time_s": 0.039741,
+  "rms_dist": null,
+  "audit_mode": true,
+  "timestamp": "2026-12-01T00:07:05Z"
+}

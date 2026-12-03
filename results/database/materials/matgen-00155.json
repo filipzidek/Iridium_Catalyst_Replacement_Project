@@ -1,0 +1,44 @@
+{
+  "material_id": "matgen-00155",
+  "formula": "Cr2Mn2O6Ti2",
+  "chemsys": "Cr-Mn-O-Ti",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00155_relaxed.cif",
+  "updated_at": "2026-12-01T04:50:22",
+  "summary": {
+    "bulk_pass": false,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 0,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "matgen-00155",
+    "formula": "Cr2Mn2O6Ti2",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 11.734,
+    "energy_total_ev": -97.388361,
+    "energy_per_atom_ev": -8.115697,
+    "max_force_ev_a": 0.043203,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00155_relaxed.cif",
+    "e_hull_ev_per_atom": 0.31755,
+    "e_form_per_atom_ev": -2.14462,
+    "decomposition_products": [
+      "TiMnO3 (mp-19082-r2SCAN)",
+      "Cr (mp-90-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "run_id": "2026-12-01_045022"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-01_045022",
+      "timestamp": "2026-12-01T04:50:22",
+      "status": "ok"
+    }
+  ]
+}

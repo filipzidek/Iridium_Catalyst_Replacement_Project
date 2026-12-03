@@ -14,6 +14,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import time
 import uuid
 from typing import List, Optional, Sequence
 
@@ -196,6 +197,7 @@ class CrystalSampler:
             self._crystal_generator.diffusion_guidance_factor = self.config.sampling.diffusion_guidance_factor
 
         batch_size = min(self.config.sampling.batch_size, num_samples)
+        allowed_elements = {el.strip() for el in chemsys.split("-") if el.strip()}
         valid_cifs: List[Path] = []
         temp_dir = output_dir / f"_temp_mattergen_{uuid.uuid4().hex[:6]}"
         temp_dir.mkdir(parents=True, exist_ok=True)
@@ -216,7 +218,7 @@ class CrystalSampler:
                 per_struct_gen_time = round(t_gen_elapsed / max(1, len(structures)), 4)
 
                 for s in structures:
-                    is_valid, reason = self.validator.is_valid(s)
+                    is_valid, reason = self.validator.is_valid(s, allowed_elements=allowed_elements)
                     if is_valid:
                         mat_id = self.get_next_id(output_dir)
                         dest = output_dir / f"{mat_id}.cif"
@@ -225,6 +227,12 @@ class CrystalSampler:
 
                         # Extract shadow uniqueness telemetry
                         uniq_info = getattr(s, "_uniqueness_info", {})
+                        raw_rms = uniq_info.get("rms_dist")
+                        rms_serialized = (
+                            [float(x) for x in raw_rms]
+                            if isinstance(raw_rms, (list, tuple))
+                            else (float(raw_rms) if raw_rms is not None else None)
+                        )
                         gen_meta = {
                             "material_id": mat_id,
                             "formula": s.composition.formula,
@@ -235,7 +243,7 @@ class CrystalSampler:
                             "is_predicted_duplicate": uniq_info.get("is_predicted_duplicate", False),
                             "predicted_duplicate_of": uniq_info.get("predicted_duplicate_of"),
                             "pre_check_time_s": uniq_info.get("check_time_s", 0.0),
-                            "rms_dist": uniq_info.get("rms_dist"),
+                            "rms_dist": rms_serialized,
                             "audit_mode": self.config.validation.audit_mode,
                             "timestamp": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
                         }
@@ -311,13 +319,14 @@ class CrystalSampler:
             raise RuntimeError(f"mattergen-generate failed: {result.stderr or result.stdout}")
 
         # Collect, validate, and move generated CIFs with sequential matgen-XXXXX names
+        allowed_elements = {el.strip() for el in chemsys.split("-") if el.strip()}
         valid_cifs: List[Path] = []
         raw_cifs = list(temp_results.glob("**/*.cif"))
 
         for raw_cif in raw_cifs:
             try:
                 struct = Structure.from_file(str(raw_cif))
-                is_valid, reason = self.validator.is_valid(struct)
+                is_valid, reason = self.validator.is_valid(struct, allowed_elements=allowed_elements)
                 if is_valid:
                     mat_id = self.get_next_id(output_dir)
                     dest = output_dir / f"{mat_id}.cif"
@@ -358,7 +367,7 @@ class CrystalSampler:
         )
 
         for s in structures:
-            is_valid, reason = self.validator.is_valid(s)
+            is_valid, reason = self.validator.is_valid(s, allowed_elements=elements)
             if not is_valid:
                 logger.debug(f"Filtered invalid structure: {reason}")
                 continue

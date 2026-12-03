@@ -1,0 +1,14 @@
+{
+  "material_id": "matgen-00053",
+  "formula": "Sb3 P2 O11",
+  "reduced_formula": "Sb3P2O11",
+  "chemsys": "Sn-Sb-Ni-O",
+  "n_atoms": 16,
+  "generation_time_s": 145.255,
+  "is_predicted_duplicate": false,
+  "predicted_duplicate_of": null,
+  "pre_check_time_s": 0.0,
+  "rms_dist": null,
+  "audit_mode": true,
+  "timestamp": "2026-11-27T00:41:44Z"
+}

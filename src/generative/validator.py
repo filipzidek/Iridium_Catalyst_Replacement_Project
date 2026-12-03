@@ -10,7 +10,7 @@ from collections import defaultdict
 import logging
 from pathlib import Path
 import time
-from typing import Optional, Sequence, Tuple
+from typing import Iterable, Optional, Sequence, Tuple
 
 import numpy as np
 from pymatgen.analysis.structure_matcher import StructureMatcher
@@ -117,13 +117,19 @@ class CrystalValidator:
         dt = round(time.time() - t0, 6)
         return True, None, dt, None
 
-    def is_valid(self, structure: Structure) -> Tuple[bool, str]:
+    def is_valid(
+        self,
+        structure: Structure,
+        allowed_elements: Optional[Iterable[str]] = None,
+    ) -> Tuple[bool, str]:
         """Runs checks on atomic spacing, cell volume, chemical composition,
 
         and optional structural uniqueness.
 
         Args:
             structure: Pymatgen Structure object.
+            allowed_elements: Optional collection of allowed element symbols
+                for strict chemical-system enforcement.
 
         Returns:
             Tuple of (is_valid: bool, reason: str).
@@ -159,6 +165,17 @@ class CrystalValidator:
             present_elements = {el.symbol for el in structure.composition.elements}
             if "O" not in present_elements:
                 return False, f"Missing Oxygen: composition is {structure.composition.reduced_formula}"
+
+        # 3b. Strict chemical-system element enforcement
+        if self.cfg.enforce_chemsys and allowed_elements is not None:
+            allowed_set = {str(el).strip() for el in allowed_elements if str(el).strip()}
+            present_elements = {el.symbol for el in structure.composition.elements}
+            extra_elements = sorted(present_elements - allowed_set)
+            if extra_elements:
+                return (
+                    False,
+                    f"Out-of-space elements detected: {extra_elements} not in {sorted(allowed_set)}",
+                )
 
         # 4. Structural uniqueness evaluation
         uniqueness_info = {

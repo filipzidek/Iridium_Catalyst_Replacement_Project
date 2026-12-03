@@ -1,0 +1,14 @@
+{
+  "material_id": "matgen-00130",
+  "formula": "Ti5 O10",
+  "reduced_formula": "TiO2",
+  "chemsys": "Ti-Ta-Co-O",
+  "n_atoms": 15,
+  "generation_time_s": 127.2042,
+  "is_predicted_duplicate": false,
+  "predicted_duplicate_of": null,
+  "pre_check_time_s": 0.09832,
+  "rms_dist": null,
+  "audit_mode": true,
+  "timestamp": "2026-12-01T00:45:25Z"
+}

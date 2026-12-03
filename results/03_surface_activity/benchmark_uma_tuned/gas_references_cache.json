@@ -1,0 +1,16 @@
+{
+  "edae5fa90986e6f7": {
+    "H2O": -14.062452,
+    "H2": -6.712576,
+    "provenance": {
+      "backend": "fairchem",
+      "model": "uma-s-1p2p1",
+      "task": "oc22",
+      "inference_settings": "batch",
+      "device": "cuda",
+      "package_version": "2.26.0"
+    },
+    "box_size_A": 15.0,
+    "gas_fmax_eV_A": 0.01
+  }
+}

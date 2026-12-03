@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Sb3P2O11
+_symmetry_space_group_name_H-M   P1
+_cell_length_a   5.34792189
+_cell_length_b   7.06565073
+_cell_length_c   8.27121162
+_cell_angle_alpha   65.75387287
+_cell_angle_beta   88.55186081
+_cell_angle_gamma   73.62050023
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sb3P2O11
+_chemical_formula_sum   'Sb3 P2 O11'
+_cell_volume   271.93761045
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb  Sb0  1  0.08700367  0.90096169  0.21826723  1
+  Sb  Sb1  1  0.46154213  0.23314613  0.94280356  1
+  Sb  Sb2  1  0.63404104  0.00757009  0.60144287  1
+  P  P3  1  0.15228593  0.34480029  0.26715854  1
+  P  P4  1  0.44164950  0.64023650  0.69211817  1
+  O  O5  1  0.03552192  0.15519345  0.30258334  1
+  O  O6  1  0.19257963  0.08249110  0.98422158  1
+  O  O7  1  0.22749960  0.52011862  0.73047280  1
+  O  O8  1  0.29435304  0.39410764  0.09376687  1
+  O  O9  1  0.35134259  0.26925635  0.43498859  1
+  O  O10  1  0.36376768  0.84949338  0.73307723  1
+  O  O11  1  0.51638260  0.71598569  0.50367939  1
+  O  O12  1  0.63783607  0.12114674  0.77847689  1
+  O  O13  1  0.66641825  0.46003181  0.84579700  1
+  O  O14  1  0.70547751  0.01728934  0.15040089  1
+  O  O15  1  0.94522941  0.55724552  0.24955620  1

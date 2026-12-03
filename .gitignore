@@ -64,6 +64,8 @@ scratch/
 reference_repos/
 *.log
 
+huggingface_token.txt
+
 # Large data / cache files (uncomment if you do not want to track cached API downloads)
 # data/mp_cache/
 # data/raw_cifs/

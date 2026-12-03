@@ -206,6 +206,30 @@ def main():
         help="MACE model size (default: medium).",
     )
     parser.add_argument(
+        "--surface-backend",
+        choices=["mace", "fairchem"],
+        default="mace",
+        help="MLIP backend for Stage 3 surface filter (default: mace).",
+    )
+    parser.add_argument(
+        "--fairchem-model",
+        type=str,
+        default="uma-s-1p2p1",
+        help="FAIRChem/UMA model name when --surface-backend fairchem (default: uma-s-1p2p1).",
+    )
+    parser.add_argument(
+        "--fairchem-task",
+        type=str,
+        default="oc22",
+        help="FAIRChem task name for Stage 3 (default: oc22).",
+    )
+    parser.add_argument(
+        "--surface-python",
+        type=str,
+        default=None,
+        help="Optional Python executable path for Stage 3 (e.g. a dedicated UMA/fairchem venv).",
+    )
+    parser.add_argument(
         "--test-mock",
         action="store_true",
         help="Run Stage 3 in fast smoke-test mode (skips DB update by default).",
@@ -357,10 +381,14 @@ def main():
 
     # --- Stage 3: Surface Stability & Activity Filter ---
     if run_s3:
+        py_surface = args.surface_python or py_venv
         cmd3 = [
-            py_venv,
+            py_surface,
             "scripts/04_run_surface_filter.py",
+            "--backend", args.surface_backend,
             "--model-size", args.model_size,
+            "--fairchem-model", args.fairchem_model,
+            "--fairchem-task", args.fairchem_task,
             "--run-dir", str(run_dir),
             "--results-dir", str(results_path),
         ]

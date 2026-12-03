@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       TaMnSnO5
+_chemical_formula_sum              "Ta1 Mn1 Sn1 O5"
+_cell_length_a       4.727100233222648
+_cell_length_b       5.110545429330137
+_cell_length_c       5.333514295307854
+_cell_angle_alpha    65.74950464484704
+_cell_angle_beta     83.41107571305602
+_cell_angle_gamma    95.20275989933103
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.2408121228390514  0.03482658696677819  0.7263107771880888  1.0000
+  Mn  Mn1       1.0  0.6508867688228859  0.43585414478380996  0.9747241256880905  1.0000
+  Sn  Sn1       1.0  0.7173073083520451  0.7822790432968358  0.32269144194981825  1.0000
+  O   O1        1.0  0.4017992362204333  0.7671179544985277  0.0097531232698147  1.0000
+  O   O2        1.0  0.4489342143905193  0.4238274996921785  0.644149411147107  1.0000
+  O   O3        1.0  0.4825667421067769  0.08524483490010377  0.3711574637607545  1.0000
+  O   O4        1.0  0.9344611992995101  0.8145074516022358  0.6463331083552444  1.0000
+  O   O5        1.0  0.949051867968778  0.1321357042595231  0.9652739886410936  1.0000

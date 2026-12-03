@@ -12,7 +12,7 @@ model:
   device: "cuda" # Automatically falls back to "cpu" if CUDA is unavailable
 
 sampling:
-  diffusion_guidance_factor: 2.0
+  diffusion_guidance_factor: 1.6
   batch_size: 2 # Tuned for 4GB NVIDIA RTX A1000 GPU VRAM footprint
   num_batches: 1
   target_energy_above_hull: 0.05 # eV/atom (when using chemical_system_energy_above_hull)

@@ -1,0 +1,8 @@
+slab_id,miller_index,matching_mode,site_key,dG_OH_eV,dG_O_eV,dG_OOH_eV,dG1_eV,dG2_eV,dG3_eV,dG4_eV,limiting_potential_V,overpotential_V,overpotential_threshold_V,surface_pass
+mp-2657_hkl_1_0_0_t01,"[1, 0, 0]",same_site,bridge_s02,1.9599,4.4141,5.2934,1.9599,2.4542,0.8793,-0.3734,2.4542,1.2242,0.5,False
+mp-2657_hkl_1_0_0_t01,"[1, 0, 0]",per_slab_min,"min(OH:bridge_s02,O:bridge_s01,OOH:bridge_s02)",1.9599,3.5544,5.2934,1.9599,1.5945,1.739,-0.3734,1.9599,0.7299,0.5,False
+mp-2657_hkl_0_0_1_t02,"[0, 0, 1]",same_site,bridge_s00,1.0411,3.6462,4.8527,1.0411,2.6051,1.2065,0.0673,2.6051,1.3751,0.5,False
+mp-2657_hkl_0_0_1_t02,"[0, 0, 1]",same_site,bridge_s01,1.0443,3.6919,4.765,1.0443,2.6476,1.0731,0.155,2.6476,1.4176,0.5,False
+mp-2657_hkl_0_0_1_t02,"[0, 0, 1]",same_site,bridge_s02,3.0514,4.9123,5.7146,3.0514,1.8609,0.8023,-0.7946,3.0514,1.8214,0.5,False
+mp-2657_hkl_0_0_1_t02,"[0, 0, 1]",same_site,ontop_s00,1.1963,3.6881,4.763,1.1963,2.4918,1.0749,0.157,2.4918,1.2618,0.5,False
+mp-2657_hkl_0_0_1_t02,"[0, 0, 1]",per_slab_min,"min(OH:bridge_s00,O:bridge_s00,OOH:ontop_s00)",1.0411,3.6462,4.763,1.0411,2.6051,1.1168,0.157,2.6051,1.3751,0.5,False

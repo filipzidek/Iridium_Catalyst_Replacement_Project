@@ -1,0 +1,44 @@
+{
+  "material_id": "matgen-00153",
+  "formula": "Cr2Mn2O8",
+  "chemsys": "Cr-Mn-O",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00153_relaxed.cif",
+  "updated_at": "2026-12-01T04:50:22",
+  "summary": {
+    "bulk_pass": true,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 1,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "matgen-00153",
+    "formula": "Cr2Mn2O8",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 3.571,
+    "energy_total_ev": -86.915212,
+    "energy_per_atom_ev": -7.242934,
+    "max_force_ev_a": 0.0277,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00153_relaxed.cif",
+    "e_hull_ev_per_atom": 0.0575,
+    "e_form_per_atom_ev": -1.87762,
+    "decomposition_products": [
+      "CrO2 (mp-19177-r2SCAN)",
+      "MnO2 (mp-644514-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "run_id": "2026-12-01_045022"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-01_045022",
+      "timestamp": "2026-12-01T04:50:22",
+      "status": "ok"
+    }
+  ]
+}

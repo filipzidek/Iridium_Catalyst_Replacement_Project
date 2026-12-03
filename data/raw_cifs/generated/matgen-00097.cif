@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Ni2SnSbO8
+_symmetry_space_group_name_H-M   P2
+_cell_length_a   4.54391689
+_cell_length_b   5.49023294
+_cell_length_c   5.14789879
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   93.38931995
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   3
+_chemical_formula_structural   Ni2SnSbO8
+_chemical_formula_sum   'Ni2 Sn1 Sb1 O8'
+_cell_volume   128.20083270
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, y, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.00000000  0.60421157  0.50000000  1
+  Ni  Ni1  1  0.00000000  0.89540032  0.00000000  1
+  Sn  Sn2  1  0.50000000  0.42249787  0.00000000  1
+  Sb  Sb3  1  0.50000000  0.07616669  0.50000000  1
+  O  O4  2  0.21080260  0.64624333  0.18643194  1
+  O  O5  2  0.23838615  0.84241413  0.67235865  1
+  O  O6  2  0.26017810  0.35504872  0.65636882  1
+  O  O7  2  0.26639670  0.13299036  0.16843715  1

@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_TiMnCrO6
+_symmetry_space_group_name_H-M   P1
+_cell_length_a   5.01622584
+_cell_length_b   5.01668835
+_cell_length_c   5.10548508
+_cell_angle_alpha   76.88575917
+_cell_angle_beta   76.39352086
+_cell_angle_gamma   72.89024213
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiMnCrO6
+_chemical_formula_sum   'Ti1 Mn1 Cr1 O6'
+_cell_volume   117.61438443
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.60083309  0.76300862  0.17751330  1
+  Mn  Mn1  1  0.05577987  0.94930580  0.51752633  1
+  Cr  Cr2  1  0.25859833  0.40251523  0.85325824  1
+  O  O3  1  0.13125575  0.20833713  0.68041560  1
+  O  O4  1  0.27908492  0.07228398  0.14919055  1
+  O  O5  1  0.38930750  0.60799408  0.50886551  1
+  O  O6  1  0.48631048  0.50545871  0.00583857  1
+  O  O7  1  0.79143317  0.89594335  0.35068619  1
+  O  O8  1  0.93539634  0.71120903  0.87851855  1

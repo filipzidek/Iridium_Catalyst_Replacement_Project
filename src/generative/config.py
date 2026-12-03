@@ -35,6 +35,7 @@ class ValidationConfig:
     min_volume_per_atom: float = 8.0  # Å³/atom
     max_volume_per_atom: float = 45.0  # Å³/atom
     require_oxygen: bool = True
+    enforce_chemsys: bool = True
     enforce_uniqueness: bool = True
     audit_mode: bool = True  # Flag duplicates without discarding (Shadow/Audit Mode)
     check_benchmarks: bool = True

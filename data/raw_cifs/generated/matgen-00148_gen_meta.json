@@ -1,0 +1,14 @@
+{
+  "material_id": "matgen-00148",
+  "formula": "Ti2 Mn1 Cr1 O6",
+  "reduced_formula": "Ti2MnCrO6",
+  "chemsys": "Ti-Cr-Mn-O",
+  "n_atoms": 10,
+  "generation_time_s": 94.2582,
+  "is_predicted_duplicate": false,
+  "predicted_duplicate_of": null,
+  "pre_check_time_s": 0.0,
+  "rms_dist": null,
+  "audit_mode": true,
+  "timestamp": "2026-12-01T02:19:17Z"
+}

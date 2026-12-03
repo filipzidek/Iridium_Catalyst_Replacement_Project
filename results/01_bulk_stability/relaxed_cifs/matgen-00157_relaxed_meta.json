@@ -1,0 +1,21 @@
+{
+  "material_id": "matgen-00157",
+  "formula": "Mn6O16Ti2",
+  "n_atoms": 24,
+  "converged": true,
+  "wall_time_s": 4.986,
+  "energy_total_ev": -179.904736,
+  "energy_per_atom_ev": -7.496031,
+  "max_force_ev_a": 0.039749,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00157_relaxed.cif",
+  "e_hull_ev_per_atom": 0.11998,
+  "e_form_per_atom_ev": -2.12393,
+  "decomposition_products": [
+    "MnO2 (mp-644514-r2SCAN)",
+    "TiO2 (mp-390-r2SCAN)"
+  ],
+  "bulk_pass": false,
+  "bulk_stability_threshold_ev_per_atom": 0.08
+}

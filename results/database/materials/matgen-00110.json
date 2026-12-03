@@ -1,0 +1,45 @@
+{
+  "material_id": "matgen-00110",
+  "formula": "O4Sb3Sn",
+  "chemsys": "O-Sb-Sn",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00110_relaxed.cif",
+  "updated_at": "2026-12-01T04:50:22",
+  "summary": {
+    "bulk_pass": false,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 0,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "matgen-00110",
+    "formula": "O4Sb3Sn",
+    "n_atoms": 8,
+    "converged": true,
+    "wall_time_s": 12.257,
+    "energy_total_ev": -44.212037,
+    "energy_per_atom_ev": -5.526505,
+    "max_force_ev_a": 0.009382,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00110_relaxed.cif",
+    "e_hull_ev_per_atom": 0.17374,
+    "e_form_per_atom_ev": -1.34645,
+    "decomposition_products": [
+      "Sb2O3 (mp-2136-r2SCAN)",
+      "SnO2 (mp-856-r2SCAN)",
+      "Sb (mp-104-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "run_id": "2026-12-01_045022"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-01_045022",
+      "timestamp": "2026-12-01T04:50:22",
+      "status": "ok"
+    }
+  ]
+}

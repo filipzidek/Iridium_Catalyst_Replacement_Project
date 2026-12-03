@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       TaTi6O
+_chemical_formula_sum              "Ta1 Ti6 O1"
+_cell_length_a       4.800450899157558
+_cell_length_b       5.326559464372
+_cell_length_c       5.397091320088784
+_cell_angle_alpha    96.61535702689446
+_cell_angle_beta     112.14699395400275
+_cell_angle_gamma    91.29598862301683
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.4999999999999993  0.9999999999999997  0.49999999999999983  1.0000
+  Ti  Ti1       1.0  0.04890968608899984  0.28453728704042996  0.6674617013727909  1.0000
+  Ti  Ti2       1.0  0.9510903139109983  0.715462712959569  0.3325382986272082  1.0000
+  Ti  Ti3       1.0  0.17930072133351846  0.8407775227984797  0.92547288423957  1.0000
+  Ti  Ti4       1.0  0.82069927866648  0.159222477201519  0.07452711576042924  1.0000
+  Ti  Ti5       1.0  0.42070264109737127  0.4298587095495938  0.2509245243811522  1.0000
+  Ti  Ti6       1.0  0.5792973589026272  0.5701412904504054  0.749075475618847  1.0000
+  O   O1        1.0  0.9999999999999992  0.4999999999999994  0.9999999999999997  1.0000

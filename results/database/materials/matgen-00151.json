@@ -1,0 +1,45 @@
+{
+  "material_id": "matgen-00151",
+  "formula": "Mn2O2Ti6",
+  "chemsys": "Mn-O-Ti",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00151_relaxed.cif",
+  "updated_at": "2026-12-01T04:50:22",
+  "summary": {
+    "bulk_pass": true,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 1,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "matgen-00151",
+    "formula": "Mn2O2Ti6",
+    "n_atoms": 10,
+    "converged": true,
+    "wall_time_s": 11.304,
+    "energy_total_ev": -83.803677,
+    "energy_per_atom_ev": -8.380368,
+    "max_force_ev_a": 0.046658,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00151_relaxed.cif",
+    "e_hull_ev_per_atom": 0.0286,
+    "e_form_per_atom_ev": -1.29208,
+    "decomposition_products": [
+      "Ti21Mn25 (mp-1202079-GGA)",
+      "Ti2O (mp-1215-r2SCAN)",
+      "Ti3O (mp-2591-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "run_id": "2026-12-01_045022"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-01_045022",
+      "timestamp": "2026-12-01T04:50:22",
+      "status": "ok"
+    }
+  ]
+}

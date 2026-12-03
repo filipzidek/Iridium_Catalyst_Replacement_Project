@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Ta4O
+_symmetry_space_group_name_H-M   P-1
+_cell_length_a   5.42101791
+_cell_length_b   5.92747445
+_cell_length_c   5.94221210
+_cell_angle_alpha   67.60646675
+_cell_angle_beta   84.55945848
+_cell_angle_gamma   64.56680858
+_symmetry_Int_Tables_number   2
+_chemical_formula_structural   Ta4O
+_chemical_formula_sum   'Ta8 O2'
+_cell_volume   158.89042196
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  2  0.00732497  0.24850897  0.73618886  1
+  Ta  Ta1  2  0.03360392  0.22300494  0.22509867  1
+  Ta  Ta2  2  0.46504714  0.77082467  0.52769536  1
+  Ta  Ta3  2  0.48921050  0.75432950  0.01646484  1
+  O  O4  2  0.24577389  0.50131363  0.62321132  1

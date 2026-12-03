@@ -1,0 +1,14 @@
+{
+  "material_id": "matgen-00045",
+  "formula": "Ni2 Sn2 O7",
+  "reduced_formula": "Ni2Sn2O7",
+  "chemsys": "Sn-Sb-Ni-O",
+  "n_atoms": 11,
+  "generation_time_s": 94.4671,
+  "is_predicted_duplicate": false,
+  "predicted_duplicate_of": null,
+  "pre_check_time_s": 0.0,
+  "rms_dist": null,
+  "audit_mode": true,
+  "timestamp": "2026-11-27T00:24:56Z"
+}

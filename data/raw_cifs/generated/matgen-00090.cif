@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_Ta12Co3O5
+_symmetry_space_group_name_H-M   Pm
+_cell_length_a   8.39056906
+_cell_length_b   3.15566028
+_cell_length_c   10.56889153
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   101.20519428
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   6
+_chemical_formula_structural   Ta12Co3O5
+_chemical_formula_sum   'Ta12 Co3 O5'
+_cell_volume   274.50638865
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.12183119  0.00000000  0.36749750  1
+  Ta  Ta1  1  0.14339976  0.00000000  0.68320471  1
+  Ta  Ta2  1  0.24210553  0.50000000  0.14153485  1
+  Ta  Ta3  1  0.37090322  0.50000000  0.55778158  1
+  Ta  Ta4  1  0.37424460  0.50000000  0.86163038  1
+  Ta  Ta5  1  0.46681264  0.00000000  0.35261208  1
+  Ta  Ta6  1  0.53615779  0.00000000  0.08381458  1
+  Ta  Ta7  1  0.65595841  0.00000000  0.80457282  1
+  Ta  Ta8  1  0.77839488  0.50000000  0.29087546  1
+  Ta  Ta9  1  0.78260010  0.00000000  0.55182809  1
+  Ta  Ta10  1  0.92428923  0.00000000  0.08147540  1
+  Ta  Ta11  1  0.97192860  0.50000000  0.84800959  1
+  Co  Co12  1  0.01394345  0.50000000  0.52335632  1
+  Co  Co13  1  0.19834897  0.00000000  0.95613521  1
+  Co  Co14  1  0.71077335  0.50000000  0.99352622  1
+  O  O15  1  0.02001125  0.50000000  0.22517189  1
+  O  O16  1  0.40585512  0.00000000  0.70934904  1
+  O  O17  1  0.50855947  0.50000000  0.22049651  1
+  O  O18  1  0.59374499  0.50000000  0.47327313  1
+  O  O19  1  0.75702554  0.50000000  0.70065796  1

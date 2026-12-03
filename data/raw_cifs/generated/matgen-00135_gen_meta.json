@@ -1,0 +1,14 @@
+{
+  "material_id": "matgen-00135",
+  "formula": "Ta3 Ti9 O4",
+  "reduced_formula": "Ta3Ti9O4",
+  "chemsys": "Ti-Ta-Co-O",
+  "n_atoms": 16,
+  "generation_time_s": 139.9187,
+  "is_predicted_duplicate": false,
+  "predicted_duplicate_of": null,
+  "pre_check_time_s": 0.0,
+  "rms_dist": null,
+  "audit_mode": true,
+  "timestamp": "2026-12-01T01:23:35Z"
+}

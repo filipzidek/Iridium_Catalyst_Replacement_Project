@@ -1,0 +1,22 @@
+{
+  "material_id": "matgen-00161",
+  "formula": "OSn3Ta2",
+  "n_atoms": 6,
+  "converged": true,
+  "wall_time_s": 6.572,
+  "energy_total_ev": -43.474574,
+  "energy_per_atom_ev": -7.245762,
+  "max_force_ev_a": 0.021089,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00161_relaxed.cif",
+  "e_hull_ev_per_atom": 0.21477,
+  "e_form_per_atom_ev": -0.57517,
+  "decomposition_products": [
+    "Ta3Sn (mp-30871-r2SCAN)",
+    "Sn (mp-117-r2SCAN)",
+    "Ta2O5 (mp-10390-r2SCAN)"
+  ],
+  "bulk_pass": false,
+  "bulk_stability_threshold_ev_per_atom": 0.08
+}

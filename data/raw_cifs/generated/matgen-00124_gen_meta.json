@@ -1,0 +1,17 @@
+{
+  "material_id": "matgen-00124",
+  "formula": "Fe6 O6",
+  "reduced_formula": "FeO",
+  "chemsys": "Nb-Fe-O",
+  "n_atoms": 12,
+  "generation_time_s": 120.2917,
+  "is_predicted_duplicate": true,
+  "predicted_duplicate_of": "mp-1274279_relaxed.cif",
+  "pre_check_time_s": 0.024807,
+  "rms_dist": [
+    0.0007806079006773093,
+    0.0007806079006773093
+  ],
+  "audit_mode": true,
+  "timestamp": "2026-12-01T00:29:49Z"
+}

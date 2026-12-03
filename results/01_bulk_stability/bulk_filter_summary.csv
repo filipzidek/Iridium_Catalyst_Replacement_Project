@@ -1,2 +1,113 @@
 material_id,formula,n_atoms,converged,wall_time_s,energy_total_ev,energy_per_atom_ev,e_hull_ev_per_atom,e_form_per_atom_ev,bulk_pass,error
-mp-2723,Ir2O4,6,True,3.775,-42.256616,-7.042769,0.00491,-1.25598,True,
+matgen-00064,Mn2O8Ti2,12,True,2.44,-96.102108,-8.008509,0.06234,-2.60295,True,
+matgen-00065,Mn4O12Ti4,20,True,6.771,-170.462581,-8.523129,0.06595,-2.88865,True,
+matgen-00066,Mn4O4,8,True,2.162,-62.399143,-7.799893,0.11017,-1.9224,False,
+matgen-00067,Mn3O6Ti3,12,True,9.766,-100.333468,-8.361122,0.24778,-2.38327,False,
+matgen-00068,Mn3O6Ti3,12,True,10.644,-99.096018,-8.258002,0.3509,-2.28014,False,
+matgen-00069,Mn3O6Ti3,12,True,9.602,-100.333547,-8.361129,0.24777,-2.38327,False,
+matgen-00070,Mn2O6Ti2,10,True,9.339,-84.775686,-8.477569,0.11151,-2.84309,False,
+matgen-00071,Mn2O4Ti6,12,False,92.073,-25440596655.72104,-2120049721.310086,0.0,-2120049714.61902,True,
+matgen-00072,Mn6O8Ti,15,True,10.446,-117.944886,-7.862992,0.27341,-2.06651,False,
+matgen-00073,Mn2O12Ti4,18,True,8.35,-148.348578,-8.241588,0.13249,-2.81372,False,
+matgen-00074,Mn4O6Ti6,16,True,20.434,-128.597976,-8.037374,0.57577,-1.6052,False,
+matgen-00075,Mn6O22Ti12,40,True,35.195,-343.881948,-8.597049,0.17071,-2.76077,False,
+matgen-00076,Mn14O24Ti2,40,True,27.528,-306.73161,-7.66829,0.15678,-2.09403,False,
+matgen-00077,Mn4O4,8,True,2.532,-62.399731,-7.799966,0.11009,-1.92248,False,
+matgen-00078,Mn6O22Ti4,32,True,37.586,-240.591692,-7.51849,0.5053,-1.83539,False,
+matgen-00079,Mn2O8Ti2,12,True,4.742,-96.100457,-8.008371,0.06248,-2.60281,True,
+matgen-00080,O12Ta8,20,True,28.887,-196.18305,-9.809152,0.30531,-2.5058,False,
+matgen-00081,O2Ta8,10,True,8.541,-109.810941,-10.981094,0.30168,-0.63536,False,
+matgen-00082,O2Ta16,18,True,12.249,-203.634579,-11.313032,0.22936,-0.29121,False,
+matgen-00083,O4Ta14,18,True,16.057,-196.24971,-10.902762,0.3151,-0.72605,False,
+matgen-00084,O2Ta10,12,True,10.057,-133.263501,-11.105292,0.27484,-0.50603,False,
+matgen-00085,O2Ta6,8,True,13.967,-87.121976,-10.890247,0.24649,-0.92481,False,
+matgen-00086,O7Ta12,19,True,27.769,-199.427555,-10.496187,0.29466,-1.43146,False,
+matgen-00087,O4Ta8,12,True,9.933,-125.352432,-10.446036,0.4473,-1.11443,False,
+matgen-00088,O4Ta12,16,True,15.62,-172.840039,-10.802502,0.33423,-0.83707,False,
+matgen-00089,O4Ta12,16,True,19.433,-173.975932,-10.873496,0.26324,-0.90806,False,
+matgen-00090,Co3O5Ta12,20,True,40.304,-204.532369,-10.226618,0.06005,-1.21691,True,
+matgen-00091,O4Ta14,18,True,18.813,-196.060495,-10.89225,0.32562,-0.71554,False,
+matgen-00092,O3Ta,4,True,0.943,-35.687235,-8.921809,0.16889,-2.75936,False,
+matgen-00093,O2Ta3,5,True,6.869,-51.103277,-10.220655,0.47796,-1.39611,False,
+matgen-00094,Co3O3Ta18,24,True,20.903,-251.7446,-10.489358,0.30408,-0.36962,False,
+matgen-00095,O4Ta2,6,True,3.75,-58.870226,-9.811704,0.10804,-3.01542,False,
+matgen-00096,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00097,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00098,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00099,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00100,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00101,O6Sb2Sn2,10,True,17.762,-57.862644,-5.786264,0.24643,-1.60197,False,
+matgen-00102,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00103,NiOSn,3,True,6.382,-13.574332,-4.524777,0.47927,-0.68822,False,
+matgen-00104,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00105,NiO6Sb2,9,True,6.392,-52.400174,-5.822242,0.09181,-1.70414,False,
+matgen-00106,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00107,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00108,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00109,Ni3O6Sb3,12,True,6.868,-60.040671,-5.003389,0.38936,-1.03087,False,
+matgen-00110,O4Sb3Sn,8,True,12.257,-44.212037,-5.526505,0.17374,-1.34645,False,
+matgen-00111,Ni3O9Sb3,15,True,14.938,-81.050021,-5.403335,0.24676,-1.37313,False,
+matgen-00112,Fe3Nb3O6,12,True,7.956,-95.620371,-7.968364,0.41417,-1.75905,False,
+matgen-00113,Fe2Nb2O8,12,True,11.517,-96.264944,-8.022079,0.03168,-2.46222,True,
+matgen-00114,Fe8Nb2O18,28,True,16.47,-197.626728,-7.058097,0.16137,-1.82195,False,
+matgen-00115,Fe4Nb4O14,22,True,5.524,-179.07914,-8.139961,0.04986,-2.46202,True,
+matgen-00116,Fe2O2,4,True,1.908,-26.076346,-6.519087,0.19992,-1.2816,False,
+matgen-00117,Fe8Nb4O12,24,True,24.253,-182.164451,-7.590185,0.35082,-1.70481,False,
+matgen-00118,Fe2Nb2O8,12,True,4.654,-95.984795,-7.998733,0.05502,-2.43887,True,
+matgen-00119,Fe2Nb12O14,28,True,31.804,-248.135913,-8.861997,0.29644,-1.95853,False,
+matgen-00120,Fe6Nb4O12,22,True,13.898,-172.529302,-7.842241,0.25576,-1.98675,False,
+matgen-00121,Fe2Nb4O12,18,True,11.342,-152.542952,-8.474608,0.04206,-2.69879,True,
+matgen-00122,FeNb2O6,9,True,5.986,-75.771987,-8.41911,0.09756,-2.64329,False,
+matgen-00123,Fe4Nb4O12,20,True,14.506,-162.83217,-8.141608,0.1448,-2.32197,False,
+matgen-00124,Fe12O12,24,True,6.045,-160.165856,-6.673577,0.04543,-1.43609,True,
+matgen-00125,Fe7Nb2O11,20,True,21.151,-147.109116,-7.355456,0.14725,-1.82689,False,
+matgen-00126,Fe4Nb4O14,22,True,13.713,-179.072205,-8.139646,0.05018,-2.4617,True,
+matgen-00127,NbO3,4,True,1.508,-32.71401,-8.178502,0.19747,-2.45746,False,
+matgen-00128,O2Ta3Ti7,12,True,8.308,-109.181284,-9.09844,0.23458,-0.81584,False,
+matgen-00129,O4Ta2Ti14,20,True,16.623,-172.982481,-8.649124,0.17711,-1.08339,False,
+matgen-00130,O20Ti10,30,True,25.407,-266.481786,-8.882726,0.0978,-3.41025,False,
+matgen-00131,O4Ta4Ti12,20,True,16.433,-179.159151,-8.957958,0.26085,-0.99508,False,
+matgen-00132,O4Ta4Ti16,24,True,10.53,-211.652229,-8.818843,0.18703,-0.8672,False,
+matgen-00133,O8TaTi3,12,True,5.336,-110.697114,-9.224759,0.0,-3.42134,True,
+matgen-00134,O2Ta4Ti12,18,True,8.054,-160.260378,-8.903354,0.18383,-0.52916,False,
+matgen-00135,O4Ta3Ti9,16,True,14.13,-143.703362,-8.98146,0.28753,-1.24996,False,
+matgen-00136,O4Ta8Ti12,24,True,17.695,-223.722531,-9.321772,0.33839,-0.70822,False,
+matgen-00137,O4Ta6Ti14,24,True,20.212,-217.310276,-9.054595,0.27842,-0.772,False,
+matgen-00138,OTaTi6,8,True,4.846,-68.842095,-8.605262,0.13445,-0.66766,False,
+matgen-00139,O12Ta2Ti10,24,True,21.996,-214.459446,-8.93581,0.30378,-2.52663,False,
+matgen-00140,O2TaTi7,10,True,7.776,-86.329599,-8.63296,0.19327,-1.06723,False,
+matgen-00141,O4Ta2Ti18,24,True,20.315,-204.185906,-8.507746,0.17099,-0.88706,False,
+matgen-00142,O4Ta2Ti12,18,True,8.496,-156.240982,-8.680055,0.24451,-1.15097,False,
+matgen-00143,O2TaTi3,6,True,5.115,-54.119863,-9.019977,0.31301,-1.67409,False,
+matgen-00144,Cr4Mn4O2Ti4,14,True,20.112,-118.482433,-8.463031,0.0,-1.27045,True,
+matgen-00145,Cr2MnO4,7,True,4.294,-55.199223,-7.885603,0.14373,-2.19332,False,
+matgen-00146,CrO2Ti,4,True,2.515,-32.859349,-8.214837,0.43407,-2.19697,False,
+matgen-00147,CrMnO6Ti,9,True,19.258,-68.427799,-7.603089,0.25737,-2.20205,False,
+matgen-00148,CrMnO6Ti2,10,True,7.627,-84.986546,-8.498655,0.08523,-2.84817,False,
+matgen-00149,Cr2Mn6O12Ti2,22,True,14.24,-178.730177,-8.124099,0.11365,-2.34252,False,
+matgen-00150,Cr6Mn3O18Ti3,30,True,9.459,-247.052397,-8.23508,0.07961,-2.60874,True,
+matgen-00151,Mn2O2Ti6,10,True,11.304,-83.803677,-8.380368,0.0286,-1.29208,True,
+matgen-00152,CrMn2O4Ti,8,True,10.017,-64.373819,-8.046727,0.25881,-2.09905,False,
+matgen-00153,Cr2Mn2O8,12,True,3.571,-86.915212,-7.242934,0.0575,-1.87762,True,
+matgen-00154,Cr2Mn4O12Ti2,20,True,11.012,-162.261311,-8.113066,0.0853,-2.50273,False,
+matgen-00155,Cr2Mn2O6Ti2,12,True,11.734,-97.388361,-8.115697,0.31755,-2.14462,False,
+matgen-00156,Cr4Mn2O20Ti6,32,True,36.855,-270.631547,-8.457236,0.10714,-2.8886,False,
+matgen-00157,Mn6O16Ti2,24,True,4.986,-179.904736,-7.496031,0.11998,-2.12393,False,
+matgen-00158,Cr3Mn3O18Ti6,30,True,16.89,-256.065277,-8.535509,0.04837,-2.88503,True,
+matgen-00159,Mn3O6Ti3,12,True,12.589,-98.969892,-8.247491,0.36141,-2.26963,False,
+matgen-00160,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00161,OSn3Ta2,6,True,6.572,-43.474574,-7.245762,0.21477,-0.57517,False,
+matgen-00162,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00163,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00164,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00165,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00166,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00167,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00168,Mn4O12Ta4,20,True,51.117,-181.735874,-9.086794,0.12943,-2.65803,False,
+matgen-00169,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00170,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00171,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00172,MnO2Sn,4,True,2.793,-26.09018,-6.522545,0.31497,-1.51617,False,
+matgen-00173,Mn4O16Sn4,24,True,13.635,-158.965253,-6.623552,0.09936,-1.86565,False,
+matgen-00174,,,,,,,,,False,Missing terminal entries for elements ['O']
+matgen-00175,,,,,,,,,False,Missing terminal entries for elements ['O']

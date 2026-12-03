@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_SnSbO3
+_symmetry_space_group_name_H-M   Cm
+_cell_length_a   6.60937560
+_cell_length_b   5.78440077
+_cell_length_c   5.18177414
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   95.56669155
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   8
+_chemical_formula_structural   SnSbO3
+_chemical_formula_sum   'Sn2 Sb2 O6'
+_cell_volume   197.17156914
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn0  2  0.11111679  0.00000000  0.51095247  1
+  Sb  Sb1  2  0.02069157  0.50000000  0.88218935  1
+  O  O2  4  0.21090119  0.24361067  0.81507505  1
+  O  O3  2  0.42738637  0.00000000  0.50070521  1

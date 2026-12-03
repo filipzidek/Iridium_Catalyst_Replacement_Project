@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Mn2Cr2O8
+_chemical_formula_sum              "Mn2 Cr2 O8"
+_cell_length_a       6.331052706685113
+_cell_length_b       6.338447445225347
+_cell_length_c       2.9646949019742097
+_cell_angle_alpha    90.00000000000003
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.9999999999999999  0.0  9.392592657215068e-17  1.0000
+  Mn  Mn2       1.0  0.49999999999999994  0.5  1.2042101075629555e-16  1.0000
+  Cr  Cr1       1.0  0.9999999999999999  0.49999999999999983  0.5  1.0000
+  Cr  Cr2       1.0  0.49999999999999994  1.7760241615681795e-17  0.5  1.0000
+  O   O1        1.0  0.0  0.30562305248358684  1.0778326030923127e-16  1.0000
+  O   O2        1.0  0.0  0.6943769475164131  9.997010314290409e-17  1.0000
+  O   O3        1.0  0.49999999999999994  0.8056230524835868  8.499496176939254e-17  1.0000
+  O   O4        1.0  0.49999999999999994  0.19437694751641307  5.823626269110732e-17  1.0000
+  O   O5        1.0  0.193034897249366  0.0  0.5  1.0000
+  O   O6        1.0  0.8069651027506337  0.0  0.5  1.0000
+  O   O7        1.0  0.6930348972493662  0.5  0.5  1.0000
+  O   O8        1.0  0.3069651027506339  0.5  0.5  1.0000

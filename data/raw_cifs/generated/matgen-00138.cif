@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_TaTi6O
+_symmetry_space_group_name_H-M   P-1
+_cell_length_a   4.77117150
+_cell_length_b   5.34438875
+_cell_length_c   5.42495346
+_cell_angle_alpha   97.07331291
+_cell_angle_beta   113.33455791
+_cell_angle_gamma   90.83372929
+_symmetry_Int_Tables_number   2
+_chemical_formula_structural   TaTi6O
+_chemical_formula_sum   'Ta1 Ti6 O1'
+_cell_volume   125.74502388
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  '-x, -y, -z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.50000000  0.00000000  0.50000000  1
+  Ti  Ti1  2  0.05352858  0.29316243  0.65498430  1
+  Ti  Ti2  2  0.19456452  0.83566593  0.93864672  1
+  Ti  Ti3  2  0.42260617  0.40734661  0.24507099  1
+  O  O4  1  0.00000000  0.50000000  0.00000000  1

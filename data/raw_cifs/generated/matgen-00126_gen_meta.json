@@ -1,0 +1,17 @@
+{
+  "material_id": "matgen-00126",
+  "formula": "Nb2 Fe2 O7",
+  "reduced_formula": "Nb2Fe2O7",
+  "chemsys": "Nb-Fe-O",
+  "n_atoms": 11,
+  "generation_time_s": 150.3519,
+  "is_predicted_duplicate": true,
+  "predicted_duplicate_of": "matgen-00115.cif",
+  "pre_check_time_s": 0.006999,
+  "rms_dist": [
+    0.011686402209496866,
+    0.018204568057159757
+  ],
+  "audit_mode": true,
+  "timestamp": "2026-12-01T00:34:50Z"
+}

@@ -1,0 +1,21 @@
+{
+  "material_id": "matgen-00081",
+  "formula": "O2Ta8",
+  "n_atoms": 10,
+  "converged": true,
+  "wall_time_s": 8.541,
+  "energy_total_ev": -109.810941,
+  "energy_per_atom_ev": -10.981094,
+  "max_force_ev_a": 0.036271,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00081_relaxed.cif",
+  "e_hull_ev_per_atom": 0.30168,
+  "e_form_per_atom_ev": -0.63536,
+  "decomposition_products": [
+    "Ta2O5 (mp-10390-r2SCAN)",
+    "Ta (mp-569794-r2SCAN)"
+  ],
+  "bulk_pass": false,
+  "bulk_stability_threshold_ev_per_atom": 0.08
+}

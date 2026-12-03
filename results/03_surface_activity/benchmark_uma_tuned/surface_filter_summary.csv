@@ -1,0 +1,7 @@
+material_id,formula,status,backend,model_used,matching_mode,surface_pass,overpotential_V,limiting_potential_V,dG1_eV,dG2_eV,dG3_eV,dG4_eV,dG_OH_eV,dG_O_eV,dG_OOH_eV,best_slab_id,best_site_type,n_slabs_evaluated,n_configs_evaluated,n_qc_passed,wall_time_s,error
+mp-2723,IrO2,ok,fairchem,uma-s-1p2p1,same_site,True,0.3585,1.5885,0.2692,1.524,1.5885,1.5383,0.2692,1.7932,3.3817,mp-2723_hkl_1_0_1_t06,bridge_s00,4,45,38,1233.483,
+mp-825,RuO2,ok,fairchem,uma-s-1p2p1,same_site,False,0.7241,1.9541,0.9519,0.4857,1.9541,1.5283,0.9519,1.4376,3.3917,mp-825_hkl_1_1_0_t04,bridge_s02,4,45,36,1150.839,
+mp-2657,TiO2,ok,fairchem,uma-s-1p2p1,same_site,False,0.8351,2.0651,1.7019,2.0651,0.808,0.345,1.7019,3.767,4.575,mp-2657_hkl_0_0_1_t02,ontop_s00,4,42,26,1100.855,
+mp-856,SnO2,ok,fairchem,uma-s-1p2p1,same_site,False,0.8407,2.0707,2.0707,2.0057,0.5818,0.2618,2.0707,4.0764,4.6582,mp-856_hkl_0_0_1_t02,ontop_s00,4,42,32,1147.006,
+matgen-00064,TiMnO4,ok,fairchem,uma-s-1p2p1,same_site,True,0.4335,1.6635,1.5665,1.1625,1.6635,0.5275,1.5665,2.729,4.3925,matgen-00064_hkl_1_0_0_t01,bridge_s01,4,45,35,871.567,
+matgen-00133,TaTi3O8,ok,fairchem,uma-s-1p2p1,same_site,False,1.2776,2.5076,-0.9435,1.4881,1.8678,2.5076,-0.9435,0.5446,2.4124,matgen-00133_hkl_0_1_0_t05,ontop_s00,4,48,39,1446.207,

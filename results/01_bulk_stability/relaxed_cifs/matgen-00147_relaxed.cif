@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       TiMnCrO6
+_chemical_formula_sum              "Ti1 Mn1 Cr1 O6"
+_cell_length_a       5.0601585992313325
+_cell_length_b       4.902523723003985
+_cell_length_c       5.200913688402303
+_cell_angle_alpha    80.01645733721428
+_cell_angle_beta     79.4108370348772
+_cell_angle_gamma    74.3244130994869
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.5444493536688302  0.7794136333860938  0.19445991721309006  1.0000
+  Mn  Mn1       1.0  0.032722370670521826  0.9688218201210123  0.519014678977838  1.0000
+  Cr  Cr1       1.0  0.24571599292361498  0.4348380322415792  0.845816430696543  1.0000
+  O   O1        1.0  0.2316795848105778  0.15270625994236048  0.7048145240197261  1.0000
+  O   O2        1.0  0.24966479483588663  0.09760131534591654  0.18235985779305391  1.0000
+  O   O3        1.0  0.3691463943701296  0.6115056172593959  0.4970217823963543  1.0000
+  O   O4        1.0  0.5126153601035575  0.49575135822804417  0.9733822184993127  1.0000
+  O   O5        1.0  0.7968644766573799  0.8636671837532266  0.3439512347342726  1.0000
+  O   O6        1.0  0.9451411219595053  0.7117507097223847  0.8609921956698245  1.0000

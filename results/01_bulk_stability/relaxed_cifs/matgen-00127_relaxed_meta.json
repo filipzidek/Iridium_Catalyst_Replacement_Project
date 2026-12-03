@@ -1,0 +1,21 @@
+{
+  "material_id": "matgen-00127",
+  "formula": "NbO3",
+  "n_atoms": 4,
+  "converged": true,
+  "wall_time_s": 1.508,
+  "energy_total_ev": -32.71401,
+  "energy_per_atom_ev": -8.178502,
+  "max_force_ev_a": 0.044265,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00127_relaxed.cif",
+  "e_hull_ev_per_atom": 0.19747,
+  "e_form_per_atom_ev": -2.45746,
+  "decomposition_products": [
+    "Nb2O5 (mp-581967-GGA)",
+    "O2 (mp-12957-GGA)"
+  ],
+  "bulk_pass": false,
+  "bulk_stability_threshold_ev_per_atom": 0.08
+}

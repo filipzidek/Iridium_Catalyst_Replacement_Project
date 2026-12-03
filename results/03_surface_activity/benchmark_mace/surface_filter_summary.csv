@@ -1,0 +1,5 @@
+material_id,formula,status,backend,model_used,matching_mode,surface_pass,overpotential_V,limiting_potential_V,dG1_eV,dG2_eV,dG3_eV,dG4_eV,dG_OH_eV,dG_O_eV,dG_OOH_eV,best_slab_id,best_site_type,n_slabs_evaluated,n_configs_evaluated,n_qc_passed,wall_time_s,error
+mp-2723,IrO2,ok,mace,mace-mp-medium,same_site,True,0.4082,1.6382,0.9183,1.6382,1.5833,0.7802,0.9183,2.5565,4.1398,mp-2723_hkl_1_0_0_t01,ontop_s00,2,24,22,1363.089,
+mp-825,RuO2,ok,mace,mace-mp-medium,same_site,False,0.7064,1.9364,1.0691,1.1989,1.9364,0.7156,1.0691,2.268,4.2044,mp-825_hkl_1_0_0_t01,ontop_s00,2,24,23,1269.31,
+mp-2657,TiO2,ok,mace,mace-mp-medium,per_slab_min,False,0.7299,1.9599,1.9599,1.5945,1.739,-0.3734,1.9599,3.5544,5.2934,mp-2657_hkl_1_0_0_t01,"min(OH:bridge_s02,O:bridge_s01,OOH:bridge_s02)",2,21,19,1348.415,
+mp-856,SnO2,ok,mace,mace-mp-medium,per_slab_min,False,0.7345,1.9645,1.9645,1.9198,1.352,-0.3163,1.9645,3.8843,5.2363,mp-856_hkl_1_0_0_t01,"min(OH:bridge_s02,O:bridge_s01,OOH:bridge_s01)",2,21,18,2593.686,

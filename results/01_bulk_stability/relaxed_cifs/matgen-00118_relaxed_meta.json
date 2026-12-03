@@ -1,0 +1,20 @@
+{
+  "material_id": "matgen-00118",
+  "formula": "Fe2Nb2O8",
+  "n_atoms": 12,
+  "converged": true,
+  "wall_time_s": 4.654,
+  "energy_total_ev": -95.984795,
+  "energy_per_atom_ev": -7.998733,
+  "max_force_ev_a": 0.040863,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00118_relaxed.cif",
+  "e_hull_ev_per_atom": 0.05502,
+  "e_form_per_atom_ev": -2.43887,
+  "decomposition_products": [
+    "NbFeO4 (mp-31761-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.08
+}

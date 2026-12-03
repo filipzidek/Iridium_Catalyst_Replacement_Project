@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Nb2FeO6
+_symmetry_space_group_name_H-M   P1
+_cell_length_a   3.09415090
+_cell_length_b   4.94977182
+_cell_length_c   7.74922895
+_cell_angle_alpha   90.79246343
+_cell_angle_beta   101.22502380
+_cell_angle_gamma   90.02129220
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nb2FeO6
+_chemical_formula_sum   'Nb2 Fe1 O6'
+_cell_volume   116.40001996
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.25541168  0.68084195  0.25676537  1
+  Nb  Nb1  1  0.53580117  0.15743476  0.91041714  1
+  Fe  Fe2  1  0.90529699  0.17452818  0.55272722  1
+  O  O3  1  0.03104866  0.93964403  0.81703502  1
+  O  O4  1  0.14806652  0.35404378  0.04127476  1
+  O  O5  1  0.34475660  0.94995285  0.42950699  1
+  O  O6  1  0.47510689  0.35742027  0.70178956  1
+  O  O7  1  0.69046226  0.84966537  0.11822466  1
+  O  O8  1  0.80409493  0.47054636  0.35275087  1

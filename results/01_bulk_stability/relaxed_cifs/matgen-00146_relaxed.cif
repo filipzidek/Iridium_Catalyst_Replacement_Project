@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       TiCrO2
+_chemical_formula_sum              "Ti1 Cr1 O2"
+_cell_length_a       3.049465635706913
+_cell_length_b       3.049465635706916
+_cell_length_c       5.4653515767234575
+_cell_angle_alpha    90.00000013035987
+_cell_angle_beta     89.99999986964043
+_cell_angle_gamma    120.00000004904977
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.0  0.9999999999999999  0.5000000000000001  1.0000
+  Cr  Cr1       1.0  3.193804904653048e-17  0.9999999999999999  0.0  1.0000
+  O   O1        1.0  0.33333333345402316  0.6666666665459783  0.6970244734111813  1.0000
+  O   O2        1.0  0.6666666665459765  0.3333333334540214  0.3029755265888185  1.0000

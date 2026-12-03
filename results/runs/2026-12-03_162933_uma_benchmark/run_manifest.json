@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-03_162933_uma_benchmark",
+  "created_at": "2026-12-03T16:46:43",
+  "stages": {
+    "surface_activity": {
+      "input_csv": null,
+      "cifs": [
+        "results/01_bulk_stability/relaxed_cifs/mp-2723_relaxed.cif",
+        "results/01_bulk_stability/relaxed_cifs/mp-825_relaxed.cif",
+        "results/01_bulk_stability/relaxed_cifs/mp-2657_relaxed.cif",
+        "results/01_bulk_stability/relaxed_cifs/mp-856_relaxed.cif"
+      ],
+      "backend": "fairchem",
+      "model_provenance": {
+        "backend": "fairchem",
+        "model": "uma-s-1p2p1",
+        "task": "oc22",
+        "inference_settings": "batch",
+        "device": "cuda",
+        "package_version": "2.26.0"
+      },
+      "overpotential_threshold_V": 0.5,
+      "mock_mode": false,
+      "total": 4,
+      "passed": 0,
+      "failed": 4,
+      "wall_time_s": 1016.92
+    }
+  },
+  "updated_at": "2026-12-03T16:46:43"
+}

@@ -1,0 +1,13 @@
+{
+  "material_id": "matgen-00169",
+  "formula": "Mn2O4Sn2Ta4",
+  "n_atoms": 12,
+  "converged": true,
+  "wall_time_s": 7.869,
+  "energy_total_ev": -100.301741,
+  "energy_per_atom_ev": -8.358478,
+  "max_force_ev_a": 0.015185,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00169_relaxed.cif"
+}

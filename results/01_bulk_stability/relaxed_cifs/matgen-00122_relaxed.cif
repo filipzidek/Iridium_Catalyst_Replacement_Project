@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Nb2FeO6
+_chemical_formula_sum              "Nb2 Fe1 O6"
+_cell_length_a       3.125838860090538
+_cell_length_b       4.913439298270836
+_cell_length_c       7.756087701332035
+_cell_angle_alpha    91.09816428712469
+_cell_angle_beta     101.48077047473522
+_cell_angle_gamma    90.07134170581989
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.2534262724548851  0.6816304213513922  0.2540702179122113  1.0000
+  Nb  Nb2       1.0  0.5666019670810866  0.16046938920765727  0.9133903146068284  1.0000
+  Fe  Fe1       1.0  0.8987857653136078  0.17946386785241455  0.548564713140797  1.0000
+  O   O1        1.0  0.032922174043852406  0.9451124429932052  0.8249558013673679  1.0000
+  O   O2        1.0  0.14422509118954663  0.35373277964743  0.04443604701713602  1.0000
+  O   O3        1.0  0.3381152890270728  0.9495594987817849  0.4298689999552574  1.0000
+  O   O4        1.0  0.4753952477685639  0.3507455633148996  0.7019956227719392  1.0000
+  O   O5        1.0  0.6831100799355991  0.844312365449827  0.11572816866793768  1.0000
+  O   O6        1.0  0.7974638131857862  0.46905122140138067  0.3474817045605314  1.0000

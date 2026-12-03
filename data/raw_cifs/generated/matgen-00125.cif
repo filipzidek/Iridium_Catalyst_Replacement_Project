@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Nb2Fe7O11
+_symmetry_space_group_name_H-M   P1
+_cell_length_a   5.54595153
+_cell_length_b   5.68465793
+_cell_length_c   8.38641262
+_cell_angle_alpha   102.01816406
+_cell_angle_beta   100.62731997
+_cell_angle_gamma   103.92651410
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nb2Fe7O11
+_chemical_formula_sum   'Nb2 Fe7 O11'
+_cell_volume   243.21990744
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.24579751  0.12800014  0.42550492  1
+  Nb  Nb1  1  0.71904242  0.87925582  0.15761608  1
+  Fe  Fe2  1  0.01909643  0.55121949  0.15077007  1
+  Fe  Fe3  1  0.12527859  0.65489459  0.83342604  1
+  Fe  Fe4  1  0.33518583  0.21191674  0.06805235  1
+  Fe  Fe5  1  0.45845211  0.70978427  0.49638736  1
+  Fe  Fe6  1  0.52668941  0.42665231  0.77847145  1
+  Fe  Fe7  1  0.77472346  0.02522123  0.82984933  1
+  Fe  Fe8  1  0.86067830  0.48940855  0.46647340  1
+  O  O9  1  0.01003122  0.89091252  0.02865899  1
+  O  O10  1  0.06018656  0.35115778  0.93104195  1
+  O  O11  1  0.22074509  0.46202749  0.60190371  1
+  O  O12  1  0.41333127  0.85177840  0.28276873  1
+  O  O13  1  0.46551692  0.36553580  0.33611882  1
+  O  O14  1  0.48444277  0.92897061  0.95298474  1
+  O  O15  1  0.50121373  0.08775246  0.62493116  1
+  O  O16  1  0.61530665  0.49632078  0.03220522  1
+  O  O17  1  0.77252829  0.67568588  0.67986557  1
+  O  O18  1  0.93302827  0.23811144  0.27912432  1
+  O  O19  1  0.95357881  0.79666609  0.36426222  1

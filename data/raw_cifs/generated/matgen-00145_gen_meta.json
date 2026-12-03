@@ -1,0 +1,14 @@
+{
+  "material_id": "matgen-00145",
+  "formula": "Mn1 Cr2 O4",
+  "reduced_formula": "MnCr2O4",
+  "chemsys": "Ti-Cr-Mn-O",
+  "n_atoms": 7,
+  "generation_time_s": 127.1164,
+  "is_predicted_duplicate": false,
+  "predicted_duplicate_of": null,
+  "pre_check_time_s": 0.0,
+  "rms_dist": null,
+  "audit_mode": true,
+  "timestamp": "2026-12-01T02:13:15Z"
+}

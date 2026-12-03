@@ -1,0 +1,20 @@
+{
+  "material_id": "matgen-00124",
+  "formula": "Fe12O12",
+  "n_atoms": 24,
+  "converged": true,
+  "wall_time_s": 6.045,
+  "energy_total_ev": -160.165856,
+  "energy_per_atom_ev": -6.673577,
+  "max_force_ev_a": 0.038463,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00124_relaxed.cif",
+  "e_hull_ev_per_atom": 0.04543,
+  "e_form_per_atom_ev": -1.43609,
+  "decomposition_products": [
+    "FeO (mp-1274279-GGA+U)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.08
+}

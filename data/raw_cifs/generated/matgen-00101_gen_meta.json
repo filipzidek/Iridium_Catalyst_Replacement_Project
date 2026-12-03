@@ -1,0 +1,17 @@
+{
+  "material_id": "matgen-00101",
+  "formula": "Sn1 Sb1 O3",
+  "reduced_formula": "SnSbO3",
+  "chemsys": "Sn-Sb-Ni-O",
+  "n_atoms": 5,
+  "generation_time_s": 81.5059,
+  "is_predicted_duplicate": true,
+  "predicted_duplicate_of": "matgen-00049.cif",
+  "pre_check_time_s": 0.008449,
+  "rms_dist": [
+    0.028072708454840025,
+    0.041680463933447535
+  ],
+  "audit_mode": true,
+  "timestamp": "2026-11-30T23:41:28Z"
+}

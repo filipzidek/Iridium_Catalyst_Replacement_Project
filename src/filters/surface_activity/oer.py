@@ -11,6 +11,34 @@ def adsorption_energy(e_ads_slab: float, e_clean_slab: float, reference_e: float
     return float(e_ads_slab - e_clean_slab - reference_e)
 
 
+def che_reference_energy(species: str, e_h2o: float, e_h2: float) -> float:
+    """Compute gas-phase CHE reference energy E(ref) relative to H2O and H2.
+
+    Stoichiometries:
+        *OH:  H2O - 0.5 H2
+        *O:   H2O - H2
+        *OOH: 2 H2O - 1.5 H2
+    """
+    sp = species.upper()
+    if sp == "OH":
+        return float(e_h2o - 0.5 * e_h2)
+    if sp == "O":
+        return float(e_h2o - e_h2)
+    if sp == "OOH":
+        return float(2.0 * e_h2o - 1.5 * e_h2)
+    raise ValueError(f"Unsupported OER intermediate species: {species!r}")
+
+
+def adsorption_free_energy(
+    e_ads_slab: float,
+    e_clean_slab: float,
+    e_ref: float,
+    zpe_ts_corr: float = 0.0,
+) -> float:
+    """Compute CHE adsorption free energy: dG = dE + (ZPE - TS)."""
+    return float(adsorption_energy(e_ads_slab, e_clean_slab, e_ref) + zpe_ts_corr)
+
+
 def oer_free_energies(
     dG_oh: float,
     dG_o: float,

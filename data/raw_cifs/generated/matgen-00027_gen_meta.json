@@ -1,0 +1,14 @@
+{
+  "material_id": "matgen-00027",
+  "formula": "Ta2 Mn2 O8",
+  "reduced_formula": "TaMnO4",
+  "chemsys": "Ta-Co-O",
+  "n_atoms": 12,
+  "generation_time_s": 120.8052,
+  "is_predicted_duplicate": false,
+  "predicted_duplicate_of": null,
+  "pre_check_time_s": 0.016309,
+  "rms_dist": null,
+  "audit_mode": true,
+  "timestamp": "2026-11-26T23:37:09Z"
+}

@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Ti3MnCr2O10
+_symmetry_space_group_name_H-M   Cm
+_cell_length_a   9.89441823
+_cell_length_b   3.82598217
+_cell_length_c   9.93428802
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.01954199
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   8
+_chemical_formula_structural   Ti3MnCr2O10
+_chemical_formula_sum   'Ti6 Mn2 Cr4 O20'
+_cell_volume   376.07107214
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  2  0.02561975  0.50000000  0.39466059  1
+  Ti  Ti1  2  0.14930151  0.00000000  0.90087253  1
+  Ti  Ti2  2  0.20252396  0.00000000  0.59407401  1
+  Mn  Mn3  2  0.47825333  0.00000000  0.08771354  1
+  Cr  Cr4  2  0.19376640  0.00000000  0.21142077  1
+  Cr  Cr5  2  0.48378536  0.00000000  0.70973706  1
+  O  O6  2  0.02589056  0.00000000  0.08072233  1
+  O  O7  2  0.03181638  0.00000000  0.72101817  1
+  O  O8  2  0.08468427  0.50000000  0.89730012  1
+  O  O9  2  0.08954932  0.00000000  0.40459889  1
+  O  O10  2  0.15177374  0.50000000  0.58159000  1
+  O  O11  2  0.15389441  0.50000000  0.23638099  1
+  O  O12  2  0.27945979  0.00000000  0.03337932  1
+  O  O13  2  0.29058270  0.00000000  0.77089339  1
+  O  O14  2  0.38505084  0.00000000  0.53422582  1
+  O  O15  2  0.38551126  0.00000000  0.27318305  1

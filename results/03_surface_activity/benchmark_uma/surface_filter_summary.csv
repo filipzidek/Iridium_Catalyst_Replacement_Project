@@ -1,0 +1,5 @@
+material_id,formula,status,backend,model_used,matching_mode,surface_pass,overpotential_V,limiting_potential_V,dG1_eV,dG2_eV,dG3_eV,dG4_eV,dG_OH_eV,dG_O_eV,dG_OOH_eV,best_slab_id,best_site_type,n_slabs_evaluated,n_configs_evaluated,n_qc_passed,wall_time_s,error
+mp-2723,IrO2,ok,fairchem,uma-s-1p2p1,per_slab_min,False,0.5029,1.7329,-0.0128,1.5048,1.6951,1.7329,-0.0128,1.492,3.1871,mp-2723_hkl_1_0_0_t01,"min(OH:bridge_s02,O:bridge_s00,OOH:ontop_s00)",2,24,19,286.408,
+mp-825,RuO2,ok,fairchem,uma-s-1p2p1,same_site,False,1.1899,2.4199,0.4627,2.4199,1.778,0.2594,0.4627,2.8826,4.6606,mp-825_hkl_1_0_0_t01,bridge_s00,2,24,20,282.253,
+mp-2657,TiO2,ok,fairchem,uma-s-1p2p1,same_site,False,0.8352,2.0652,1.7019,2.0652,0.8079,0.345,1.7019,3.7671,4.575,mp-2657_hkl_0_0_1_t02,ontop_s00,2,21,15,229.015,
+mp-856,SnO2,ok,fairchem,uma-s-1p2p1,same_site,False,0.8407,2.0707,2.0707,2.0057,0.5818,0.2618,2.0707,4.0764,4.6582,mp-856_hkl_0_0_1_t02,ontop_s00,2,21,16,219.209,

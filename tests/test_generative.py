@@ -76,6 +76,28 @@ class TestCrystalGeneration(unittest.TestCase):
         self.assertFalse(is_valid)
         self.assertIn("Missing Oxygen", reason)
 
+    def test_validator_enforces_allowed_chemsys_elements(self):
+        """Verify that structures containing out-of-space contaminant elements are rejected."""
+        lattice = Lattice.cubic(4.0)
+        # Contaminant Carbon inside Ti-Mn-O
+        bad_struct = Structure(
+            lattice,
+            ["Ti", "C", "O", "O"],
+            [[0.0, 0.0, 0.0], [0.5, 0.5, 0.5], [0.5, 0.0, 0.0], [0.0, 0.5, 0.0]],
+        )
+        is_valid, reason = self.validator.is_valid(bad_struct, allowed_elements={"Ti", "Mn", "O"})
+        self.assertFalse(is_valid)
+        self.assertIn("Out-of-space elements detected", reason)
+
+        # Valid sub-oxide phase (TiO2) inside Ti-Mn-O should pass
+        sub_oxide = Structure(
+            Lattice.tetragonal(4.59, 2.96),
+            ["Ti", "Ti", "O", "O", "O", "O"],
+            [[0.0, 0.0, 0.0], [0.5, 0.5, 0.5], [0.3, 0.3, 0.0], [0.7, 0.7, 0.0], [0.2, 0.8, 0.5], [0.8, 0.2, 0.5]],
+        )
+        is_valid_sub, _ = self.validator.is_valid(sub_oxide, allowed_elements={"Ti", "Mn", "O"})
+        self.assertTrue(is_valid_sub)
+
     def test_synthetic_cif_generation(self):
         """Verify synthetic test crystal generation and sequential CIF serialization (matgen-00001)."""
         with tempfile.TemporaryDirectory() as tmp_dir:

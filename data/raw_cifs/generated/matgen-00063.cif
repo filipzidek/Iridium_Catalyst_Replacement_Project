@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_Ta3Ti4O11
+_symmetry_space_group_name_H-M   Cm
+_cell_length_a   16.44745551
+_cell_length_b   2.88997028
+_cell_length_c   9.74058112
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   126.08543127
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   8
+_chemical_formula_structural   Ta3Ti4O11
+_chemical_formula_sum   'Ta6 Ti8 O22'
+_cell_volume   374.16519947
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  2  0.12150569  0.50000000  0.30123174  1
+  Ta  Ta1  2  0.20630056  0.50000000  0.74324304  1
+  Ta  Ta2  2  0.47528177  0.50000000  0.40368813  1
+  Ti  Ti3  2  0.09574379  0.00000000  0.90943202  1
+  Ti  Ti4  2  0.26555625  0.50000000  0.20204931  1
+  Ti  Ti5  2  0.35141051  0.00000000  0.58463842  1
+  Ti  Ti6  2  0.43176195  0.50000000  0.95502779  1
+  O  O7  2  0.00163574  0.00000000  0.20971775  1
+  O  O8  2  0.05769396  0.50000000  0.03590989  1
+  O  O9  2  0.08648045  0.50000000  0.47537845  1
+  O  O10  2  0.08806366  0.00000000  0.68124986  1
+  O  O11  2  0.19629028  0.50000000  0.94838267  1
+  O  O12  2  0.21755132  0.00000000  0.30216277  1
+  O  O13  2  0.25296010  0.50000000  0.56401911  1
+  O  O14  2  0.32190558  0.00000000  0.86686502  1
+  O  O15  2  0.36810656  0.00000000  0.23828173  1
+  O  O16  2  0.37991297  0.50000000  0.46841633  1
+  O  O17  2  0.44029009  0.50000000  0.76013927  1

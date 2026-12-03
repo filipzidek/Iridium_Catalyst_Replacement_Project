@@ -1,0 +1,43 @@
+{
+  "material_id": "matgen-00113",
+  "formula": "Fe2Nb2O8",
+  "chemsys": "Fe-Nb-O",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00113_relaxed.cif",
+  "updated_at": "2026-12-01T04:50:22",
+  "summary": {
+    "bulk_pass": true,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 1,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "matgen-00113",
+    "formula": "Fe2Nb2O8",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 11.517,
+    "energy_total_ev": -96.264944,
+    "energy_per_atom_ev": -8.022079,
+    "max_force_ev_a": 0.030246,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00113_relaxed.cif",
+    "e_hull_ev_per_atom": 0.03168,
+    "e_form_per_atom_ev": -2.46222,
+    "decomposition_products": [
+      "NbFeO4 (mp-31761-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "run_id": "2026-12-01_045022"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-01_045022",
+      "timestamp": "2026-12-01T04:50:22",
+      "status": "ok"
+    }
+  ]
+}

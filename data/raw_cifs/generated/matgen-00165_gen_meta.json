@@ -1,0 +1,14 @@
+{
+  "material_id": "matgen-00165",
+  "formula": "Ta2 Mn2 Sn1 O9",
+  "reduced_formula": "Ta2Mn2SnO9",
+  "chemsys": "Ta-Sn-Mn-O",
+  "n_atoms": 14,
+  "generation_time_s": 106.6739,
+  "is_predicted_duplicate": false,
+  "predicted_duplicate_of": null,
+  "pre_check_time_s": 0.0,
+  "rms_dist": null,
+  "audit_mode": true,
+  "timestamp": "2026-12-01T03:01:33Z"
+}

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Mn4O4
+_chemical_formula_sum              "Mn4 O4"
+_cell_length_a       4.520250902640693
+_cell_length_b       4.520250902640688
+_cell_length_c       4.520250902640694
+_cell_angle_alpha    90.00000000000024
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  4.931553158262177e-17  9.629248513033767e-17  0.5000000000000002  1.0000
+  Mn  Mn2       1.0  0.5000000000000002  1.0227163780730291e-16  3.175341199084833e-17  1.0000
+  Mn  Mn3       1.0  5.0658850165211815e-17  0.5000000000000002  1.4724132538460486e-17  1.0000
+  Mn  Mn4       1.0  0.5000000000000002  0.5000000000000002  0.5  1.0000
+  O   O1        1.0  3.3698746314056456e-17  8.163051214927471e-17  2.3424796609779533e-17  1.0000
+  O   O2        1.0  0.5000000000000002  0.5000000000000002  4.420047136649471e-19  1.0000
+  O   O3        1.0  0.5000000000000002  7.003772877169964e-17  0.5000000000000002  1.0000
+  O   O4        1.0  4.111225679573463e-17  0.5000000000000002  0.5  1.0000

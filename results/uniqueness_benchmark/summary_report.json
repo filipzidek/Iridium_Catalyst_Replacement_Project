@@ -1,34 +1,34 @@
 {
-  "benchmark_timestamp": "2026-11-24T17:39:25Z",
-  "total_crystals_generated": 2,
+  "benchmark_timestamp": "2026-12-01T03:50:27Z",
+  "total_crystals_generated": 112,
   "confusion_matrix": {
-    "true_positives_correct_duplicate_flags": 0,
-    "false_positives_flagged_wrong_lost_discoveries": 0,
-    "true_negatives_correct_unique_passes": 0,
-    "false_negatives_escaped_duplicates": 2,
-    "precision": 0.0,
-    "recall": 0.0,
-    "false_reject_rate": 0.0
+    "true_positives_correct_duplicate_flags": 6,
+    "false_positives_flagged_wrong_lost_discoveries": 4,
+    "true_negatives_correct_unique_passes": 102,
+    "false_negatives_escaped_duplicates": 0,
+    "precision": 0.6,
+    "recall": 1.0,
+    "false_reject_rate": 0.4
   },
   "ground_truth_totals": {
-    "total_actual_unique_crystals": 0,
-    "total_actual_duplicate_crystals": 2
+    "total_actual_unique_crystals": 106,
+    "total_actual_duplicate_crystals": 6
   },
   "wall_time_seconds": {
-    "total_generation_time_s": 0.0,
-    "total_relaxation_time_s": 16.91,
-    "total_combined_time_s": 16.91,
-    "total_pre_check_time_s": 0.0,
-    "avg_generation_time_per_crystal_s": 0.0,
-    "avg_relaxation_time_per_crystal_s": 8.45,
-    "avg_pre_check_time_per_crystal_ms": 0.0,
-    "wasted_generation_time_on_duplicates_s": 0.0,
-    "wasted_relaxation_time_on_duplicates_s": 16.91
+    "total_generation_time_s": 12736.34,
+    "total_relaxation_time_s": 1648.26,
+    "total_combined_time_s": 14384.6,
+    "total_pre_check_time_s": 0.5304,
+    "avg_generation_time_per_crystal_s": 113.72,
+    "avg_relaxation_time_per_crystal_s": 14.72,
+    "avg_pre_check_time_per_crystal_ms": 4.735,
+    "wasted_generation_time_on_duplicates_s": 621.34,
+    "wasted_relaxation_time_on_duplicates_s": 38.8
   },
   "early_rejection_tradeoff": {
-    "potential_relaxation_time_saved_s": 0.0,
-    "lost_unique_discoveries_count": 0,
-    "discovery_rate_without_early_rejection_per_gpu_hour": 0.0,
-    "discovery_rate_with_early_rejection_per_gpu_hour": 0.0
+    "potential_relaxation_time_saved_s": 88.32,
+    "lost_unique_discoveries_count": 4,
+    "discovery_rate_without_early_rejection_per_gpu_hour": 26.53,
+    "discovery_rate_with_early_rejection_per_gpu_hour": 25.68
   }
 }

@@ -1,0 +1,14 @@
+{
+  "material_id": "matgen-00094",
+  "formula": "Ta6 Co1 O1",
+  "reduced_formula": "Ta6CoO",
+  "chemsys": "Ta-Co-O",
+  "n_atoms": 8,
+  "generation_time_s": 124.7207,
+  "is_predicted_duplicate": false,
+  "predicted_duplicate_of": null,
+  "pre_check_time_s": 0.0,
+  "rms_dist": null,
+  "audit_mode": true,
+  "timestamp": "2026-11-30T23:22:43Z"
+}

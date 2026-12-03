@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_NaTa2CoO6
+_symmetry_space_group_name_H-M   P1
+_cell_length_a   5.24900721
+_cell_length_b   5.40590979
+_cell_length_c   5.43509722
+_cell_angle_alpha   75.50331343
+_cell_angle_beta   71.36174804
+_cell_angle_gamma   83.18636262
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaTa2CoO6
+_chemical_formula_sum   'Na1 Ta2 Co1 O6'
+_cell_volume   141.35798973
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.11316314  0.31737170  0.99799365  1
+  Ta  Ta1  1  0.24437709  0.91244686  0.58602315  1
+  Ta  Ta2  1  0.64763105  0.81918818  0.93597275  1
+  Co  Co3  1  0.73670214  0.41436180  0.57144386  1
+  O  O4  1  0.36948222  0.98538136  0.20676456  1
+  O  O5  1  0.41390669  0.63738883  0.80946964  1
+  O  O6  1  0.47818133  0.11989751  0.65487146  1
+  O  O7  1  0.74556738  0.57461125  0.19701383  1
+  O  O8  1  0.92656207  0.09681375  0.78983456  1
+  O  O9  1  0.95607334  0.67653161  0.64790541  1

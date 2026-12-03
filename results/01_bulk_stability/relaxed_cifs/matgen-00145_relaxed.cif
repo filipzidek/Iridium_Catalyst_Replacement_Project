@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       MnCr2O4
+_chemical_formula_sum              "Mn1 Cr2 O4"
+_cell_length_a       5.124062482715458
+_cell_length_b       3.0404633899384046
+_cell_length_c       5.364321191625031
+_cell_angle_alpha    89.99999999999997
+_cell_angle_beta     106.26206988436775
+_cell_angle_gamma    90.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.5000000000000002  0.5000000000000006  0.9999999999999993  1.0000
+  Cr  Cr1       1.0  7.185156284848156e-16  0.5000000000000003  0.49999999999999956  1.0000
+  Cr  Cr2       1.0  0.5000000000000006  3.8534585208284404e-16  0.4999999999999996  1.0000
+  O   O1        1.0  0.23439280703218118  0.999999999999999  0.712752682164675  1.0000
+  O   O2        1.0  0.76560719296782  1.5681795293902808e-15  0.28724731783532376  1.0000
+  O   O3        1.0  0.2814464089437233  0.5000000000000017  0.29396874125430716  1.0000
+  O   O4        1.0  0.7185535910562777  0.4999999999999989  0.7060312587456916  1.0000

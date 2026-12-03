@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ta7O9
+_symmetry_space_group_name_H-M   P1
+_cell_length_a   4.95587783
+_cell_length_b   4.99703374
+_cell_length_c   8.93291855
+_cell_angle_alpha   74.20047617
+_cell_angle_beta   74.19831839
+_cell_angle_gamma   60.62538265
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta7O9
+_chemical_formula_sum   'Ta7 O9'
+_cell_volume   182.93838477
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.01413013  0.48132229  0.53528911  1
+  Ta  Ta1  1  0.12474687  0.92813444  0.19259270  1
+  Ta  Ta2  1  0.34303635  0.81112164  0.54407322  1
+  Ta  Ta3  1  0.46398565  0.26517513  0.18822338  1
+  Ta  Ta4  1  0.56622100  0.03475837  0.88108814  1
+  Ta  Ta5  1  0.68080747  0.14842230  0.53592324  1
+  Ta  Ta6  1  0.89439458  0.36776072  0.88563466  1
+  O  O7  1  0.07957639  0.19526203  0.36043710  1
+  O  O8  1  0.18084313  0.32070974  0.03577994  1
+  O  O9  1  0.28581437  0.08842883  0.71463025  1
+  O  O10  1  0.40252361  0.54071939  0.35997429  1
+  O  O11  1  0.50253153  0.65306211  0.03647772  1
+  O  O12  1  0.62071013  0.42734960  0.71466994  1
+  O  O13  1  0.73339123  0.87768579  0.36125013  1
+  O  O14  1  0.85610437  0.97053957  0.03724335  1
+  O  O15  1  0.95402658  0.75532866  0.71526444  1

@@ -1,0 +1,14 @@
+{
+  "material_id": "matgen-00172",
+  "formula": "Mn1 Sn1 O2",
+  "reduced_formula": "MnSnO2",
+  "chemsys": "Ta-Sn-Mn-O",
+  "n_atoms": 4,
+  "generation_time_s": 105.2884,
+  "is_predicted_duplicate": false,
+  "predicted_duplicate_of": null,
+  "pre_check_time_s": 0.0,
+  "rms_dist": null,
+  "audit_mode": true,
+  "timestamp": "2026-12-01T03:15:06Z"
+}

@@ -1,0 +1,14 @@
+{
+  "material_id": "matgen-00018",
+  "formula": "Ti1 Mn3 O6",
+  "reduced_formula": "TiMn3O6",
+  "chemsys": "Ti-Mn-O",
+  "n_atoms": 10,
+  "generation_time_s": 649.3737,
+  "is_predicted_duplicate": false,
+  "predicted_duplicate_of": null,
+  "pre_check_time_s": 0.0,
+  "rms_dist": null,
+  "audit_mode": true,
+  "timestamp": "2026-11-26T23:15:57Z"
+}

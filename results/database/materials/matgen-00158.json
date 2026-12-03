@@ -1,0 +1,46 @@
+{
+  "material_id": "matgen-00158",
+  "formula": "Cr3Mn3O18Ti6",
+  "chemsys": "Cr-Mn-O-Ti",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00158_relaxed.cif",
+  "updated_at": "2026-12-01T04:50:22",
+  "summary": {
+    "bulk_pass": true,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 1,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "matgen-00158",
+    "formula": "Cr3Mn3O18Ti6",
+    "n_atoms": 30,
+    "converged": true,
+    "wall_time_s": 16.89,
+    "energy_total_ev": -256.065277,
+    "energy_per_atom_ev": -8.535509,
+    "max_force_ev_a": 0.019959,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00158_relaxed.cif",
+    "e_hull_ev_per_atom": 0.04837,
+    "e_form_per_atom_ev": -2.88503,
+    "decomposition_products": [
+      "TiMnO3 (mp-19082-r2SCAN)",
+      "MnCr2O4 (mp-28226-r2SCAN)",
+      "TiO2 (mp-390-r2SCAN)",
+      "Cr (mp-90-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "run_id": "2026-12-01_045022"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-01_045022",
+      "timestamp": "2026-12-01T04:50:22",
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Ta3O
+_symmetry_space_group_name_H-M   Pm
+_cell_length_a   5.03542969
+_cell_length_b   2.85639948
+_cell_length_c   16.71570587
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.13982513
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   6
+_chemical_formula_structural   Ta3O
+_chemical_formula_sum   'Ta12 O4'
+_cell_volume   240.42460376
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.01685754  0.00000000  0.17090786  1
+  Ta  Ta1  1  0.02319174  0.00000000  0.98251168  1
+  Ta  Ta2  1  0.04264015  0.50000000  0.82392624  1
+  Ta  Ta3  1  0.04335208  0.00000000  0.66824859  1
+  Ta  Ta4  1  0.04422670  0.50000000  0.32469642  1
+  Ta  Ta5  1  0.05508117  0.50000000  0.51801893  1
+  Ta  Ta6  1  0.51788664  0.00000000  0.07241398  1
+  Ta  Ta7  1  0.53211516  0.00000000  0.26350623  1
+  Ta  Ta8  1  0.54806513  0.50000000  0.42246211  1
+  Ta  Ta9  1  0.55133700  0.50000000  0.91640723  1
+  Ta  Ta10  1  0.55408818  0.00000000  0.57577482  1
+  Ta  Ta11  1  0.56753105  0.50000000  0.72849700  1
+  O  O12  1  0.04604622  0.00000000  0.42124110  1
+  O  O13  1  0.17492507  0.50000000  0.07893479  1
+  O  O14  1  0.39266422  0.00000000  0.81707686  1
+  O  O15  1  0.67388296  0.50000000  0.16341448  1

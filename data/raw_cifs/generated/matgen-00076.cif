@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_TiMn7O12
+_symmetry_space_group_name_H-M   Cm
+_cell_length_a   11.59426182
+_cell_length_b   3.64746703
+_cell_length_c   11.91685200
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   94.17756608
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   8
+_chemical_formula_structural   TiMn7O12
+_chemical_formula_sum   'Ti2 Mn14 O24'
+_cell_volume   502.62096683
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+  2  'x, -y, z'
+  3  'x+1/2, y+1/2, z'
+  4  'x+1/2, -y+1/2, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  2  0.15447754  0.00000000  0.34731603  1
+  Mn  Mn1  2  0.01754567  0.00000000  0.60736352  1
+  Mn  Mn2  2  0.02964395  0.50000000  0.16210830  1
+  Mn  Mn3  2  0.13377579  0.50000000  0.78396341  1
+  Mn  Mn4  2  0.23027590  0.00000000  0.00207168  1
+  Mn  Mn5  2  0.30076259  0.00000000  0.60659751  1
+  Mn  Mn6  2  0.35609707  0.50000000  0.34140801  1
+  Mn  Mn7  2  0.44925652  0.50000000  0.95045062  1
+  O  O8  2  0.00017863  0.50000000  0.64401639  1
+  O  O9  2  0.00186233  0.00000000  0.27511626  1
+  O  O10  2  0.00802387  0.50000000  0.87855203  1
+  O  O11  2  0.09405918  0.00000000  0.07389450  1
+  O  O12  2  0.11763671  0.00000000  0.75477658  1
+  O  O13  2  0.14683366  0.00000000  0.49602532  1
+  O  O14  2  0.17506278  0.50000000  0.29556388  1
+  O  O15  2  0.24319893  0.50000000  0.92915340  1
+  O  O16  2  0.25865325  0.50000000  0.68799698  1
+  O  O17  2  0.32306287  0.00000000  0.32444817  1
+  O  O18  2  0.38142020  0.50000000  0.50970989  1
+  O  O19  2  0.38799009  0.00000000  0.04737264  1

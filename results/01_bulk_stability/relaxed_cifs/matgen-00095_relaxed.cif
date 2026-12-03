@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ta2O4
+_chemical_formula_sum              "Ta2 O4"
+_cell_length_a       3.492117678065702
+_cell_length_b       3.492117678065708
+_cell_length_c       4.928266527893549
+_cell_angle_alpha    89.99999999999994
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  1.7079954272225998e-16  0.9999999999999997  3.698978437997369e-17  1.0000
+  Ta  Ta2       1.0  0.5000000000000001  0.5000000000000007  0.4999999999999998  1.0000
+  O   O1        1.0  2.5277811124094796e-17  0.49999999999999917  0.25114971538887537  1.0000
+  O   O2        1.0  5.375025215802339e-17  0.5000000000000007  0.7511497153888756  1.0000
+  O   O3        1.0  0.5000000000000002  1.404113216074408e-15  0.2488502846111245  1.0000
+  O   O4        1.0  0.5000000000000003  0.9999999999999999  0.748850284611124  1.0000

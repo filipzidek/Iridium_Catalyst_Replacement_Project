@@ -1,0 +1,17 @@
+{
+  "material_id": "matgen-00069",
+  "formula": "Ti1 Mn1 O2",
+  "reduced_formula": "TiMnO2",
+  "chemsys": "Ti-Mn-O",
+  "n_atoms": 4,
+  "generation_time_s": 67.2264,
+  "is_predicted_duplicate": true,
+  "predicted_duplicate_of": "matgen-00015.cif",
+  "pre_check_time_s": 0.005754,
+  "rms_dist": [
+    0.0013631336163282912,
+    0.001974003800819981
+  ],
+  "audit_mode": true,
+  "timestamp": "2026-11-30T22:05:15Z"
+}

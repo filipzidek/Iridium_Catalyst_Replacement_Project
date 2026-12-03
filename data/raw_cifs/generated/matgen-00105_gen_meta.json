@@ -1,0 +1,14 @@
+{
+  "material_id": "matgen-00105",
+  "formula": "Ni1 Sb2 O6",
+  "reduced_formula": "Ni(SbO3)2",
+  "chemsys": "Sn-Sb-Ni-O",
+  "n_atoms": 9,
+  "generation_time_s": 142.2261,
+  "is_predicted_duplicate": false,
+  "predicted_duplicate_of": null,
+  "pre_check_time_s": 0.006,
+  "rms_dist": null,
+  "audit_mode": true,
+  "timestamp": "2026-11-30T23:50:03Z"
+}

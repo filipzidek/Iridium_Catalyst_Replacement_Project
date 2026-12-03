@@ -1,0 +1,17 @@
+{
+  "material_id": "matgen-00041",
+  "formula": "Ta2 C1 O1",
+  "reduced_formula": "Ta2CO",
+  "chemsys": "Ta-Co-O",
+  "n_atoms": 4,
+  "generation_time_s": 81.6524,
+  "is_predicted_duplicate": true,
+  "predicted_duplicate_of": "matgen-00035.cif",
+  "pre_check_time_s": 0.008423,
+  "rms_dist": [
+    0.0014730725779355622,
+    0.0019488366648049015
+  ],
+  "audit_mode": true,
+  "timestamp": "2026-11-27T00:14:36Z"
+}

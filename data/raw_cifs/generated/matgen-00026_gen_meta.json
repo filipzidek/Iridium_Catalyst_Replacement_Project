@@ -1,0 +1,14 @@
+{
+  "material_id": "matgen-00026",
+  "formula": "Na1 Ta2 Co1 O6",
+  "reduced_formula": "NaTa2CoO6",
+  "chemsys": "Ta-Co-O",
+  "n_atoms": 10,
+  "generation_time_s": 120.8052,
+  "is_predicted_duplicate": false,
+  "predicted_duplicate_of": null,
+  "pre_check_time_s": 0.0,
+  "rms_dist": null,
+  "audit_mode": true,
+  "timestamp": "2026-11-26T23:37:09Z"
+}

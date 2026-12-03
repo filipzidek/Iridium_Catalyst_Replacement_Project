@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       TaTi7O2
+_chemical_formula_sum              "Ta1 Ti7 O2"
+_cell_length_a       4.091051489689267
+_cell_length_b       4.158770624916596
+_cell_length_c       8.629898493168932
+_cell_angle_alpha    90.00000000000004
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.9999999999999999  0.5000000000000004  0.49045797282202064  1.0000
+  Ti  Ti1       1.0  0.0  0.9999999999999999  0.2109018214112042  1.0000
+  Ti  Ti2       1.0  0.0  8.834822576752432e-17  0.7160700463187609  1.0000
+  Ti  Ti3       1.0  0.0  0.5000000000000004  0.9808116697224025  1.0000
+  Ti  Ti4       1.0  0.4999999999999999  7.458308976768413e-17  0.4798491482482671  1.0000
+  Ti  Ti5       1.0  0.4999999999999999  0.9999999999999999  0.9887772760634315  1.0000
+  Ti  Ti6       1.0  0.4999999999999999  0.5000000000000004  0.22123287152798854  1.0000
+  Ti  Ti7       1.0  0.4999999999999999  0.5000000000000004  0.7132604874842827  1.0000
+  O   O1        1.0  0.9999999999999999  5.0260098880592604e-17  0.9805349083227277  1.0000
+  O   O2        1.0  0.4999999999999999  5.0061420157044503e-17  0.21537772807891487  1.0000

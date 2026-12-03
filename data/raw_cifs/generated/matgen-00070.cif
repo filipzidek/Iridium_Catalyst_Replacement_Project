@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_TiMnO3
+_symmetry_space_group_name_H-M   P1
+_cell_length_a   3.09011252
+_cell_length_b   4.96623502
+_cell_length_c   7.45982599
+_cell_angle_alpha   90.35303447
+_cell_angle_beta   90.11324021
+_cell_angle_gamma   90.68654577
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiMnO3
+_chemical_formula_sum   'Ti2 Mn2 O6'
+_cell_volume   114.46953628
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.15051550  0.19596936  0.12636839  1
+  Ti  Ti1  1  0.61725658  0.70084620  0.84159118  1
+  Mn  Mn2  1  0.12151361  0.15537356  0.60359293  1
+  Mn  Mn3  1  0.62212199  0.65086490  0.36314747  1
+  O  O4  1  0.10965397  0.49131504  0.75790393  1
+  O  O5  1  0.11825966  0.94652063  0.91477948  1
+  O  O6  1  0.12192316  0.38286230  0.36259472  1
+  O  O7  1  0.61062527  0.44449142  0.05260201  1
+  O  O8  1  0.61743665  0.98601913  0.20881647  1
+  O  O9  1  0.61780602  0.88476044  0.60485643  1

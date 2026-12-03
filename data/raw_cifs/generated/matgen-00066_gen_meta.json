@@ -1,0 +1,17 @@
+{
+  "material_id": "matgen-00066",
+  "formula": "Mn2 O2",
+  "reduced_formula": "MnO",
+  "chemsys": "Ti-Mn-O",
+  "n_atoms": 4,
+  "generation_time_s": 67.8106,
+  "is_predicted_duplicate": true,
+  "predicted_duplicate_of": "mp-1232659_relaxed.cif",
+  "pre_check_time_s": 0.026845,
+  "rms_dist": [
+    0.00022951687798020563,
+    0.00022951687798020566
+  ],
+  "audit_mode": true,
+  "timestamp": "2026-11-30T22:03:01Z"
+}
