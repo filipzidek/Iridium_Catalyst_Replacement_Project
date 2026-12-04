@@ -1,0 +1,2 @@
+material_id,formula,chemsys,status,acid_pass,delta_g_pbx_min_ev_per_atom,delta_g_pbx_mean_ev_per_atom,delta_g_pbx_max_ev_per_atom,stable_everywhere,equilibrium_species,wall_time_s,error
+mp-10390,O10Ta4,,error,False,,,,,,,"The MPContribs client needs optional dependencies: run `pip install 'mp-api[contribs]'`. It provides user-contributed data, also used by e.g. `get_pourbaix_entries` and `get_cohesive_energy`."

@@ -1,0 +1,6 @@
+material_id,formula,n_atoms,converged,wall_time_s,energy_total_ev,energy_per_atom_ev,e_hull_ev_per_atom,e_form_per_atom_ev,bulk_pass,error
+mp-10390,O10Ta4,14,True,9.333,-136.587132,-9.756224,0.02443,-3.32213,True,
+mp-1041565,O8Ti4,12,True,0.757,-107.161392,-8.930116,0.05041,-3.45764,False,
+mp-1041584,O8Sn4,12,True,1.387,-75.275542,-6.272962,0.01168,-2.0958,True,
+mp-1071163,O3Ti3,6,True,3.589,-52.505888,-8.750981,0.2352,-2.67275,False,
+mp-10734,O5Ti4,9,True,2.008,-80.289597,-8.921066,0.08291,-3.04476,False,

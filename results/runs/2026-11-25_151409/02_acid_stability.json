@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-11-25_151409",
+  "settings": {
+    "threshold_ev_per_atom": 0.1,
+    "ion_concentration_M": 1e-06,
+    "ph_range": [
+      0.0,
+      3.0
+    ],
+    "potential_rhe_range": [
+      1.23,
+      2.0
+    ]
+  },
+  "total": 1,
+  "passed": 0,
+  "failed": 0,
+  "errors": 1,
+  "wall_time_s": 1.87,
+  "results": [
+    {
+      "material_id": "mp-10390",
+      "formula": "O10Ta4",
+      "status": "error",
+      "error": "The MPContribs client needs optional dependencies: run `pip install 'mp-api[contribs]'`. It provides user-contributed data, also used by e.g. `get_pourbaix_entries` and `get_cohesive_energy`.",
+      "acid_pass": false
+    }
+  ]
+}

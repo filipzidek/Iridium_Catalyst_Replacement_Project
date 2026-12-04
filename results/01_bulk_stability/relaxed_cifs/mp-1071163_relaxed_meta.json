@@ -16,5 +16,12 @@
     "TiO (mp-1071163-r2SCAN)"
   ],
   "bulk_pass": false,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.05,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 2.26365,
+  "acid_delta_g_pbx_mean_ev_per_atom": 2.66197,
+  "acid_delta_g_pbx_max_ev_per_atom": 3.03383,
+  "acid_equilibrium_species": [
+    "TiO2(s)"
+  ]
 }

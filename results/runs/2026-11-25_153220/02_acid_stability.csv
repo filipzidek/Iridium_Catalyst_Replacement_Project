@@ -1,0 +1,2 @@
+material_id,formula,chemsys,status,acid_pass,delta_g_pbx_min_ev_per_atom,delta_g_pbx_mean_ev_per_atom,delta_g_pbx_max_ev_per_atom,stable_everywhere,equilibrium_species,wall_time_s,error
+mp-10390,O10Ta4,Ta,ok,True,0.0,0.0,0.0,True,Ta2O5(s),10.211,

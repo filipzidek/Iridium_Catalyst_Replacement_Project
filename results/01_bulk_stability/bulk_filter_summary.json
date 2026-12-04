@@ -1,22 +1,110 @@
 [
   {
-    "material_id": "mp-2723",
-    "formula": "Ir2O4",
-    "n_atoms": 6,
+    "material_id": "mp-10390",
+    "formula": "O10Ta4",
+    "n_atoms": 14,
     "converged": true,
-    "wall_time_s": 3.775,
-    "energy_total_ev": -42.256616,
-    "energy_per_atom_ev": -7.042769,
-    "max_force_ev_a": 0.041486,
+    "wall_time_s": 9.333,
+    "energy_total_ev": -136.587132,
+    "energy_per_atom_ev": -9.756224,
+    "max_force_ev_a": 0.017429,
     "fmax_target": 0.05,
     "model_used": "MACE-MP (medium)",
-    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-2723_relaxed.cif",
-    "e_hull_ev_per_atom": 0.00491,
-    "e_form_per_atom_ev": -1.25598,
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-10390_relaxed.cif",
+    "e_hull_ev_per_atom": 0.02443,
+    "e_form_per_atom_ev": -3.32213,
     "decomposition_products": [
-      "IrO2 (mp-2723-r2SCAN)"
+      "Ta2O5 (mp-10390-r2SCAN)"
     ],
     "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.05,
+    "acid_pass": true,
+    "acid_delta_g_pbx_min_ev_per_atom": 0.0,
+    "acid_delta_g_pbx_mean_ev_per_atom": 0.0,
+    "acid_delta_g_pbx_max_ev_per_atom": 0.0,
+    "acid_equilibrium_species": [
+      "Ta2O5(s)"
+    ]
+  },
+  {
+    "material_id": "mp-1041565",
+    "formula": "O8Ti4",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 0.757,
+    "energy_total_ev": -107.161392,
+    "energy_per_atom_ev": -8.930116,
+    "max_force_ev_a": 0.047987,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1041565_relaxed.cif",
+    "e_hull_ev_per_atom": 0.05041,
+    "e_form_per_atom_ev": -3.45764,
+    "decomposition_products": [
+      "TiO2 (mp-390-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.05
+  },
+  {
+    "material_id": "mp-1041584",
+    "formula": "O8Sn4",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 1.387,
+    "energy_total_ev": -75.275542,
+    "energy_per_atom_ev": -6.272962,
+    "max_force_ev_a": 0.048565,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1041584_relaxed.cif",
+    "e_hull_ev_per_atom": 0.01168,
+    "e_form_per_atom_ev": -2.0958,
+    "decomposition_products": [
+      "SnO2 (mp-856-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.05
+  },
+  {
+    "material_id": "mp-1071163",
+    "formula": "O3Ti3",
+    "n_atoms": 6,
+    "converged": true,
+    "wall_time_s": 3.589,
+    "energy_total_ev": -52.505888,
+    "energy_per_atom_ev": -8.750981,
+    "max_force_ev_a": 0.018239,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1071163_relaxed.cif",
+    "e_hull_ev_per_atom": 0.2352,
+    "e_form_per_atom_ev": -2.67275,
+    "decomposition_products": [
+      "TiO (mp-1071163-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.05
+  },
+  {
+    "material_id": "mp-10734",
+    "formula": "O5Ti4",
+    "n_atoms": 9,
+    "converged": true,
+    "wall_time_s": 2.008,
+    "energy_total_ev": -80.289597,
+    "energy_per_atom_ev": -8.921066,
+    "max_force_ev_a": 0.031371,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-10734_relaxed.cif",
+    "e_hull_ev_per_atom": 0.08291,
+    "e_form_per_atom_ev": -3.04476,
+    "decomposition_products": [
+      "Ti2O3 (mp-458-r2SCAN)",
+      "TiO (mp-1071163-r2SCAN)"
+    ],
+    "bulk_pass": false,
     "bulk_stability_threshold_ev_per_atom": 0.05
   }
 ]

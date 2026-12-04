@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-11-25_154335",
+  "created_at": "2026-11-25T15:43:35",
+  "stages": {
+    "pipeline_config": {
+      "stages": [
+        "all"
+      ],
+      "input_dir": null,
+      "cifs": null,
+      "input_csv": null,
+      "from_db": false,
+      "only_missing": false,
+      "sample": null,
+      "limit": 5,
+      "model_size": "medium",
+      "test_mock": true,
+      "update_db": false
+    },
+    "bulk_stability": {
+      "input_dir": "data/raw_cifs/benchmarks",
+      "cifs": null,
+      "model_size": "medium",
+      "threshold_ev_per_atom": 0.08,
+      "total": 5,
+      "passed": 2,
+      "failed": 3,
+      "wall_time_s": 0.0
+    },
+    "acid_stability": {
+      "input_csv": "results\\runs\\2026-11-25_154335\\01_bulk_stability.csv",
+      "threshold_ev_per_atom": 0.1,
+      "total": 5,
+      "passed": 3,
+      "failed": 2,
+      "errors": 0,
+      "wall_time_s": 14.68
+    },
+    "surface_activity": {
+      "input_csv": "results\\runs\\2026-11-25_154335\\01_bulk_stability.csv",
+      "cifs": null,
+      "model_size": "medium",
+      "overpotential_threshold_V": 0.5,
+      "mock_mode": true,
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "wall_time_s": 7.25
+    }
+  },
+  "updated_at": "2026-11-25T15:44:14"
+}

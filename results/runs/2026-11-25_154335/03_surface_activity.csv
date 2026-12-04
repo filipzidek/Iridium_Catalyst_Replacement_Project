@@ -1,0 +1,6 @@
+material_id,formula,status,surface_pass,overpotential_V,limiting_potential_V,dG1_eV,dG2_eV,dG3_eV,dG4_eV,best_slab_id,best_site_type,wall_time_s,error
+mp-10390,Ta2O5,ok,True,0.37,1.6,1.45,1.6,1.6,0.27,mp-10390_hkl_1_0_0_t00,ontop_s00,3.633,
+mp-1041565,TiO2,ok,True,0.37,1.6,1.45,1.6,1.6,0.27,mp-1041565_hkl_1_0_0_t00,ontop_s00,1.206,
+mp-1041584,SnO2,ok,True,0.37,1.6,1.45,1.6,1.6,0.27,mp-1041584_hkl_1_0_0_t00,ontop_s00,1.053,
+mp-1071163,TiO,ok,True,0.37,1.6,1.45,1.6,1.6,0.27,mp-1071163_hkl_1_0_0_t00,ontop_s00,0.418,
+mp-10734,Ti4O5,ok,True,0.37,1.6,1.45,1.6,1.6,0.27,mp-10734_hkl_1_0_0_t00,ontop_s00,0.871,

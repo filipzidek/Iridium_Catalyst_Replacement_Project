@@ -301,7 +301,13 @@ def main():
     run_s3 = run_all or "3" in stages_to_run
 
     py_venv = str(Path(".venv/Scripts/python"))
-    py_downloader = str(Path(".venv-downloader/Scripts/python"))
+
+    downloader_python = Path(".venv-downloader/Scripts/python.exe")
+    py_downloader = (
+        str(downloader_python)
+        if downloader_python.is_file()
+        else sys.executable
+    )
 
     stage1_csv = run_dir / "01_bulk_stability.csv"
 

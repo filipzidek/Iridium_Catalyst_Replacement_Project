@@ -1,2 +1,6 @@
 material_id,formula,chemsys,status,acid_pass,delta_g_pbx_min_ev_per_atom,delta_g_pbx_mean_ev_per_atom,delta_g_pbx_max_ev_per_atom,stable_everywhere,equilibrium_species,wall_time_s,error
-mp-2723,Ir2O4,Ir,ok,True,0.0,0.0,0.0,True,IrO2(s),10.043,
+mp-10390,O10Ta4,Ta,ok,True,0.0,0.0,0.0,True,Ta2O5(s),1.398,
+mp-1041565,O8Ti4,Ti,ok,True,0.0,0.0,0.0,True,TiO2(s),9.678,
+mp-1041584,O8Sn4,Sn,ok,True,0.0,0.0,0.0,True,SnO2(s),3.463,
+mp-1071163,O3Ti3,Ti,ok,False,2.26365,2.66197,3.03383,False,TiO2(s),0.06,
+mp-10734,O5Ti4,Ti,ok,False,1.343,1.60855,1.85645,False,TiO2(s),0.077,

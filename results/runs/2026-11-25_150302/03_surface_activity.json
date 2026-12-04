@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-11-25_150302",
+  "settings": {
+    "overpotential_threshold_V": 0.5,
+    "max_miller_index": 1,
+    "model_size": "medium",
+    "mock_mode": true
+  },
+  "total": 5,
+  "passed": 5,
+  "failed": 0,
+  "wall_time_s": 8.39,
+  "results": [
+    {
+      "material_id": "mp-10390",
+      "formula": "Ta2O5",
+      "status": "ok",
+      "best_slab_id": "mp-10390_hkl_1_0_0_t00",
+      "best_site_type": "ontop_s00",
+      "slab_miller_index": [
+        1,
+        0,
+        0
+      ],
+      "dG_OH_eV": 1.45,
+      "dG_O_eV": 3.05,
+      "dG_OOH_eV": 4.65,
+      "wall_time_s": 3.665,
+      "dG1_eV": 1.45,
+      "dG2_eV": 1.6,
+      "dG3_eV": 1.6,
+      "dG4_eV": 0.27,
+      "limiting_potential_V": 1.6,
+      "overpotential_V": 0.37,
+      "overpotential_threshold_V": 0.5,
+      "surface_pass": true
+    },
+    {
+      "material_id": "mp-1041565",
+      "formula": "TiO2",
+      "status": "ok",
+      "best_slab_id": "mp-1041565_hkl_1_0_0_t00",
+      "best_site_type": "ontop_s00",
+      "slab_miller_index": [
+        1,
+        0,
+        0
+      ],
+      "dG_OH_eV": 1.45,
+      "dG_O_eV": 3.05,
+      "dG_OOH_eV": 4.65,
+      "wall_time_s": 1.401,
+      "dG1_eV": 1.45,
+      "dG2_eV": 1.6,
+      "dG3_eV": 1.6,
+      "dG4_eV": 0.27,
+      "limiting_potential_V": 1.6,
+      "overpotential_V": 0.37,
+      "overpotential_threshold_V": 0.5,
+      "surface_pass": true
+    },
+    {
+      "material_id": "mp-1041584",
+      "formula": "SnO2",
+      "status": "ok",
+      "best_slab_id": "mp-1041584_hkl_1_0_0_t00",
+      "best_site_type": "ontop_s00",
+      "slab_miller_index": [
+        1,
+        0,
+        0
+      ],
+      "dG_OH_eV": 1.45,
+      "dG_O_eV": 3.05,
+      "dG_OOH_eV": 4.65,
+      "wall_time_s": 1.43,
+      "dG1_eV": 1.45,
+      "dG2_eV": 1.6,
+      "dG3_eV": 1.6,
+      "dG4_eV": 0.27,
+      "limiting_potential_V": 1.6,
+      "overpotential_V": 0.37,
+      "overpotential_threshold_V": 0.5,
+      "surface_pass": true
+    },
+    {
+      "material_id": "mp-1071163",
+      "formula": "TiO",
+      "status": "ok",
+      "best_slab_id": "mp-1071163_hkl_1_0_0_t00",
+      "best_site_type": "ontop_s00",
+      "slab_miller_index": [
+        1,
+        0,
+        0
+      ],
+      "dG_OH_eV": 1.45,
+      "dG_O_eV": 3.05,
+      "dG_OOH_eV": 4.65,
+      "wall_time_s": 0.595,
+      "dG1_eV": 1.45,
+      "dG2_eV": 1.6,
+      "dG3_eV": 1.6,
+      "dG4_eV": 0.27,
+      "limiting_potential_V": 1.6,
+      "overpotential_V": 0.37,
+      "overpotential_threshold_V": 0.5,
+      "surface_pass": true
+    },
+    {
+      "material_id": "mp-10734",
+      "formula": "Ti4O5",
+      "status": "ok",
+      "best_slab_id": "mp-10734_hkl_1_0_0_t00",
+      "best_site_type": "ontop_s00",
+      "slab_miller_index": [
+        1,
+        0,
+        0
+      ],
+      "dG_OH_eV": 1.45,
+      "dG_O_eV": 3.05,
+      "dG_OOH_eV": 4.65,
+      "wall_time_s": 1.242,
+      "dG1_eV": 1.45,
+      "dG2_eV": 1.6,
+      "dG3_eV": 1.6,
+      "dG4_eV": 0.27,
+      "limiting_potential_V": 1.6,
+      "overpotential_V": 0.37,
+      "overpotential_threshold_V": 0.5,
+      "surface_pass": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-11-25_153220",
+  "created_at": "2026-11-25T15:32:20",
+  "stages": {
+    "acid_stability": {
+      "input_csv": "results\\01_bulk_stability\\bulk_filter_summary.csv",
+      "threshold_ev_per_atom": 0.1,
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "errors": 0,
+      "wall_time_s": 10.21
+    }
+  },
+  "updated_at": "2026-11-25T15:32:20"
+}
