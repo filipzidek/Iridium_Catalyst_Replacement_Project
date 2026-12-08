@@ -15,6 +15,15 @@
   "decomposition_products": [
     "Co5SbO8 (mp-33332-r2SCAN)"
   ],
-  "bulk_pass": false,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.01354,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.09979,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.16591,
+  "acid_equilibrium_species": [
+    "Co(SbO3)2(s)",
+    "CoHO2(s)",
+    "Co[+2]"
+  ]
 }

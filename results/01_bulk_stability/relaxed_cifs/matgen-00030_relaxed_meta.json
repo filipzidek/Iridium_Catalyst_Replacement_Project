@@ -1,0 +1,13 @@
+{
+  "material_id": "matgen-00030",
+  "formula": "CO2Ta2",
+  "n_atoms": 5,
+  "converged": true,
+  "wall_time_s": 5.979,
+  "energy_total_ev": -51.071832,
+  "energy_per_atom_ev": -10.214366,
+  "max_force_ev_a": 0.039823,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00030_relaxed.cif"
+}

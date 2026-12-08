@@ -16,6 +16,17 @@
     "TiFeO3 (mp-1277107-GGA+U)",
     "Fe2O3 (mp-19770-r2SCAN)"
   ],
-  "bulk_pass": false,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.05831,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.15495,
+  "acid_equilibrium_species": [
+    "Fe2O3(s)",
+    "FeO4[-2]",
+    "Fe[+3]",
+    "Ti5Fe11O24(s)",
+    "TiO2(s)"
+  ]
 }

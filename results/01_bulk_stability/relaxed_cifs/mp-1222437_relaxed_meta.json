@@ -16,6 +16,18 @@
     "Mn3O4 (mp-18759-r2SCAN)",
     "Mn(FeO2)2 (mp-18750-r2SCAN)"
   ],
-  "bulk_pass": false,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.02538,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.29636,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.66781,
+  "acid_equilibrium_species": [
+    "Fe2O3(s)",
+    "FeO4[-2]",
+    "Fe[+3]",
+    "MnO2(s)",
+    "MnO4[-1]",
+    "Mn[+2]"
+  ]
 }

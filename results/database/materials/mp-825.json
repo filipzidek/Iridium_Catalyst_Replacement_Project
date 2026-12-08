@@ -1,13 +1,13 @@
 {
   "material_id": "mp-825",
   "formula": "O4Ru2",
-  "chemsys": "O-Ru",
+  "chemsys": "Ru",
   "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-825_relaxed.cif",
-  "updated_at": "2026-11-25T11:26:07",
+  "updated_at": "2026-12-04T09:45:17",
   "summary": {
     "bulk_pass": true,
-    "acid_pass": null,
-    "surface_pass": null,
+    "acid_pass": false,
+    "surface_pass": false,
     "filters_passed_count": 1,
     "passed_all": false
   },
@@ -29,8 +29,26 @@
       "RuO2 (mp-825-r2SCAN)"
     ],
     "bulk_pass": true,
-    "bulk_stability_threshold_ev_per_atom": 0.05,
-    "run_id": "legacy_seed"
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "acid_pass": false,
+    "acid_delta_g_pbx_min_ev_per_atom": 0.1053,
+    "acid_delta_g_pbx_mean_ev_per_atom": 0.6364,
+    "acid_delta_g_pbx_max_ev_per_atom": 1.13221,
+    "acid_equilibrium_species": [
+      "RuO4(s)"
+    ],
+    "surface_pass": false,
+    "surface_best_slab": "mp-825_hkl_1_1_0_t04",
+    "surface_best_site": "bridge_s02",
+    "surface_limiting_potential_V": 1.9541,
+    "surface_overpotential_V": 0.7241,
+    "surface_dG1_eV": 0.9519,
+    "surface_dG2_eV": 0.4857,
+    "surface_dG3_eV": 1.9541,
+    "surface_dG4_eV": 1.5283,
+    "surface_backend": "fairchem",
+    "surface_model": "uma-s-1p2p1",
+    "run_id": "2026-12-04_094517_bulk_sync_0p08"
   },
   "run_history": [
     {
@@ -38,6 +56,83 @@
       "run_id": "legacy_seed",
       "timestamp": "2026-11-25T11:26:07",
       "status": "ok"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_231134_overnight_uma",
+      "timestamp": "2026-12-03T23:24:45",
+      "status": "error"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_234935_acid_retry_mp_cache",
+      "timestamp": "2026-12-03T23:49:36",
+      "status": "ok"
+    },
+    {
+      "stage": "surface",
+      "run_id": "2026-12-03_184428_uma_tuned_with_matgen",
+      "timestamp": "2026-12-04T09:33:43",
+      "status": "ok"
+    },
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-04_094517_bulk_sync_0p08",
+      "timestamp": "2026-12-04T09:45:17",
+      "status": "ok"
     }
-  ]
+  ],
+  "filter_acid": {
+    "material_id": "mp-825",
+    "formula": "O4Ru2",
+    "chemsys": "Ru",
+    "mode": "generated",
+    "status": "ok",
+    "acid_pass": false,
+    "delta_g_pbx_min_ev_per_atom": 0.1053,
+    "delta_g_pbx_mean_ev_per_atom": 0.6364,
+    "delta_g_pbx_max_ev_per_atom": 1.13221,
+    "conservative_max_ev_per_atom": 1.13221,
+    "stable_everywhere": false,
+    "acid_stability_threshold_ev_per_atom": 0.1,
+    "equilibrium_species": [
+      "RuO4(s)"
+    ],
+    "points_evaluated": 221,
+    "wall_time_s": 0.017,
+    "run_id": "2026-12-03_234935_acid_retry_mp_cache"
+  },
+  "filter_surface": {
+    "material_id": "mp-825",
+    "formula": "RuO2",
+    "status": "ok",
+    "backend": "fairchem",
+    "model_used": "uma-s-1p2p1",
+    "matching_mode": "same_site",
+    "best_slab_id": "mp-825_hkl_1_1_0_t04",
+    "best_site_type": "bridge_s02",
+    "slab_miller_index": [
+      1,
+      1,
+      0
+    ],
+    "dG_OH_eV": 0.9519,
+    "dG_O_eV": 1.4376,
+    "dG_OOH_eV": 3.3917,
+    "dG1_eV": 0.9519,
+    "dG2_eV": 0.4857,
+    "dG3_eV": 1.9541,
+    "dG4_eV": 1.5283,
+    "limiting_potential_V": 1.9541,
+    "overpotential_V": 0.7241,
+    "overpotential_threshold_V": 0.5,
+    "surface_pass": false,
+    "n_slabs_evaluated": 4,
+    "n_configs_evaluated": 45,
+    "n_qc_passed": 36,
+    "gas_H2O_eV": -14.062452,
+    "gas_H2_eV": -6.712576,
+    "wall_time_s": 1150.839,
+    "run_id": "2026-12-03_184428_uma_tuned_with_matgen"
+  }
 }

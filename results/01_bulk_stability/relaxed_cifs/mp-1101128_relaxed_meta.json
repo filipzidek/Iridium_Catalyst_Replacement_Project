@@ -17,5 +17,16 @@
     "TiO2 (mp-390-r2SCAN)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": true,
+  "acid_delta_g_pbx_min_ev_per_atom": -0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.02707,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.09152,
+  "acid_equilibrium_species": [
+    "Fe2O3(s)",
+    "FeO4[-2]",
+    "Fe[+3]",
+    "Ti2FeO5(s)",
+    "TiO2(s)"
+  ]
 }

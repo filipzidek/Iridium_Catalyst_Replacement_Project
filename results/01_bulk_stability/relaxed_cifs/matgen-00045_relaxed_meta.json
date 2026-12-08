@@ -1,0 +1,22 @@
+{
+  "material_id": "matgen-00045",
+  "formula": "Ni2O7Sn2",
+  "n_atoms": 11,
+  "converged": true,
+  "wall_time_s": 12.36,
+  "energy_total_ev": -59.890601,
+  "energy_per_atom_ev": -5.4446,
+  "max_force_ev_a": 0.043709,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00045_relaxed.cif",
+  "e_hull_ev_per_atom": 0.17848,
+  "e_form_per_atom_ev": -1.41513,
+  "decomposition_products": [
+    "Ni3O4 (mp-656887-r2SCAN)",
+    "SnO2 (mp-856-r2SCAN)",
+    "O2 (mp-12957-GGA)"
+  ],
+  "bulk_pass": false,
+  "bulk_stability_threshold_ev_per_atom": 0.08
+}

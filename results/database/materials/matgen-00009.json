@@ -1,0 +1,78 @@
+{
+  "material_id": "matgen-00009",
+  "formula": "Cr2O4Ti12",
+  "chemsys": "Cr-Ti",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00009_relaxed.cif",
+  "updated_at": "2026-12-03T23:49:36",
+  "summary": {
+    "bulk_pass": true,
+    "acid_pass": false,
+    "surface_pass": null,
+    "filters_passed_count": 1,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "matgen-00009",
+    "formula": "Cr2O4Ti12",
+    "n_atoms": 18,
+    "converged": true,
+    "wall_time_s": 51.103,
+    "energy_total_ev": -150.93955,
+    "energy_per_atom_ev": -8.385531,
+    "max_force_ev_a": 0.042563,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00009_relaxed.cif",
+    "e_hull_ev_per_atom": 0.07094,
+    "e_form_per_atom_ev": -1.32454,
+    "decomposition_products": [
+      "Ti3O (mp-2591-r2SCAN)",
+      "Cr (mp-90-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "run_id": "2026-12-03_231134_overnight_uma"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-03_231134_overnight_uma",
+      "timestamp": "2026-12-03T23:24:32",
+      "status": "ok"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_231134_overnight_uma",
+      "timestamp": "2026-12-03T23:24:45",
+      "status": "error"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_234935_acid_retry_mp_cache",
+      "timestamp": "2026-12-03T23:49:36",
+      "status": "ok"
+    }
+  ],
+  "filter_acid": {
+    "material_id": "matgen-00009",
+    "formula": "Cr2O4Ti12",
+    "chemsys": "Cr-Ti",
+    "mode": "generated",
+    "status": "ok",
+    "acid_pass": false,
+    "delta_g_pbx_min_ev_per_atom": 5.91717,
+    "delta_g_pbx_mean_ev_per_atom": 7.06601,
+    "delta_g_pbx_max_ev_per_atom": 8.148,
+    "conservative_max_ev_per_atom": 8.148,
+    "stable_everywhere": false,
+    "acid_stability_threshold_ev_per_atom": 0.1,
+    "equilibrium_species": [
+      "CrHO4[-1]",
+      "Cr[+3]",
+      "TiO2(s)"
+    ],
+    "points_evaluated": 221,
+    "wall_time_s": 14.968,
+    "run_id": "2026-12-03_234935_acid_retry_mp_cache"
+  }
+}

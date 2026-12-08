@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-03_234935_acid_retry_mp_cache",
+  "created_at": "2026-12-03T23:49:36",
+  "stages": {
+    "acid_stability": {
+      "input_csv": "C:\\Users\\FILIPZ~1\\AppData\\Local\\Temp\\acid_retry.csv",
+      "threshold_ev_per_atom": 0.1,
+      "total": 254,
+      "passed": 119,
+      "failed": 135,
+      "errors": 0,
+      "wall_time_s": 397.7
+    }
+  },
+  "updated_at": "2026-12-03T23:49:36"
+}

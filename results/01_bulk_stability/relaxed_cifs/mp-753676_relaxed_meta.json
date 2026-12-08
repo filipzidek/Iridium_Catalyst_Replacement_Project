@@ -18,5 +18,13 @@
     "Ta2O5 (mp-10390-r2SCAN)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.33345,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.44167,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.54401,
+  "acid_equilibrium_species": [
+    "TaO2[+1]",
+    "TiO2(s)"
+  ]
 }

@@ -1,14 +1,14 @@
 {
   "material_id": "mp-2657",
   "formula": "O8Ti4",
-  "chemsys": "O-Ti",
+  "chemsys": "Ti",
   "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-2657_relaxed.cif",
-  "updated_at": "2026-11-25T11:26:07",
+  "updated_at": "2026-12-04T09:46:18",
   "summary": {
-    "bulk_pass": false,
-    "acid_pass": null,
-    "surface_pass": null,
-    "filters_passed_count": 0,
+    "bulk_pass": true,
+    "acid_pass": true,
+    "surface_pass": false,
+    "filters_passed_count": 2,
     "passed_all": false
   },
   "filter_bulk": {
@@ -28,9 +28,20 @@
     "decomposition_products": [
       "TiO2 (mp-390-r2SCAN)"
     ],
-    "bulk_pass": false,
-    "bulk_stability_threshold_ev_per_atom": 0.05,
-    "run_id": "legacy_seed"
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "surface_pass": false,
+    "surface_best_slab": "mp-2657_hkl_0_0_1_t02",
+    "surface_best_site": "ontop_s00",
+    "surface_limiting_potential_V": 2.0651,
+    "surface_overpotential_V": 0.8351,
+    "surface_dG1_eV": 1.7019,
+    "surface_dG2_eV": 2.0651,
+    "surface_dG3_eV": 0.808,
+    "surface_dG4_eV": 0.345,
+    "surface_backend": "fairchem",
+    "surface_model": "uma-s-1p2p1",
+    "run_id": "2026-12-04_094517_bulk_sync_0p08"
   },
   "run_history": [
     {
@@ -38,6 +49,77 @@
       "run_id": "legacy_seed",
       "timestamp": "2026-11-25T11:26:07",
       "status": "ok"
+    },
+    {
+      "stage": "surface",
+      "run_id": "2026-12-03_184428_uma_tuned_with_matgen",
+      "timestamp": "2026-12-04T09:33:43",
+      "status": "ok"
+    },
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-04_094517_bulk_sync_0p08",
+      "timestamp": "2026-12-04T09:45:17",
+      "status": "ok"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-04_094617_acid_sync_0p08",
+      "timestamp": "2026-12-04T09:46:18",
+      "status": "ok"
     }
-  ]
+  ],
+  "filter_surface": {
+    "material_id": "mp-2657",
+    "formula": "TiO2",
+    "status": "ok",
+    "backend": "fairchem",
+    "model_used": "uma-s-1p2p1",
+    "matching_mode": "same_site",
+    "best_slab_id": "mp-2657_hkl_0_0_1_t02",
+    "best_site_type": "ontop_s00",
+    "slab_miller_index": [
+      0,
+      0,
+      1
+    ],
+    "dG_OH_eV": 1.7019,
+    "dG_O_eV": 3.767,
+    "dG_OOH_eV": 4.575,
+    "dG1_eV": 1.7019,
+    "dG2_eV": 2.0651,
+    "dG3_eV": 0.808,
+    "dG4_eV": 0.345,
+    "limiting_potential_V": 2.0651,
+    "overpotential_V": 0.8351,
+    "overpotential_threshold_V": 0.5,
+    "surface_pass": false,
+    "n_slabs_evaluated": 4,
+    "n_configs_evaluated": 42,
+    "n_qc_passed": 26,
+    "gas_H2O_eV": -14.062452,
+    "gas_H2_eV": -6.712576,
+    "wall_time_s": 1100.855,
+    "run_id": "2026-12-03_184428_uma_tuned_with_matgen"
+  },
+  "filter_acid": {
+    "material_id": "mp-2657",
+    "formula": "O8Ti4",
+    "chemsys": "Ti",
+    "mode": "generated",
+    "status": "ok",
+    "acid_pass": true,
+    "delta_g_pbx_min_ev_per_atom": 0.0,
+    "delta_g_pbx_mean_ev_per_atom": 0.0,
+    "delta_g_pbx_max_ev_per_atom": 0.0,
+    "conservative_max_ev_per_atom": 0.0,
+    "stable_everywhere": true,
+    "acid_stability_threshold_ev_per_atom": 0.1,
+    "equilibrium_species": [
+      "TiO2(s)"
+    ],
+    "points_evaluated": 221,
+    "wall_time_s": 0.035,
+    "run_id": "2026-12-04_094617_acid_sync_0p08"
+  }
 }

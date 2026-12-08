@@ -1,14 +1,14 @@
 {
   "material_id": "mp-554098",
   "formula": "O2Ti12",
-  "chemsys": "O-Ti",
+  "chemsys": "Ti",
   "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-554098_relaxed.cif",
-  "updated_at": "2026-11-25T11:26:07",
+  "updated_at": "2026-12-04T09:46:18",
   "summary": {
-    "bulk_pass": false,
-    "acid_pass": null,
+    "bulk_pass": true,
+    "acid_pass": false,
     "surface_pass": null,
-    "filters_passed_count": 0,
+    "filters_passed_count": 1,
     "passed_all": false
   },
   "filter_bulk": {
@@ -28,9 +28,9 @@
     "decomposition_products": [
       "Ti6O (mp-554098-r2SCAN)"
     ],
-    "bulk_pass": false,
-    "bulk_stability_threshold_ev_per_atom": 0.05,
-    "run_id": "legacy_seed"
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "run_id": "2026-12-04_094517_bulk_sync_0p08"
   },
   "run_history": [
     {
@@ -38,6 +38,38 @@
       "run_id": "legacy_seed",
       "timestamp": "2026-11-25T11:26:07",
       "status": "ok"
+    },
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-04_094517_bulk_sync_0p08",
+      "timestamp": "2026-12-04T09:45:17",
+      "status": "ok"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-04_094617_acid_sync_0p08",
+      "timestamp": "2026-12-04T09:46:18",
+      "status": "ok"
     }
-  ]
+  ],
+  "filter_acid": {
+    "material_id": "mp-554098",
+    "formula": "O2Ti12",
+    "chemsys": "Ti",
+    "mode": "generated",
+    "status": "ok",
+    "acid_pass": false,
+    "delta_g_pbx_min_ev_per_atom": 7.60802,
+    "delta_g_pbx_mean_ev_per_atom": 8.8599,
+    "delta_g_pbx_max_ev_per_atom": 10.02859,
+    "conservative_max_ev_per_atom": 10.02859,
+    "stable_everywhere": false,
+    "acid_stability_threshold_ev_per_atom": 0.1,
+    "equilibrium_species": [
+      "TiO2(s)"
+    ],
+    "points_evaluated": 221,
+    "wall_time_s": 0.038,
+    "run_id": "2026-12-04_094617_acid_sync_0p08"
+  }
 }

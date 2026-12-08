@@ -18,5 +18,25 @@
     "Ta2O5 (mp-10390-r2SCAN)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.08
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": true,
+  "acid_delta_g_pbx_min_ev_per_atom": -0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.01891,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.05458,
+  "acid_equilibrium_species": [
+    "TaO2[+1]",
+    "TaTi3O8(s)",
+    "TiO2(s)"
+  ],
+  "surface_pass": false,
+  "surface_best_slab": "matgen-00008_hkl_1_0_0_t01",
+  "surface_best_site": "ontop_s00",
+  "surface_limiting_potential_V": 2.2745,
+  "surface_overpotential_V": 1.0445,
+  "surface_dG1_eV": -0.6303,
+  "surface_dG2_eV": 1.1648,
+  "surface_dG3_eV": 2.2745,
+  "surface_dG4_eV": 2.111,
+  "surface_backend": "fairchem",
+  "surface_model": "uma-s-1p2p1"
 }

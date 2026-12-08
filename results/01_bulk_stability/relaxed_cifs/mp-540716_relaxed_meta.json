@@ -16,5 +16,16 @@
     "Ta2MnO6 (mp-540716-r2SCAN)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": -0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.09042,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.27188,
+  "acid_equilibrium_species": [
+    "MnO2(s)",
+    "MnO4[-1]",
+    "Mn[+2]",
+    "Ta2MnO6(s)",
+    "TaO2[+1]"
+  ]
 }

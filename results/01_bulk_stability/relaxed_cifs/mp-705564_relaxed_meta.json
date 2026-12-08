@@ -15,6 +15,15 @@
   "decomposition_products": [
     "Co23O32 (mp-705564-GGA+U)"
   ],
-  "bulk_pass": false,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.01932,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.15475,
+  "acid_equilibrium_species": [
+    "Co23O32(s)",
+    "CoHO2(s)",
+    "Co[+2]"
+  ]
 }

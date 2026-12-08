@@ -1,15 +1,15 @@
 {
   "material_id": "matgen-00064",
-  "formula": "Mn2O8Ti2",
-  "chemsys": "Mn-O-Ti",
+  "formula": "TiMnO4",
+  "chemsys": "Mn-Ti",
   "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00064_relaxed.cif",
-  "updated_at": "2026-12-01T04:50:22",
+  "updated_at": "2026-12-04T09:33:43",
   "summary": {
     "bulk_pass": true,
-    "acid_pass": null,
-    "surface_pass": null,
-    "filters_passed_count": 1,
-    "passed_all": false
+    "acid_pass": true,
+    "surface_pass": true,
+    "filters_passed_count": 3,
+    "passed_all": true
   },
   "filter_bulk": {
     "material_id": "matgen-00064",
@@ -39,6 +39,73 @@
       "run_id": "2026-12-01_045022",
       "timestamp": "2026-12-01T04:50:22",
       "status": "ok"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_231134_overnight_uma",
+      "timestamp": "2026-12-03T23:24:45",
+      "status": "ok"
+    },
+    {
+      "stage": "surface",
+      "run_id": "2026-12-03_184428_uma_tuned_with_matgen",
+      "timestamp": "2026-12-04T09:33:43",
+      "status": "ok"
     }
-  ]
+  ],
+  "filter_acid": {
+    "material_id": "matgen-00064",
+    "formula": "Mn2O8Ti2",
+    "chemsys": "Mn-Ti",
+    "mode": "generated",
+    "status": "ok",
+    "acid_pass": true,
+    "delta_g_pbx_min_ev_per_atom": -0.0,
+    "delta_g_pbx_mean_ev_per_atom": 0.00844,
+    "delta_g_pbx_max_ev_per_atom": 0.07602,
+    "conservative_max_ev_per_atom": 0.07602,
+    "stable_everywhere": false,
+    "acid_stability_threshold_ev_per_atom": 0.1,
+    "equilibrium_species": [
+      "MnO4[-1]",
+      "TiMnO4(s)",
+      "TiO2(s)"
+    ],
+    "points_evaluated": 221,
+    "wall_time_s": 0.4,
+    "run_id": "2026-12-03_231134_overnight_uma"
+  },
+  "filter_surface": {
+    "material_id": "matgen-00064",
+    "formula": "TiMnO4",
+    "status": "ok",
+    "backend": "fairchem",
+    "model_used": "uma-s-1p2p1",
+    "matching_mode": "same_site",
+    "best_slab_id": "matgen-00064_hkl_1_0_0_t01",
+    "best_site_type": "bridge_s01",
+    "slab_miller_index": [
+      1,
+      0,
+      0
+    ],
+    "dG_OH_eV": 1.5665,
+    "dG_O_eV": 2.729,
+    "dG_OOH_eV": 4.3925,
+    "dG1_eV": 1.5665,
+    "dG2_eV": 1.1625,
+    "dG3_eV": 1.6635,
+    "dG4_eV": 0.5275,
+    "limiting_potential_V": 1.6635,
+    "overpotential_V": 0.4335,
+    "overpotential_threshold_V": 0.5,
+    "surface_pass": true,
+    "n_slabs_evaluated": 4,
+    "n_configs_evaluated": 45,
+    "n_qc_passed": 35,
+    "gas_H2O_eV": -14.062452,
+    "gas_H2_eV": -6.712576,
+    "wall_time_s": 871.567,
+    "run_id": "2026-12-03_184428_uma_tuned_with_matgen"
+  }
 }

@@ -16,5 +16,23 @@
     "Ti15NbO32 (mp-1099073)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": true,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.0,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.0,
+  "acid_equilibrium_species": [
+    "Ti15NbO32(s)"
+  ],
+  "surface_pass": false,
+  "surface_best_slab": "mp-1099073_hkl_0_0_1_t03",
+  "surface_best_site": "bridge_s03",
+  "surface_limiting_potential_V": 1.9577,
+  "surface_overpotential_V": 0.7277,
+  "surface_dG1_eV": -0.605,
+  "surface_dG2_eV": 1.9577,
+  "surface_dG3_eV": 1.6374,
+  "surface_dG4_eV": 1.9299,
+  "surface_backend": "fairchem",
+  "surface_model": "uma-s-1p2p1"
 }

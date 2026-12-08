@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ta4C2NO
+_chemical_formula_sum              "Ta4 C2 N1 O1"
+_cell_length_a       3.041580846862185
+_cell_length_b       3.0415808468623386
+_cell_length_c       12.022912628919459
+_cell_angle_alpha    89.99995125327129
+_cell_angle_beta     90.00004874671325
+_cell_angle_gamma    119.99998891087613
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  3.2313519139475827e-07  0.9999996768644995  0.4473032322570166  1.0000
+  Ta  Ta2       1.0  1.0691294381074918e-06  0.9999989308695441  0.6791632795626034  1.0000
+  Ta  Ta3       1.0  0.6666666140357915  0.3333333859642624  0.2319641324713054  1.0000
+  Ta  Ta4       1.0  0.6666660139651729  0.3333339860354474  0.9926659461488757  1.0000
+  C   C1        1.0  0.3333334622616961  0.6666665377381823  0.3367559368734687  1.0000
+  C   C2        1.0  0.6666673496259689  0.33333265037337695  0.5716918241983839  1.0000
+  N   N1        1.0  0.9999996854253632  3.14574939474642e-07  0.11394320185737174  1.0000
+  O   O1        1.0  0.3333321524213772  0.6666678475797456  0.8884589466309644  1.0000

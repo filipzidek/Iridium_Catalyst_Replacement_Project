@@ -1,0 +1,6 @@
+material_id,formula,chemsys,bulk_pass,acid_pass,bulk_e_hull_ev_per_atom,acid_delta_g_pbx_max_ev_per_atom,bulk_converged,surface_pass,relaxed_cif_path
+mp-1097041,Ir8O24,Ir,True,True,0.0,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-1097041_relaxed.cif
+matgen-00133,O8TaTi3,Ta-Ti,True,True,0.0,0.05212,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\matgen-00133_relaxed.cif
+matgen-00008,O16Ta2Ti6,Ta-Ti,True,True,0.0001,0.05458,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\matgen-00008_relaxed.cif
+matgen-00064,Mn2O8Ti2,Mn-Ti,True,True,0.06234,0.07602,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\matgen-00064_relaxed.cif
+matgen-00079,Mn2O8Ti2,Mn-Ti,True,True,0.06248,0.07616,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\matgen-00079_relaxed.cif

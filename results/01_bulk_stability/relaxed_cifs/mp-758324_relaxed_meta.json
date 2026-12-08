@@ -18,5 +18,14 @@
     "Nb12O29 (mp-1470-GGA)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": true,
+  "acid_delta_g_pbx_min_ev_per_atom": -0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.02016,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.05213,
+  "acid_equilibrium_species": [
+    "Nb(OH)5(aq)",
+    "Ti5Nb2O14(s)",
+    "TiO2(s)"
+  ]
 }

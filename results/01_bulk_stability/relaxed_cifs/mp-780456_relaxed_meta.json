@@ -16,5 +16,23 @@
     "Ta2Nb3O12 (mp-780456)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": true,
+  "acid_delta_g_pbx_min_ev_per_atom": -0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": -0.0,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.0,
+  "acid_equilibrium_species": [
+    "Ta2Nb3O12(s)"
+  ],
+  "surface_pass": false,
+  "surface_best_slab": "mp-780456_hkl_1_0_0_t00",
+  "surface_best_site": "ontop_s00",
+  "surface_limiting_potential_V": 3.4523,
+  "surface_overpotential_V": 2.2223,
+  "surface_dG1_eV": -2.0584,
+  "surface_dG2_eV": 0.3184,
+  "surface_dG3_eV": 3.2077,
+  "surface_dG4_eV": 3.4523,
+  "surface_backend": "fairchem",
+  "surface_model": "uma-s-1p2p1"
 }

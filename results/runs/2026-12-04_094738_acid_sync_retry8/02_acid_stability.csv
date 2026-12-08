@@ -1,0 +1,9 @@
+material_id,formula,chemsys,status,acid_pass,delta_g_pbx_min_ev_per_atom,delta_g_pbx_mean_ev_per_atom,delta_g_pbx_max_ev_per_atom,stable_everywhere,equilibrium_species,wall_time_s,error
+mp-1279232,Fe2Ni4O8,Fe-Ni,ok,False,-0.0,0.0978,0.23147,False,Fe(NiO2)2(s);Fe2O3(s);FeO4[-2];Fe[+3];Ni[+2],13.137,
+mp-1282693,Fe2Ni4O8,Fe-Ni,ok,False,-0.0,0.09791,0.23158,False,Fe(NiO2)2(s);Fe2O3(s);FeO4[-2];Fe[+3];Ni[+2],0.902,
+mp-36028,Co4O8Sn2,Co-Sn,ok,False,0.06274,0.15518,0.23756,False,CoHO2(s);Co[+2];SnO2(s),5.322,
+mp-531245,Co20O40Sn10,Co-Sn,ok,False,0.07797,0.17041,0.25279,False,CoHO2(s);Co[+2];SnO2(s),0.57,
+mp-640147,Fe2Ni4O8,Fe-Ni,ok,False,-0.0,0.09767,0.23134,False,Fe(NiO2)2(s);Fe2O3(s);FeO4[-2];Fe[+3];Ni[+2],0.864,
+mp-675115,Co14O24Ru4,Co-Ru,ok,False,0.15376,0.37541,0.57776,False,CoHO2(s);Co[+2];RuO4(s),4.157,
+mp-754654,Ni4O12Sn4,Ni-Sn,ok,True,0.0286,0.06406,0.09952,False,Ni[+2];SnO2(s),4.776,
+mp-761574,Co4O12Sn4,Co-Sn,ok,False,0.01553,0.08024,0.1379,False,CoHO2(s);Co[+2];SnO2(s),0.9,

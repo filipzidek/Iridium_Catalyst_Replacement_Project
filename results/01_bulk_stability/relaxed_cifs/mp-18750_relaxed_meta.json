@@ -16,5 +16,5 @@
     "Mn(FeO2)2 (mp-18750-r2SCAN)"
   ],
   "bulk_pass": false,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08
 }

@@ -1,0 +1,78 @@
+{
+  "material_id": "matgen-00027",
+  "formula": "Mn2O8Ta2",
+  "chemsys": "Mn-Ta",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00027_relaxed.cif",
+  "updated_at": "2026-12-03T23:49:36",
+  "summary": {
+    "bulk_pass": true,
+    "acid_pass": false,
+    "surface_pass": null,
+    "filters_passed_count": 1,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "matgen-00027",
+    "formula": "Mn2O8Ta2",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 6.719,
+    "energy_total_ev": -106.115746,
+    "energy_per_atom_ev": -8.842979,
+    "max_force_ev_a": 0.034213,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00027_relaxed.cif",
+    "e_hull_ev_per_atom": 0.01578,
+    "e_form_per_atom_ev": -2.77551,
+    "decomposition_products": [
+      "Mn2O3 (mp-1172875-GGA+U)",
+      "Ta2O5 (mp-10390-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "run_id": "2026-12-03_231134_overnight_uma"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-03_231134_overnight_uma",
+      "timestamp": "2026-12-03T23:24:32",
+      "status": "ok"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_231134_overnight_uma",
+      "timestamp": "2026-12-03T23:24:45",
+      "status": "error"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_234935_acid_retry_mp_cache",
+      "timestamp": "2026-12-03T23:49:36",
+      "status": "ok"
+    }
+  ],
+  "filter_acid": {
+    "material_id": "matgen-00027",
+    "formula": "Mn2O8Ta2",
+    "chemsys": "Mn-Ta",
+    "mode": "generated",
+    "status": "ok",
+    "acid_pass": false,
+    "delta_g_pbx_min_ev_per_atom": -0.0,
+    "delta_g_pbx_mean_ev_per_atom": 0.06622,
+    "delta_g_pbx_max_ev_per_atom": 0.23995,
+    "conservative_max_ev_per_atom": 0.23995,
+    "stable_everywhere": false,
+    "acid_stability_threshold_ev_per_atom": 0.1,
+    "equilibrium_species": [
+      "MnO4[-1]",
+      "TaMnO4(s)",
+      "TaO2[+1]"
+    ],
+    "points_evaluated": 221,
+    "wall_time_s": 5.081,
+    "run_id": "2026-12-03_234935_acid_retry_mp_cache"
+  }
+}

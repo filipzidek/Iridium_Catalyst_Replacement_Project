@@ -16,5 +16,13 @@
     "TiNb3O6 (mp-29699-r2SCAN)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 1.0765,
+  "acid_delta_g_pbx_mean_ev_per_atom": 1.35533,
+  "acid_delta_g_pbx_max_ev_per_atom": 1.61563,
+  "acid_equilibrium_species": [
+    "Nb(OH)5(aq)",
+    "TiO2(s)"
+  ]
 }

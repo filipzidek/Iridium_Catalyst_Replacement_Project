@@ -16,6 +16,14 @@
     "SnO2 (mp-856-r2SCAN)",
     "NiO (mp-19009-r2SCAN)"
   ],
-  "bulk_pass": false,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": true,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.0286,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.06406,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.09952,
+  "acid_equilibrium_species": [
+    "Ni[+2]",
+    "SnO2(s)"
+  ]
 }

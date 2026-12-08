@@ -18,5 +18,5 @@
     "Co3O4 (mp-1271793-GGA+U)"
   ],
   "bulk_pass": false,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08
 }

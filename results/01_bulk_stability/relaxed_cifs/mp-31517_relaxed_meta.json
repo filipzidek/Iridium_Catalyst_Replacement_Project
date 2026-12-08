@@ -16,5 +16,14 @@
     "Ta2CoO6 (mp-31517-r2SCAN)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": true,
+  "acid_delta_g_pbx_min_ev_per_atom": -0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": 7e-05,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.00649,
+  "acid_equilibrium_species": [
+    "CoHO2(s)",
+    "Ta2CoO6(s)",
+    "TaO2[+1]"
+  ]
 }

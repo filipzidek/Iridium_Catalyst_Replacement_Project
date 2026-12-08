@@ -17,5 +17,15 @@
     "Nb2FeO6 (mp-22366-r2SCAN)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.08
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.02869,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.11212,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.21258,
+  "acid_equilibrium_species": [
+    "FeO4[-2]",
+    "Fe[+3]",
+    "Nb(OH)5(aq)",
+    "NbFeO4(s)"
+  ]
 }

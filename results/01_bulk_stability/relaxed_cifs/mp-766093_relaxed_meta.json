@@ -16,5 +16,13 @@
     "Ti4(Ni5O8)3 (mp-766093-r2SCAN)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.06854,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.14768,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.22804,
+  "acid_equilibrium_species": [
+    "Ni[+2]",
+    "TiO2(s)"
+  ]
 }

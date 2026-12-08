@@ -1,12 +1,12 @@
 {
   "material_id": "matgen-00158",
   "formula": "Cr3Mn3O18Ti6",
-  "chemsys": "Cr-Mn-O-Ti",
+  "chemsys": "Cr-Mn-Ti",
   "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00158_relaxed.cif",
-  "updated_at": "2026-12-01T04:50:22",
+  "updated_at": "2026-12-03T23:49:36",
   "summary": {
     "bulk_pass": true,
-    "acid_pass": null,
+    "acid_pass": false,
     "surface_pass": null,
     "filters_passed_count": 1,
     "passed_all": false
@@ -41,6 +41,43 @@
       "run_id": "2026-12-01_045022",
       "timestamp": "2026-12-01T04:50:22",
       "status": "ok"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_231134_overnight_uma",
+      "timestamp": "2026-12-03T23:24:45",
+      "status": "error"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_234935_acid_retry_mp_cache",
+      "timestamp": "2026-12-03T23:49:36",
+      "status": "ok"
     }
-  ]
+  ],
+  "filter_acid": {
+    "material_id": "matgen-00158",
+    "formula": "Cr3Mn3O18Ti6",
+    "chemsys": "Cr-Mn-Ti",
+    "mode": "generated",
+    "status": "ok",
+    "acid_pass": false,
+    "delta_g_pbx_min_ev_per_atom": 0.16674,
+    "delta_g_pbx_mean_ev_per_atom": 0.44331,
+    "delta_g_pbx_max_ev_per_atom": 0.77058,
+    "conservative_max_ev_per_atom": 0.77058,
+    "stable_everywhere": false,
+    "acid_stability_threshold_ev_per_atom": 0.1,
+    "equilibrium_species": [
+      "CrHO4[-1]",
+      "Cr[+3]",
+      "MnO2(s)",
+      "MnO4[-1]",
+      "Mn[+2]",
+      "TiO2(s)"
+    ],
+    "points_evaluated": 221,
+    "wall_time_s": 1.409,
+    "run_id": "2026-12-03_234935_acid_retry_mp_cache"
+  }
 }

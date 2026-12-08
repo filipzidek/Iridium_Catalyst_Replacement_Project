@@ -1,0 +1,45 @@
+{
+  "material_id": "matgen-00031",
+  "formula": "CoO7Ta12",
+  "chemsys": "Co-O-Ta",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00031_relaxed.cif",
+  "updated_at": "2026-12-03T23:24:32",
+  "summary": {
+    "bulk_pass": false,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 0,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "matgen-00031",
+    "formula": "CoO7Ta12",
+    "n_atoms": 20,
+    "converged": true,
+    "wall_time_s": 28.522,
+    "energy_total_ev": -205.967526,
+    "energy_per_atom_ev": -10.298376,
+    "max_force_ev_a": 0.040755,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00031_relaxed.cif",
+    "e_hull_ev_per_atom": 0.26292,
+    "e_form_per_atom_ev": -1.41211,
+    "decomposition_products": [
+      "Ta2Co (mp-574-r2SCAN)",
+      "Ta (mp-569794-r2SCAN)",
+      "Ta2O5 (mp-10390-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "run_id": "2026-12-03_231134_overnight_uma"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-03_231134_overnight_uma",
+      "timestamp": "2026-12-03T23:24:32",
+      "status": "ok"
+    }
+  ]
+}

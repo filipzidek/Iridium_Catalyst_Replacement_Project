@@ -1,0 +1,5 @@
+slab_id,bulk_id,miller_index,termination_index,shift,is_symmetric,is_stoichiometric,hkl_norm,n_atoms,surface_area_A2
+matgen-00113_hkl_0_1_0_t03,matgen-00113,"[0, 1, 0]",3,0.0,True,True,1,24,23.934
+matgen-00113_hkl_0_1_0_t07,matgen-00113,"[0, 1, 0]",7,0.5,True,True,1,24,23.934
+matgen-00113_hkl_0_0_1_t08,matgen-00113,"[0, 0, 1]",8,0.0,True,True,1,24,26.911
+matgen-00113_hkl_0_1_1_t17,matgen-00113,"[0, 1, 1]",17,0.0,True,True,2,48,36.014

@@ -1,0 +1,80 @@
+{
+  "material_id": "matgen-00057",
+  "formula": "Fe6Nb6O20",
+  "chemsys": "Fe-Nb",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00057_relaxed.cif",
+  "updated_at": "2026-12-03T23:49:36",
+  "summary": {
+    "bulk_pass": true,
+    "acid_pass": false,
+    "surface_pass": null,
+    "filters_passed_count": 1,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "matgen-00057",
+    "formula": "Fe6Nb6O20",
+    "n_atoms": 32,
+    "converged": true,
+    "wall_time_s": 22.716,
+    "energy_total_ev": -260.567562,
+    "energy_per_atom_ev": -8.142736,
+    "max_force_ev_a": 0.046931,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00057_relaxed.cif",
+    "e_hull_ev_per_atom": 0.07727,
+    "e_form_per_atom_ev": -2.42051,
+    "decomposition_products": [
+      "FeO (mp-1274279-GGA+U)",
+      "Nb2FeO6 (mp-22366-r2SCAN)",
+      "Fe (mp-13-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "run_id": "2026-12-03_231134_overnight_uma"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-03_231134_overnight_uma",
+      "timestamp": "2026-12-03T23:24:32",
+      "status": "ok"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_231134_overnight_uma",
+      "timestamp": "2026-12-03T23:24:45",
+      "status": "error"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_234935_acid_retry_mp_cache",
+      "timestamp": "2026-12-03T23:49:36",
+      "status": "ok"
+    }
+  ],
+  "filter_acid": {
+    "material_id": "matgen-00057",
+    "formula": "Fe6Nb6O20",
+    "chemsys": "Fe-Nb",
+    "mode": "generated",
+    "status": "ok",
+    "acid_pass": false,
+    "delta_g_pbx_min_ev_per_atom": 0.14774,
+    "delta_g_pbx_mean_ev_per_atom": 0.25867,
+    "delta_g_pbx_max_ev_per_atom": 0.38552,
+    "conservative_max_ev_per_atom": 0.38552,
+    "stable_everywhere": false,
+    "acid_stability_threshold_ev_per_atom": 0.1,
+    "equilibrium_species": [
+      "FeO4[-2]",
+      "Fe[+3]",
+      "Nb(OH)5(aq)",
+      "NbFeO4(s)"
+    ],
+    "points_evaluated": 221,
+    "wall_time_s": 6.294,
+    "run_id": "2026-12-03_234935_acid_retry_mp_cache"
+  }
+}

@@ -1,0 +1,853 @@
+[
+  {
+    "material_id": "matgen-00009",
+    "formula": "Cr2O4Ti12",
+    "n_atoms": 18,
+    "converged": true,
+    "wall_time_s": 51.103,
+    "energy_total_ev": -150.93955,
+    "energy_per_atom_ev": -8.385531,
+    "max_force_ev_a": 0.042563,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00009_relaxed.cif",
+    "e_hull_ev_per_atom": 0.07094,
+    "e_form_per_atom_ev": -1.32454,
+    "decomposition_products": [
+      "Ti3O (mp-2591-r2SCAN)",
+      "Cr (mp-90-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00015",
+    "formula": "Mn3O6Ti3",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 9.897,
+    "energy_total_ev": -100.333959,
+    "energy_per_atom_ev": -8.361163,
+    "max_force_ev_a": 0.037734,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00015_relaxed.cif",
+    "e_hull_ev_per_atom": 0.24774,
+    "e_form_per_atom_ev": -2.38331,
+    "decomposition_products": [
+      "TiO2 (mp-390-r2SCAN)",
+      "Mn (mp-35-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00016",
+    "formula": "O10Ti12",
+    "n_atoms": 22,
+    "converged": true,
+    "wall_time_s": 19.395,
+    "energy_total_ev": -192.439137,
+    "energy_per_atom_ev": -8.747234,
+    "max_force_ev_a": 0.018491,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00016_relaxed.cif",
+    "e_hull_ev_per_atom": 0.16623,
+    "e_form_per_atom_ev": -2.5038,
+    "decomposition_products": [
+      "TiO (mp-1071163-r2SCAN)",
+      "Ti2O (mp-1215-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00017",
+    "formula": "MnO5Ti2",
+    "n_atoms": 8,
+    "converged": true,
+    "wall_time_s": 7.368,
+    "energy_total_ev": -69.490597,
+    "energy_per_atom_ev": -8.686325,
+    "max_force_ev_a": 0.012536,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00017_relaxed.cif",
+    "e_hull_ev_per_atom": 0.04955,
+    "e_form_per_atom_ev": -3.1126,
+    "decomposition_products": [
+      "TiMnO3 (mp-19082-r2SCAN)",
+      "TiO2 (mp-390-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00018",
+    "formula": "Mn6O12Ti2",
+    "n_atoms": 20,
+    "converged": true,
+    "wall_time_s": 9.754,
+    "energy_total_ev": -159.959433,
+    "energy_per_atom_ev": -7.997972,
+    "max_force_ev_a": 0.044315,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00018_relaxed.cif",
+    "e_hull_ev_per_atom": 0.08406,
+    "e_form_per_atom_ev": -2.40364,
+    "decomposition_products": [
+      "TiO2 (mp-390-r2SCAN)",
+      "Mn3O4 (mp-18759-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00019",
+    "formula": "O8Ti4",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 0.341,
+    "energy_total_ev": -107.656092,
+    "energy_per_atom_ev": -8.971341,
+    "max_force_ev_a": 0.001466,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00019_relaxed.cif",
+    "e_hull_ev_per_atom": 0.00919,
+    "e_form_per_atom_ev": -3.49887,
+    "decomposition_products": [
+      "TiO2 (mp-390-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00020",
+    "formula": "Mn3O8Ti",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 5.22,
+    "energy_total_ev": -90.356403,
+    "energy_per_atom_ev": -7.5297,
+    "max_force_ev_a": 0.044454,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00020_relaxed.cif",
+    "e_hull_ev_per_atom": 0.08631,
+    "e_form_per_atom_ev": -2.1576,
+    "decomposition_products": [
+      "MnO2 (mp-644514-r2SCAN)",
+      "TiO2 (mp-390-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00021",
+    "formula": "Mn4O12Ti2",
+    "n_atoms": 18,
+    "converged": true,
+    "wall_time_s": 10.108,
+    "energy_total_ev": -138.61691,
+    "energy_per_atom_ev": -7.700939,
+    "max_force_ev_a": 0.03866,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00021_relaxed.cif",
+    "e_hull_ev_per_atom": 0.06669,
+    "e_form_per_atom_ev": -2.31769,
+    "decomposition_products": [
+      "MnO2 (mp-644514-r2SCAN)",
+      "TiO2 (mp-390-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00022",
+    "formula": "Mn3O10Ti3",
+    "n_atoms": 16,
+    "converged": true,
+    "wall_time_s": 14.551,
+    "energy_total_ev": -132.63343,
+    "energy_per_atom_ev": -8.289589,
+    "max_force_ev_a": 0.045665,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00022_relaxed.cif",
+    "e_hull_ev_per_atom": 0.12938,
+    "e_form_per_atom_ev": -2.74096,
+    "decomposition_products": [
+      "TiO2 (mp-390-r2SCAN)",
+      "Mn3O4 (mp-18759-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00023",
+    "formula": "Mn2O8Ti2",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 6.029,
+    "energy_total_ev": -95.014567,
+    "energy_per_atom_ev": -7.917881,
+    "max_force_ev_a": 0.029754,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00023_relaxed.cif",
+    "e_hull_ev_per_atom": 0.15297,
+    "e_form_per_atom_ev": -2.51232,
+    "decomposition_products": [
+      "MnO2 (mp-644514-r2SCAN)",
+      "TiO2 (mp-390-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00024",
+    "error": "Missing terminal entries for elements ['Al']",
+    "bulk_pass": false
+  },
+  {
+    "material_id": "matgen-00025",
+    "formula": "Mn2O2",
+    "n_atoms": 4,
+    "converged": true,
+    "wall_time_s": 1.087,
+    "energy_total_ev": -30.392783,
+    "energy_per_atom_ev": -7.598196,
+    "max_force_ev_a": 0.0,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00025_relaxed.cif",
+    "e_hull_ev_per_atom": 0.31186,
+    "e_form_per_atom_ev": -1.72071,
+    "decomposition_products": [
+      "MnO (mp-1232659-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00026",
+    "error": "Missing terminal entries for elements ['Na']",
+    "bulk_pass": false
+  },
+  {
+    "material_id": "matgen-00027",
+    "formula": "Mn2O8Ta2",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 6.719,
+    "energy_total_ev": -106.115746,
+    "energy_per_atom_ev": -8.842979,
+    "max_force_ev_a": 0.034213,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00027_relaxed.cif",
+    "e_hull_ev_per_atom": 0.01578,
+    "e_form_per_atom_ev": -2.77551,
+    "decomposition_products": [
+      "Mn2O3 (mp-1172875-GGA+U)",
+      "Ta2O5 (mp-10390-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00028",
+    "formula": "O9Ta7",
+    "n_atoms": 16,
+    "converged": false,
+    "wall_time_s": 75.597,
+    "energy_total_ev": -160.468448,
+    "energy_per_atom_ev": -10.029278,
+    "max_force_ev_a": 0.284646,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00028_relaxed.cif",
+    "e_hull_ev_per_atom": 0.19471,
+    "e_form_per_atom_ev": -2.44071,
+    "decomposition_products": [
+      "Ta2O5 (mp-10390-r2SCAN)",
+      "Ta (mp-569794-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00029",
+    "error": "Missing terminal entries for elements ['N']",
+    "bulk_pass": false
+  },
+  {
+    "material_id": "matgen-00030",
+    "error": "Missing terminal entries for elements ['C']",
+    "bulk_pass": false
+  },
+  {
+    "material_id": "matgen-00031",
+    "formula": "CoO7Ta12",
+    "n_atoms": 20,
+    "converged": true,
+    "wall_time_s": 28.522,
+    "energy_total_ev": -205.967526,
+    "energy_per_atom_ev": -10.298376,
+    "max_force_ev_a": 0.040755,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00031_relaxed.cif",
+    "e_hull_ev_per_atom": 0.26292,
+    "e_form_per_atom_ev": -1.41211,
+    "decomposition_products": [
+      "Ta2Co (mp-574-r2SCAN)",
+      "Ta (mp-569794-r2SCAN)",
+      "Ta2O5 (mp-10390-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00032",
+    "formula": "O8Ta4",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 8.699,
+    "energy_total_ev": -118.35097,
+    "energy_per_atom_ev": -9.862581,
+    "max_force_ev_a": 0.048658,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00032_relaxed.cif",
+    "e_hull_ev_per_atom": 0.05716,
+    "e_form_per_atom_ev": -3.0663,
+    "decomposition_products": [
+      "Ta2O5 (mp-10390-r2SCAN)",
+      "Ta (mp-569794-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00033",
+    "formula": "O4Ta12",
+    "n_atoms": 16,
+    "converged": true,
+    "wall_time_s": 15.972,
+    "energy_total_ev": -171.39319,
+    "energy_per_atom_ev": -10.712074,
+    "max_force_ev_a": 0.036814,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00033_relaxed.cif",
+    "e_hull_ev_per_atom": 0.42466,
+    "e_form_per_atom_ev": -0.74664,
+    "decomposition_products": [
+      "Ta2O5 (mp-10390-r2SCAN)",
+      "Ta (mp-569794-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00034",
+    "formula": "O3Ta8",
+    "n_atoms": 11,
+    "converged": true,
+    "wall_time_s": 8.351,
+    "energy_total_ev": -118.063648,
+    "energy_per_atom_ev": -10.733059,
+    "max_force_ev_a": 0.004917,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00034_relaxed.cif",
+    "e_hull_ev_per_atom": 0.33729,
+    "e_form_per_atom_ev": -0.94049,
+    "decomposition_products": [
+      "Ta2O5 (mp-10390-r2SCAN)",
+      "Ta (mp-569794-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00035",
+    "error": "Missing terminal entries for elements ['C']",
+    "bulk_pass": false
+  },
+  {
+    "material_id": "matgen-00036",
+    "formula": "O3Ta9",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 10.964,
+    "energy_total_ev": -130.350209,
+    "energy_per_atom_ev": -10.862517,
+    "max_force_ev_a": 0.003262,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00036_relaxed.cif",
+    "e_hull_ev_per_atom": 0.27422,
+    "e_form_per_atom_ev": -0.89708,
+    "decomposition_products": [
+      "Ta2O5 (mp-10390-r2SCAN)",
+      "Ta (mp-569794-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00037",
+    "formula": "OTa7",
+    "n_atoms": 8,
+    "converged": true,
+    "wall_time_s": 6.654,
+    "energy_total_ev": -89.931566,
+    "energy_per_atom_ev": -11.241446,
+    "max_force_ev_a": 0.042451,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00037_relaxed.cif",
+    "e_hull_ev_per_atom": 0.26038,
+    "e_form_per_atom_ev": -0.32526,
+    "decomposition_products": [
+      "Ta2O5 (mp-10390-r2SCAN)",
+      "Ta (mp-569794-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00038",
+    "formula": "O2Ta8",
+    "n_atoms": 10,
+    "converged": true,
+    "wall_time_s": 14.123,
+    "energy_total_ev": -109.986403,
+    "energy_per_atom_ev": -10.99864,
+    "max_force_ev_a": 0.029147,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00038_relaxed.cif",
+    "e_hull_ev_per_atom": 0.28413,
+    "e_form_per_atom_ev": -0.65291,
+    "decomposition_products": [
+      "Ta2O5 (mp-10390-r2SCAN)",
+      "Ta (mp-569794-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00039",
+    "error": "Missing terminal entries for elements ['C', 'N']",
+    "bulk_pass": false
+  },
+  {
+    "material_id": "matgen-00040",
+    "formula": "O10Ta18",
+    "n_atoms": 28,
+    "converged": true,
+    "wall_time_s": 33.97,
+    "energy_total_ev": -295.698214,
+    "energy_per_atom_ev": -10.56065,
+    "max_force_ev_a": 0.042585,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00040_relaxed.cif",
+    "e_hull_ev_per_atom": 0.26314,
+    "e_form_per_atom_ev": -1.41014,
+    "decomposition_products": [
+      "Ta2O5 (mp-10390-r2SCAN)",
+      "Ta (mp-569794-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00041",
+    "error": "Missing terminal entries for elements ['C']",
+    "bulk_pass": false
+  },
+  {
+    "material_id": "matgen-00042",
+    "formula": "O6Ta18",
+    "n_atoms": 24,
+    "converged": true,
+    "wall_time_s": 14.845,
+    "energy_total_ev": -258.786469,
+    "energy_per_atom_ev": -10.78277,
+    "max_force_ev_a": 0.028373,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00042_relaxed.cif",
+    "e_hull_ev_per_atom": 0.35396,
+    "e_form_per_atom_ev": -0.81733,
+    "decomposition_products": [
+      "Ta2O5 (mp-10390-r2SCAN)",
+      "Ta (mp-569794-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00043",
+    "error": "Missing terminal entries for elements ['C']",
+    "bulk_pass": false
+  },
+  {
+    "material_id": "matgen-00044",
+    "formula": "O3Ta8",
+    "n_atoms": 11,
+    "converged": true,
+    "wall_time_s": 14.925,
+    "energy_total_ev": -118.527094,
+    "energy_per_atom_ev": -10.77519,
+    "max_force_ev_a": 0.038096,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00044_relaxed.cif",
+    "e_hull_ev_per_atom": 0.29516,
+    "e_form_per_atom_ev": -0.98262,
+    "decomposition_products": [
+      "Ta2O5 (mp-10390-r2SCAN)",
+      "Ta (mp-569794-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00045",
+    "formula": "Ni2O7Sn2",
+    "n_atoms": 11,
+    "converged": true,
+    "wall_time_s": 12.36,
+    "energy_total_ev": -59.890601,
+    "energy_per_atom_ev": -5.4446,
+    "max_force_ev_a": 0.043709,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00045_relaxed.cif",
+    "e_hull_ev_per_atom": 0.17848,
+    "e_form_per_atom_ev": -1.41513,
+    "decomposition_products": [
+      "Ni3O4 (mp-656887-r2SCAN)",
+      "SnO2 (mp-856-r2SCAN)",
+      "O2 (mp-12957-GGA)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00046",
+    "error": "Missing terminal entries for elements ['O']",
+    "bulk_pass": false
+  },
+  {
+    "material_id": "matgen-00047",
+    "error": "Missing terminal entries for elements ['O']",
+    "bulk_pass": false
+  },
+  {
+    "material_id": "matgen-00048",
+    "formula": "Ni2O8Sb2",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 9.008,
+    "energy_total_ev": -64.718162,
+    "energy_per_atom_ev": -5.39318,
+    "max_force_ev_a": 0.042249,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00048_relaxed.cif",
+    "e_hull_ev_per_atom": 0.22598,
+    "e_form_per_atom_ev": -1.32452,
+    "decomposition_products": [
+      "Ni(SbO3)2 (mp-505271-r2SCAN)",
+      "Ni3O4 (mp-656887-r2SCAN)",
+      "O2 (mp-12957-GGA)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00049",
+    "formula": "O6Sb2Sn2",
+    "n_atoms": 10,
+    "converged": true,
+    "wall_time_s": 15.136,
+    "energy_total_ev": -57.846188,
+    "energy_per_atom_ev": -5.784619,
+    "max_force_ev_a": 0.034162,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00049_relaxed.cif",
+    "e_hull_ev_per_atom": 0.24807,
+    "e_form_per_atom_ev": -1.60033,
+    "decomposition_products": [
+      "Sb2O3 (mp-2136-r2SCAN)",
+      "SnO2 (mp-856-r2SCAN)",
+      "Sb (mp-104-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00050",
+    "formula": "Ni12O15Sn3",
+    "n_atoms": 30,
+    "converged": true,
+    "wall_time_s": 15.597,
+    "energy_total_ev": -149.011239,
+    "energy_per_atom_ev": -4.967041,
+    "max_force_ev_a": 0.015959,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00050_relaxed.cif",
+    "e_hull_ev_per_atom": 0.22315,
+    "e_form_per_atom_ev": -1.13995,
+    "decomposition_products": [
+      "SnO2 (mp-856-r2SCAN)",
+      "Ni (mp-23-r2SCAN)",
+      "NiO (mp-19009-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00051",
+    "formula": "Ni2O8Sb2",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 4.864,
+    "energy_total_ev": -66.448199,
+    "energy_per_atom_ev": -5.53735,
+    "max_force_ev_a": 0.013702,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00051_relaxed.cif",
+    "e_hull_ev_per_atom": 0.08181,
+    "e_form_per_atom_ev": -1.46869,
+    "decomposition_products": [
+      "Ni3O4 (mp-656887-r2SCAN)",
+      "Ni(SbO3)2 (mp-505271-r2SCAN)",
+      "O2 (mp-12957-GGA)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00052",
+    "error": "Missing terminal entries for elements ['O']",
+    "bulk_pass": false
+  },
+  {
+    "material_id": "matgen-00053",
+    "error": "Missing terminal entries for elements ['P']",
+    "bulk_pass": false
+  },
+  {
+    "material_id": "matgen-00054",
+    "formula": "Ni3O3Sn3",
+    "n_atoms": 9,
+    "converged": true,
+    "wall_time_s": 6.24,
+    "energy_total_ev": -41.670284,
+    "energy_per_atom_ev": -4.630032,
+    "max_force_ev_a": 0.00371,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00054_relaxed.cif",
+    "e_hull_ev_per_atom": 0.37402,
+    "e_form_per_atom_ev": -0.79348,
+    "decomposition_products": [
+      "Ni3Sn (mp-11522-r2SCAN)",
+      "Ni3Sn2 (mp-669720-r2SCAN)",
+      "SnO2 (mp-856-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00055",
+    "error": "Missing terminal entries for elements ['O']",
+    "bulk_pass": false
+  },
+  {
+    "material_id": "matgen-00056",
+    "formula": "Fe4NbO7",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 9.236,
+    "energy_total_ev": -87.086287,
+    "energy_per_atom_ev": -7.257191,
+    "max_force_ev_a": 0.033856,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00056_relaxed.cif",
+    "e_hull_ev_per_atom": 0.14225,
+    "e_form_per_atom_ev": -1.85851,
+    "decomposition_products": [
+      "FeO (mp-1274279-GGA+U)",
+      "Nb2FeO6 (mp-22366-r2SCAN)",
+      "Fe2O3 (mp-19770-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00057",
+    "formula": "Fe6Nb6O20",
+    "n_atoms": 32,
+    "converged": true,
+    "wall_time_s": 22.716,
+    "energy_total_ev": -260.567562,
+    "energy_per_atom_ev": -8.142736,
+    "max_force_ev_a": 0.046931,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00057_relaxed.cif",
+    "e_hull_ev_per_atom": 0.07727,
+    "e_form_per_atom_ev": -2.42051,
+    "decomposition_products": [
+      "FeO (mp-1274279-GGA+U)",
+      "Nb2FeO6 (mp-22366-r2SCAN)",
+      "Fe (mp-13-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00058",
+    "formula": "Fe6Nb6O20",
+    "n_atoms": 32,
+    "converged": true,
+    "wall_time_s": 36.873,
+    "energy_total_ev": -259.416042,
+    "energy_per_atom_ev": -8.106751,
+    "max_force_ev_a": 0.047633,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00058_relaxed.cif",
+    "e_hull_ev_per_atom": 0.11325,
+    "e_form_per_atom_ev": -2.38453,
+    "decomposition_products": [
+      "FeO (mp-1274279-GGA+U)",
+      "Nb2FeO6 (mp-22366-r2SCAN)",
+      "Fe (mp-13-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00059",
+    "formula": "Fe2Nb2O8",
+    "n_atoms": 12,
+    "converged": true,
+    "wall_time_s": 1.991,
+    "energy_total_ev": -95.985895,
+    "energy_per_atom_ev": -7.998825,
+    "max_force_ev_a": 0.023515,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00059_relaxed.cif",
+    "e_hull_ev_per_atom": 0.05493,
+    "e_form_per_atom_ev": -2.43896,
+    "decomposition_products": [
+      "NbFeO4 (mp-31761-r2SCAN)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00060",
+    "formula": "Fe12Nb2O16",
+    "n_atoms": 30,
+    "converged": true,
+    "wall_time_s": 8.866,
+    "energy_total_ev": -214.163281,
+    "energy_per_atom_ev": -7.138776,
+    "max_force_ev_a": 0.038284,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00060_relaxed.cif",
+    "e_hull_ev_per_atom": 0.1027,
+    "e_form_per_atom_ev": -1.70723,
+    "decomposition_products": [
+      "FeO (mp-1274279-GGA+U)",
+      "Nb2FeO6 (mp-22366-r2SCAN)",
+      "Fe (mp-13-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00061",
+    "formula": "Fe2Nb4O2",
+    "n_atoms": 8,
+    "converged": true,
+    "wall_time_s": 14.497,
+    "energy_total_ev": -71.187172,
+    "energy_per_atom_ev": -8.898397,
+    "max_force_ev_a": 0.012264,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00061_relaxed.cif",
+    "e_hull_ev_per_atom": 0.0,
+    "e_form_per_atom_ev": -1.229,
+    "decomposition_products": [
+      "Nb2FeO (matgen-00061)"
+    ],
+    "bulk_pass": true,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00062",
+    "formula": "Fe2Nb6O16",
+    "n_atoms": 24,
+    "converged": true,
+    "wall_time_s": 15.861,
+    "energy_total_ev": -206.054357,
+    "energy_per_atom_ev": -8.585598,
+    "max_force_ev_a": 0.041336,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00062_relaxed.cif",
+    "e_hull_ev_per_atom": 0.10305,
+    "e_form_per_atom_ev": -2.7018,
+    "decomposition_products": [
+      "Nb2FeO6 (mp-22366-r2SCAN)",
+      "Nb12O29 (mp-1470-GGA)",
+      "Fe (mp-13-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  },
+  {
+    "material_id": "matgen-00063",
+    "formula": "O22Ta6Ti8",
+    "n_atoms": 36,
+    "converged": true,
+    "wall_time_s": 29.103,
+    "energy_total_ev": -335.759386,
+    "energy_per_atom_ev": -9.32665,
+    "max_force_ev_a": 0.036931,
+    "fmax_target": 0.05,
+    "model_used": "MACE-MP (medium)",
+    "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00063_relaxed.cif",
+    "e_hull_ev_per_atom": 0.14633,
+    "e_form_per_atom_ev": -2.99035,
+    "decomposition_products": [
+      "Ti2O3 (mp-458-r2SCAN)",
+      "Ta (mp-569794-r2SCAN)",
+      "Ta2O5 (mp-10390-r2SCAN)"
+    ],
+    "bulk_pass": false,
+    "bulk_stability_threshold_ev_per_atom": 0.08
+  }
+]

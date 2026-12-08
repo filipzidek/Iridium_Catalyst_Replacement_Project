@@ -16,6 +16,17 @@
     "Mn2CoO4 (mp-1221996-r2SCAN)",
     "Co3O4 (mp-1271793-GGA+U)"
   ],
-  "bulk_pass": false,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.01844,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.17518,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.39583,
+  "acid_equilibrium_species": [
+    "CoHO2(s)",
+    "Co[+2]",
+    "MnO2(s)",
+    "MnO4[-1]",
+    "Mn[+2]"
+  ]
 }

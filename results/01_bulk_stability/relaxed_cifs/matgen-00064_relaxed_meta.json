@@ -17,5 +17,25 @@
     "TiO2 (mp-390-r2SCAN)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.08
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": true,
+  "acid_delta_g_pbx_min_ev_per_atom": -0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.00844,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.07602,
+  "acid_equilibrium_species": [
+    "MnO4[-1]",
+    "TiMnO4(s)",
+    "TiO2(s)"
+  ],
+  "surface_pass": true,
+  "surface_best_slab": "matgen-00064_hkl_1_0_0_t01",
+  "surface_best_site": "bridge_s01",
+  "surface_limiting_potential_V": 1.6635,
+  "surface_overpotential_V": 0.4335,
+  "surface_dG1_eV": 1.5665,
+  "surface_dG2_eV": 1.1625,
+  "surface_dG3_eV": 1.6635,
+  "surface_dG4_eV": 0.5275,
+  "surface_backend": "fairchem",
+  "surface_model": "uma-s-1p2p1"
 }

@@ -1,0 +1,13 @@
+{
+  "material_id": "matgen-00053",
+  "formula": "O11P2Sb3",
+  "n_atoms": 16,
+  "converged": true,
+  "wall_time_s": 55.88,
+  "energy_total_ev": -103.536308,
+  "energy_per_atom_ev": -6.471019,
+  "max_force_ev_a": 0.031027,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00053_relaxed.cif"
+}

@@ -16,5 +16,27 @@
     "Ta2FeO6 (mp-31755-r2SCAN)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": true,
+  "acid_delta_g_pbx_min_ev_per_atom": -0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.00984,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.07209,
+  "acid_equilibrium_species": [
+    "Fe2O3(s)",
+    "FeO4[-2]",
+    "Fe[+3]",
+    "Ta2FeO6(s)",
+    "TaO2[+1]"
+  ],
+  "surface_pass": false,
+  "surface_best_slab": "mp-31755_hkl_1_0_1_t10",
+  "surface_best_site": "min(OH:bridge_s00,O:bridge_s01,OOH:ontop_s00)",
+  "surface_limiting_potential_V": 1.8017,
+  "surface_overpotential_V": 0.5717,
+  "surface_dG1_eV": 0.1898,
+  "surface_dG2_eV": 1.5128,
+  "surface_dG3_eV": 1.8017,
+  "surface_dG4_eV": 1.4157,
+  "surface_backend": "fairchem",
+  "surface_model": "uma-s-1p2p1"
 }

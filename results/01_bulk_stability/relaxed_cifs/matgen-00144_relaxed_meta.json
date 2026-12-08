@@ -16,5 +16,17 @@
     "Ti2Mn2Cr2O (matgen-00144)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.08
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 4.62982,
+  "acid_delta_g_pbx_mean_ev_per_atom": 6.21666,
+  "acid_delta_g_pbx_max_ev_per_atom": 7.89506,
+  "acid_equilibrium_species": [
+    "CrHO4[-1]",
+    "Cr[+3]",
+    "MnO2(s)",
+    "MnO4[-1]",
+    "Mn[+2]",
+    "TiO2(s)"
+  ]
 }

@@ -16,5 +16,13 @@
     "Ta2SnO6 (mp-556489-GGA)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.12474,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.23295,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.33529,
+  "acid_equilibrium_species": [
+    "SnO2(s)",
+    "TaO2[+1]"
+  ]
 }

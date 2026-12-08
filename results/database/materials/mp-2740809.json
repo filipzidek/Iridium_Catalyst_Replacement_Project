@@ -1,12 +1,12 @@
 {
   "material_id": "mp-2740809",
   "formula": "Co4O16Sb8",
-  "chemsys": "Co-O-Sb",
+  "chemsys": "Co-Sb",
   "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-2740809_relaxed.cif",
-  "updated_at": "2026-11-25T11:26:07",
+  "updated_at": "2026-12-04T09:45:17",
   "summary": {
     "bulk_pass": true,
-    "acid_pass": null,
+    "acid_pass": false,
     "surface_pass": null,
     "filters_passed_count": 1,
     "passed_all": false
@@ -29,8 +29,15 @@
       "Co(SbO2)2 (mp-1193389-GGA+U)"
     ],
     "bulk_pass": true,
-    "bulk_stability_threshold_ev_per_atom": 0.05,
-    "run_id": "legacy_seed"
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "acid_pass": false,
+    "acid_delta_g_pbx_min_ev_per_atom": 0.44141,
+    "acid_delta_g_pbx_mean_ev_per_atom": 0.66903,
+    "acid_delta_g_pbx_max_ev_per_atom": 0.88152,
+    "acid_equilibrium_species": [
+      "Co(SbO3)2(s)"
+    ],
+    "run_id": "2026-12-04_094517_bulk_sync_0p08"
   },
   "run_history": [
     {
@@ -38,6 +45,44 @@
       "run_id": "legacy_seed",
       "timestamp": "2026-11-25T11:26:07",
       "status": "ok"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_231134_overnight_uma",
+      "timestamp": "2026-12-03T23:24:45",
+      "status": "error"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_234935_acid_retry_mp_cache",
+      "timestamp": "2026-12-03T23:49:36",
+      "status": "ok"
+    },
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-04_094517_bulk_sync_0p08",
+      "timestamp": "2026-12-04T09:45:17",
+      "status": "ok"
     }
-  ]
+  ],
+  "filter_acid": {
+    "material_id": "mp-2740809",
+    "formula": "Co4O16Sb8",
+    "chemsys": "Co-Sb",
+    "mode": "generated",
+    "status": "ok",
+    "acid_pass": false,
+    "delta_g_pbx_min_ev_per_atom": 0.44141,
+    "delta_g_pbx_mean_ev_per_atom": 0.66903,
+    "delta_g_pbx_max_ev_per_atom": 0.88152,
+    "conservative_max_ev_per_atom": 0.88152,
+    "stable_everywhere": false,
+    "acid_stability_threshold_ev_per_atom": 0.1,
+    "equilibrium_species": [
+      "Co(SbO3)2(s)"
+    ],
+    "points_evaluated": 221,
+    "wall_time_s": 0.361,
+    "run_id": "2026-12-03_234935_acid_retry_mp_cache"
+  }
 }

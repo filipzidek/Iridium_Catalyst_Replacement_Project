@@ -16,5 +16,15 @@
     "Mn4Nb2O9 (mp-31901-r2SCAN)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.09698,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.42944,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.88587,
+  "acid_equilibrium_species": [
+    "MnO2(s)",
+    "MnO4[-1]",
+    "Mn[+2]",
+    "Nb(OH)5(aq)"
+  ]
 }

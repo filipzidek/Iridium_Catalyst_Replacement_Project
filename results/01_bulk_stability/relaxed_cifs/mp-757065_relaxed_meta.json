@@ -17,6 +17,13 @@
     "Sb2O5 (mp-1705-r2SCAN)",
     "O2 (mp-12957-GGA)"
   ],
-  "bulk_pass": false,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": true,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.0,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.0,
+  "acid_equilibrium_species": [
+    "Mn(SbO3)4(s)"
+  ]
 }

@@ -16,5 +16,5 @@
     "Fe2O3 (mp-19770-r2SCAN)"
   ],
   "bulk_pass": false,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08
 }

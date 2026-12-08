@@ -16,6 +16,16 @@
     "Mn(SbO3)2 (mp-22576-r2SCAN)",
     "MnO (mp-1232659-r2SCAN)"
   ],
-  "bulk_pass": false,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.14355,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.43901,
+  "acid_equilibrium_species": [
+    "Mn2Sb2O7(s)",
+    "MnO2(s)",
+    "MnO4[-1]",
+    "Sb2O5(s)"
+  ]
 }

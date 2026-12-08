@@ -15,6 +15,13 @@
   "decomposition_products": [
     "Sb2O3 (mp-2136-r2SCAN)"
   ],
-  "bulk_pass": false,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.42949,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.74815,
+  "acid_delta_g_pbx_max_ev_per_atom": 1.04564,
+  "acid_equilibrium_species": [
+    "Sb2O5(s)"
+  ]
 }

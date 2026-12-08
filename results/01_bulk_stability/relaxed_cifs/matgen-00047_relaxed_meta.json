@@ -1,0 +1,13 @@
+{
+  "material_id": "matgen-00047",
+  "formula": "Ni21O24Sb6Sn9",
+  "n_atoms": 60,
+  "converged": true,
+  "wall_time_s": 49.196,
+  "energy_total_ev": -284.773207,
+  "energy_per_atom_ev": -4.74622,
+  "max_force_ev_a": 0.040446,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00047_relaxed.cif"
+}

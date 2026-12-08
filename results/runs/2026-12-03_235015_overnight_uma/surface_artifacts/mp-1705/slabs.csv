@@ -1,0 +1,5 @@
+slab_id,bulk_id,miller_index,termination_index,shift,is_symmetric,is_stoichiometric,hkl_norm,n_atoms,surface_area_A2
+mp-1705_hkl_0_0_1_t09,mp-1705,"[0, 0, 1]",9,0.5,True,True,1,28,31.224
+mp-1705_hkl_1_0_0_t05,mp-1705,"[1, 0, 0]",5,0.5,True,True,1,42,37.024
+mp-1705_hkl_1_m1_0_t27,mp-1705,"[1, -1, 0]",27,0.25,True,True,2,28,26.837
+mp-1705_hkl_1_0_m1_t18,mp-1705,"[1, 0, -1]",18,0.0,True,True,2,56,46.276

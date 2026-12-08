@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ta7O
+_chemical_formula_sum              "Ta7 O1"
+_cell_length_a       4.889761940742054
+_cell_length_b       5.395826300582384
+_cell_length_c       5.4344226935019
+_cell_angle_alpha    96.88362557616564
+_cell_angle_beta     109.6329087170833
+_cell_angle_gamma    93.13627532436202
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.05795410069193741  0.28441742367249623  0.6404241149552197  1.0000
+  Ta  Ta2       1.0  0.9420458993080626  0.7155825763275048  0.35957588504478105  1.0000
+  Ta  Ta3       1.0  0.20627780154224468  0.8560997575474486  0.9301123111684678  1.0000
+  Ta  Ta4       1.0  0.7937221984577552  0.14390024245255226  0.06988768883153258  1.0000
+  Ta  Ta5       1.0  0.3985247446248789  0.4166031377217866  0.2341346177434478  1.0000
+  Ta  Ta6       1.0  0.6014752553751209  0.5833968622782145  0.7658653822565523  1.0000
+  Ta  Ta7       1.0  0.5000000000000001  4.3274391258588545e-16  0.5000000000000002  1.0000
+  O   O1        1.0  0.0  0.5000000000000004  4.021699309633145e-16  1.0000

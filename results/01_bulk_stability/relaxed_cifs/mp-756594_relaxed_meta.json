@@ -17,6 +17,16 @@
     "Ni3O4 (mp-656887-r2SCAN)",
     "O2 (mp-12957-GGA)"
   ],
-  "bulk_pass": false,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.08183,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.30385,
+  "acid_equilibrium_species": [
+    "Co(NiO2)4(s)",
+    "CoHO2(s)",
+    "Co[+2]",
+    "Ni[+2]"
+  ]
 }

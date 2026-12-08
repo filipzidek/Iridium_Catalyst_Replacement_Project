@@ -16,5 +16,12 @@
     "Ti3O5 (mp-556480)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.3147,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.41428,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.50725,
+  "acid_equilibrium_species": [
+    "TiO2(s)"
+  ]
 }

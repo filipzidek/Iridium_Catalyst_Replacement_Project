@@ -16,5 +16,13 @@
     "NbSbO4 (mp-3491)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.01264,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.14542,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.26937,
+  "acid_equilibrium_species": [
+    "Nb(OH)5(aq)",
+    "Sb2O5(s)"
+  ]
 }

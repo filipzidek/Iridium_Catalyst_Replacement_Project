@@ -1,0 +1,38 @@
+{
+  "material_id": "matgen-00019",
+  "formula": "O8Ti4",
+  "n_atoms": 12,
+  "converged": true,
+  "wall_time_s": 0.341,
+  "energy_total_ev": -107.656092,
+  "energy_per_atom_ev": -8.971341,
+  "max_force_ev_a": 0.001466,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00019_relaxed.cif",
+  "e_hull_ev_per_atom": 0.00919,
+  "e_form_per_atom_ev": -3.49887,
+  "decomposition_products": [
+    "TiO2 (mp-390-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": true,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.0,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.0,
+  "acid_equilibrium_species": [
+    "TiO2(s)"
+  ],
+  "surface_pass": false,
+  "surface_best_slab": "matgen-00019_hkl_1_0_0_t03",
+  "surface_best_site": "min(OH:bridge_s02,O:bridge_s00,OOH:ontop_s00)",
+  "surface_limiting_potential_V": 2.0018,
+  "surface_overpotential_V": 0.7718,
+  "surface_dG1_eV": 1.7819,
+  "surface_dG2_eV": 0.9596,
+  "surface_dG3_eV": 2.0018,
+  "surface_dG4_eV": 0.1767,
+  "surface_backend": "fairchem",
+  "surface_model": "uma-s-1p2p1"
+}

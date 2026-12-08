@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Nb4Fe2O2
+_chemical_formula_sum              "Nb4 Fe2 O2"
+_cell_length_a       5.062546755061809
+_cell_length_b       2.983048173314624
+_cell_length_c       7.9159060260456435
+_cell_angle_alpha    90.00000000000072
+_cell_angle_beta     114.36059715206433
+_cell_angle_gamma    89.99999999999997
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.020389050336135577  0.500000000000001  0.7768801001270238  1.0000
+  Nb  Nb2       1.0  0.9796109496638593  0.5000000000000018  0.22311989987297146  1.0000
+  Nb  Nb3       1.0  0.5203890503361376  7.379291788903215e-16  0.7768801001270266  1.0000
+  Nb  Nb4       1.0  0.47961094966386164  1.4711410627671961e-15  0.2231198998729745  1.0000
+  Fe  Fe1       1.0  6.761364539384612e-15  7.835926620206894e-16  0.49999999999999917  1.0000
+  Fe  Fe2       1.0  0.4999999999999931  0.5000000000000016  0.4999999999999989  1.0000
+  O   O1        1.0  2.976118052124774e-15  7.876382286799554e-16  2.267979693328109e-16  1.0000
+  O   O2        1.0  0.4999999999999941  0.5000000000000016  0.9999999999999984  1.0000

@@ -1,0 +1,28 @@
+{
+  "material_id": "matgen-00055",
+  "formula": "",
+  "chemsys": "",
+  "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00055_relaxed.cif",
+  "updated_at": "2026-12-03T23:24:32",
+  "summary": {
+    "bulk_pass": false,
+    "acid_pass": null,
+    "surface_pass": null,
+    "filters_passed_count": 0,
+    "passed_all": false
+  },
+  "filter_bulk": {
+    "material_id": "matgen-00055",
+    "error": "Missing terminal entries for elements ['O']",
+    "bulk_pass": false,
+    "run_id": "2026-12-03_231134_overnight_uma"
+  },
+  "run_history": [
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-03_231134_overnight_uma",
+      "timestamp": "2026-12-03T23:24:32",
+      "status": "ok"
+    }
+  ]
+}

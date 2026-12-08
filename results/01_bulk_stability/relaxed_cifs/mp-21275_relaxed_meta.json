@@ -16,5 +16,12 @@
     "Ni(SbO2)2 (mp-21275)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.39889,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.62651,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.839,
+  "acid_equilibrium_species": [
+    "Ni(SbO3)2(s)"
+  ]
 }

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-04_094517_bulk_sync_0p08",
+  "created_at": "2026-12-04T09:45:17",
+  "stages": {
+    "bulk_stability": {
+      "input_dir": "data/raw_cifs/benchmarks",
+      "cifs": null,
+      "model_size": "medium",
+      "threshold_ev_per_atom": 0.08,
+      "total": 379,
+      "passed": 346,
+      "failed": 33,
+      "wall_time_s": 19.53
+    }
+  },
+  "updated_at": "2026-12-04T09:45:17"
+}

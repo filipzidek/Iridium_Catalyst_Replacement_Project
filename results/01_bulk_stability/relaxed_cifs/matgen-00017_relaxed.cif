@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ti2MnO5
+_chemical_formula_sum              "Ti2 Mn1 O5"
+_cell_length_a       3.680493178768831
+_cell_length_b       3.680493178768821
+_cell_length_c       7.683396887865629
+_cell_angle_alpha    90.00000000000003
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.9999999999999999  0.9999999999999998  0.26194536036837834  1.0000
+  Ti  Ti2       1.0  0.9999999999999999  0.9999999999999998  0.738054639631622  1.0000
+  Mn  Mn1       1.0  0.4999999999999999  0.49999999999999983  1.5403590273923943e-16  1.0000
+  O   O1        1.0  0.9999999999999998  0.49999999999999983  0.17960342379451652  1.0000
+  O   O2        1.0  0.9999999999999999  0.4999999999999997  0.8203965762054838  1.0000
+  O   O3        1.0  0.5  0.9999999999999997  0.179603423794517  1.0000
+  O   O4        1.0  0.5  0.9999999999999997  0.8203965762054832  1.0000
+  O   O5        1.0  0.0  0.9999999999999999  0.5000000000000001  1.0000

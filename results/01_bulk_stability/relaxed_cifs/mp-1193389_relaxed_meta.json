@@ -16,5 +16,12 @@
     "Co(SbO2)2 (mp-1193389-GGA+U)"
   ],
   "bulk_pass": true,
-  "bulk_stability_threshold_ev_per_atom": 0.05
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": 0.44102,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.66864,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.88113,
+  "acid_equilibrium_species": [
+    "Co(SbO3)2(s)"
+  ]
 }

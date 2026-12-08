@@ -1,14 +1,14 @@
 {
   "material_id": "matgen-00133",
-  "formula": "O8TaTi3",
-  "chemsys": "O-Ta-Ti",
+  "formula": "TaTi3O8",
+  "chemsys": "Ta-Ti",
   "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00133_relaxed.cif",
-  "updated_at": "2026-12-01T04:50:22",
+  "updated_at": "2026-12-04T00:22:27",
   "summary": {
     "bulk_pass": true,
-    "acid_pass": null,
-    "surface_pass": null,
-    "filters_passed_count": 1,
+    "acid_pass": true,
+    "surface_pass": false,
+    "filters_passed_count": 2,
     "passed_all": false
   },
   "filter_bulk": {
@@ -38,6 +38,73 @@
       "run_id": "2026-12-01_045022",
       "timestamp": "2026-12-01T04:50:22",
       "status": "ok"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_231134_overnight_uma",
+      "timestamp": "2026-12-03T23:24:45",
+      "status": "ok"
+    },
+    {
+      "stage": "surface",
+      "run_id": "2026-12-03_235015_overnight_uma",
+      "timestamp": "2026-12-04T00:22:27",
+      "status": "ok"
     }
-  ]
+  ],
+  "filter_acid": {
+    "material_id": "matgen-00133",
+    "formula": "O8TaTi3",
+    "chemsys": "Ta-Ti",
+    "mode": "generated",
+    "status": "ok",
+    "acid_pass": true,
+    "delta_g_pbx_min_ev_per_atom": 0.0,
+    "delta_g_pbx_mean_ev_per_atom": 0.01715,
+    "delta_g_pbx_max_ev_per_atom": 0.05212,
+    "conservative_max_ev_per_atom": 0.05212,
+    "stable_everywhere": false,
+    "acid_stability_threshold_ev_per_atom": 0.1,
+    "equilibrium_species": [
+      "TaO2[+1]",
+      "TaTi3O8(s)",
+      "TiO2(s)"
+    ],
+    "points_evaluated": 221,
+    "wall_time_s": 0.32,
+    "run_id": "2026-12-03_231134_overnight_uma"
+  },
+  "filter_surface": {
+    "material_id": "matgen-00133",
+    "formula": "TaTi3O8",
+    "status": "ok",
+    "backend": "fairchem",
+    "model_used": "uma-s-1p2p1",
+    "matching_mode": "same_site",
+    "best_slab_id": "matgen-00133_hkl_0_1_0_t05",
+    "best_site_type": "ontop_s00",
+    "slab_miller_index": [
+      0,
+      1,
+      0
+    ],
+    "dG_OH_eV": -0.9435,
+    "dG_O_eV": 0.5446,
+    "dG_OOH_eV": 2.4124,
+    "dG1_eV": -0.9435,
+    "dG2_eV": 1.4881,
+    "dG3_eV": 1.8678,
+    "dG4_eV": 2.5076,
+    "limiting_potential_V": 2.5076,
+    "overpotential_V": 1.2776,
+    "overpotential_threshold_V": 0.5,
+    "surface_pass": false,
+    "n_slabs_evaluated": 4,
+    "n_configs_evaluated": 48,
+    "n_qc_passed": 39,
+    "gas_H2O_eV": -14.062452,
+    "gas_H2_eV": -6.712576,
+    "wall_time_s": 744.063,
+    "run_id": "2026-12-03_235015_overnight_uma"
+  }
 }

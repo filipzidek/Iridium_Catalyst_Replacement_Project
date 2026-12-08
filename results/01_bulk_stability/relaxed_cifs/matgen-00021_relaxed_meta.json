@@ -1,0 +1,30 @@
+{
+  "material_id": "matgen-00021",
+  "formula": "Mn4O12Ti2",
+  "n_atoms": 18,
+  "converged": true,
+  "wall_time_s": 10.108,
+  "energy_total_ev": -138.61691,
+  "energy_per_atom_ev": -7.700939,
+  "max_force_ev_a": 0.03866,
+  "fmax_target": 0.05,
+  "model_used": "MACE-MP (medium)",
+  "relaxed_cif": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00021_relaxed.cif",
+  "e_hull_ev_per_atom": 0.06669,
+  "e_form_per_atom_ev": -2.31769,
+  "decomposition_products": [
+    "MnO2 (mp-644514-r2SCAN)",
+    "TiO2 (mp-390-r2SCAN)"
+  ],
+  "bulk_pass": true,
+  "bulk_stability_threshold_ev_per_atom": 0.08,
+  "acid_pass": false,
+  "acid_delta_g_pbx_min_ev_per_atom": -0.0,
+  "acid_delta_g_pbx_mean_ev_per_atom": 0.02574,
+  "acid_delta_g_pbx_max_ev_per_atom": 0.15745,
+  "acid_equilibrium_species": [
+    "MnO4[-1]",
+    "TiMn2O6(s)",
+    "TiO2(s)"
+  ]
+}

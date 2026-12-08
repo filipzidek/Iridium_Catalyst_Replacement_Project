@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Ni3Sn3O3
+_chemical_formula_sum              "Ni3 Sn3 O3"
+_cell_length_a       3.205226013630516
+_cell_length_b       3.205226013630501
+_cell_length_c       15.086985464219646
+_cell_angle_alpha    90.00000000000006
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000000017
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  3.245798173876646e-16  1.1107422027061538e-15  0.3788976980858129  1.0000
+  Ni  Ni2       1.0  0.6666666666666671  0.3333333333333347  0.7122310314191456  1.0000
+  Ni  Ni3       1.0  0.3333333333333337  0.6666666666666679  0.04556436475247899  1.0000
+  Sn  Sn1       1.0  1.161297851559993e-15  2.5310512172088253e-15  0.8509130246301174  1.0000
+  Sn  Sn2       1.0  0.6666666666666679  0.33333333333333603  0.1842463579634517  1.0000
+  Sn  Sn3       1.0  0.3333333333333347  0.6666666666666694  0.5175796912967846  1.0000
+  O   O1        1.0  0.9999999999999989  0.9999999999999982  0.9918911072840657  1.0000
+  O   O2        1.0  0.6666666666666655  0.33333333333333137  0.32522444061739914  1.0000
+  O   O3        1.0  0.33333333333333215  0.666666666666665  0.6585577739507319  1.0000

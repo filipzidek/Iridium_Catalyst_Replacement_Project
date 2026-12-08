@@ -1,14 +1,14 @@
 {
   "material_id": "mp-1220709",
   "formula": "Nb3O13Sb3",
-  "chemsys": "Nb-O-Sb",
+  "chemsys": "Nb-Sb",
   "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-1220709_relaxed.cif",
-  "updated_at": "2026-11-25T11:26:07",
+  "updated_at": "2026-12-04T09:45:17",
   "summary": {
     "bulk_pass": true,
-    "acid_pass": null,
+    "acid_pass": true,
     "surface_pass": null,
-    "filters_passed_count": 1,
+    "filters_passed_count": 2,
     "passed_all": false
   },
   "filter_bulk": {
@@ -31,8 +31,17 @@
       "SbO2 (mp-1819-r2SCAN)"
     ],
     "bulk_pass": true,
-    "bulk_stability_threshold_ev_per_atom": 0.05,
-    "run_id": "legacy_seed"
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "acid_pass": true,
+    "acid_delta_g_pbx_min_ev_per_atom": -0.0,
+    "acid_delta_g_pbx_mean_ev_per_atom": 0.03318,
+    "acid_delta_g_pbx_max_ev_per_atom": 0.0981,
+    "acid_equilibrium_species": [
+      "Nb(OH)5(aq)",
+      "Nb3Sb3O13(s)",
+      "Sb2O5(s)"
+    ],
+    "run_id": "2026-12-04_094517_bulk_sync_0p08"
   },
   "run_history": [
     {
@@ -40,6 +49,46 @@
       "run_id": "legacy_seed",
       "timestamp": "2026-11-25T11:26:07",
       "status": "ok"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_231134_overnight_uma",
+      "timestamp": "2026-12-03T23:24:45",
+      "status": "error"
+    },
+    {
+      "stage": "acid",
+      "run_id": "2026-12-03_234935_acid_retry_mp_cache",
+      "timestamp": "2026-12-03T23:49:36",
+      "status": "ok"
+    },
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-04_094517_bulk_sync_0p08",
+      "timestamp": "2026-12-04T09:45:17",
+      "status": "ok"
     }
-  ]
+  ],
+  "filter_acid": {
+    "material_id": "mp-1220709",
+    "formula": "Nb3O13Sb3",
+    "chemsys": "Nb-Sb",
+    "mode": "generated",
+    "status": "ok",
+    "acid_pass": true,
+    "delta_g_pbx_min_ev_per_atom": -0.0,
+    "delta_g_pbx_mean_ev_per_atom": 0.03318,
+    "delta_g_pbx_max_ev_per_atom": 0.0981,
+    "conservative_max_ev_per_atom": 0.0981,
+    "stable_everywhere": false,
+    "acid_stability_threshold_ev_per_atom": 0.1,
+    "equilibrium_species": [
+      "Nb(OH)5(aq)",
+      "Nb3Sb3O13(s)",
+      "Sb2O5(s)"
+    ],
+    "points_evaluated": 221,
+    "wall_time_s": 0.518,
+    "run_id": "2026-12-03_234935_acid_retry_mp_cache"
+  }
 }

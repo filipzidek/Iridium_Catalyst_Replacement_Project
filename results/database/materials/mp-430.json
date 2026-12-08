@@ -3,7 +3,7 @@
   "formula": "O8Ti4",
   "chemsys": "O-Ti",
   "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-430_relaxed.cif",
-  "updated_at": "2026-11-25T11:26:07",
+  "updated_at": "2026-12-04T09:45:17",
   "summary": {
     "bulk_pass": false,
     "acid_pass": null,
@@ -29,14 +29,20 @@
       "TiO2 (mp-390-r2SCAN)"
     ],
     "bulk_pass": false,
-    "bulk_stability_threshold_ev_per_atom": 0.05,
-    "run_id": "legacy_seed"
+    "bulk_stability_threshold_ev_per_atom": 0.08,
+    "run_id": "2026-12-04_094517_bulk_sync_0p08"
   },
   "run_history": [
     {
       "stage": "bulk",
       "run_id": "legacy_seed",
       "timestamp": "2026-11-25T11:26:07",
+      "status": "ok"
+    },
+    {
+      "stage": "bulk",
+      "run_id": "2026-12-04_094517_bulk_sync_0p08",
+      "timestamp": "2026-12-04T09:45:17",
       "status": "ok"
     }
   ]
