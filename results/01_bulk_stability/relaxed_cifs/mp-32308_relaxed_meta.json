@@ -23,5 +23,16 @@
   "acid_delta_g_pbx_max_ev_per_atom": 0.0,
   "acid_equilibrium_species": [
     "Ta2NiO6(s)"
-  ]
+  ],
+  "surface_pass": false,
+  "surface_best_slab": "mp-32308_hkl_1_0_1_t09",
+  "surface_best_site": "min(OH:bridge_s02,O:bridge_s00,OOH:bridge_s02)",
+  "surface_limiting_potential_V": 1.8273,
+  "surface_overpotential_V": 0.5973,
+  "surface_dG1_eV": 1.0275,
+  "surface_dG2_eV": 1.6157,
+  "surface_dG3_eV": 1.8273,
+  "surface_dG4_eV": 0.4495,
+  "surface_backend": "fairchem",
+  "surface_model": "uma-s-1p2p1"
 }

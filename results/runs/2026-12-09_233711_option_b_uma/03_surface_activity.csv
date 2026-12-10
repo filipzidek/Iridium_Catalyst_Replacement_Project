@@ -1,0 +1,9 @@
+material_id,formula,status,backend,model_used,matching_mode,surface_pass,overpotential_V,limiting_potential_V,dG1_eV,dG2_eV,dG3_eV,dG4_eV,dG_OH_eV,dG_O_eV,dG_OOH_eV,best_slab_id,best_site_type,n_slabs_evaluated,n_configs_evaluated,n_qc_passed,wall_time_s,error
+mp-1595,Nb2O5,ok,fairchem,uma-s-1p2p1,same_site,False,1.0721,2.3021,1.9626,2.3021,0.6316,0.0237,1.9626,4.2647,4.8963,mp-1595_hkl_1_m1_0_t12,bridge_s02,4,48,34,653.826,
+mp-32308,Ta2NiO6,ok,fairchem,uma-s-1p2p1,per_slab_min,False,0.5973,1.8273,1.0275,1.6157,1.8273,0.4495,1.0275,2.6432,4.4705,mp-32308_hkl_1_0_1_t09,"min(OH:bridge_s02,O:bridge_s00,OOH:bridge_s02)",4,48,38,1353.79,
+matgen-00113,NbFeO4,ok,fairchem,uma-s-1p2p1,same_site,False,0.6499,1.8799,1.8799,1.852,1.0023,0.1858,1.8799,3.7319,4.7342,matgen-00113_hkl_0_0_1_t08,ontop_s01,4,48,38,769.543,
+mp-554791,RuO4,error,fairchem,uma-s-1p2p1,,False,,,,,,,,,,,,4,48,14,1708.35,"No valid complete OER intermediate set survived post-relaxation QC (slabs_evaluated=4, configs_evaluated=48, qc_passed=14)"
+mp-1238961,Ta2O5,ok,fairchem,uma-s-1p2p1,same_site,False,1.1297,2.3597,1.9365,2.3597,0.5184,0.1054,1.9365,4.2962,4.8146,mp-1238961_hkl_0_0_1_t04,ontop_s00,4,48,41,542.544,
+matgen-00121,Nb2FeO6,ok,fairchem,uma-s-1p2p1,same_site,False,0.7598,1.9898,0.9202,1.9898,1.7587,0.2513,0.9202,2.91,4.6687,matgen-00121_hkl_0_0_1_t04,bridge_s00,4,48,36,977.587,
+mp-554278,TiO2,ok,fairchem,uma-s-1p2p1,same_site,False,0.993,2.223,2.2125,2.223,0.5359,-0.0514,2.2125,4.4355,4.9714,mp-554278_hkl_1_0_0_t06,ontop_s01,4,48,39,667.933,
+mp-1218072,Ta4FeCoO12,ok,fairchem,uma-s-1p2p1,same_site,False,0.6694,1.8994,0.2205,1.8994,1.4179,1.3822,0.2205,2.1199,3.5378,mp-1218072_hkl_1_0_1_t09,ontop_s00,4,48,37,1310.818,

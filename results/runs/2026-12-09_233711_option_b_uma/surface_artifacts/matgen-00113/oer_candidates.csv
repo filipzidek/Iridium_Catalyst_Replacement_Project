@@ -1,0 +1,12 @@
+slab_id,miller_index,matching_mode,site_key,dG_OH_eV,dG_O_eV,dG_OOH_eV,dG1_eV,dG2_eV,dG3_eV,dG4_eV,limiting_potential_V,overpotential_V,overpotential_threshold_V,surface_pass
+matgen-00113_hkl_0_1_0_t03,"[0, 1, 0]",same_site,ontop_s00,2.3726,4.3284,4.8598,2.3726,1.9558,0.5314,0.0602,2.3726,1.1426,0.5,False
+matgen-00113_hkl_0_1_0_t03,"[0, 1, 0]",per_slab_min,"min(OH:bridge_s01,O:bridge_s00,OOH:ontop_s00)",1.917,4.2212,4.8598,1.917,2.3042,0.6386,0.0602,2.3042,1.0742,0.5,False
+matgen-00113_hkl_0_1_0_t07,"[0, 1, 0]",same_site,bridge_s01,1.5094,2.8336,4.8006,1.5094,1.3242,1.967,0.1194,1.967,0.737,0.5,False
+matgen-00113_hkl_0_1_0_t07,"[0, 1, 0]",same_site,bridge_s02,1.4956,2.7145,4.8397,1.4956,1.2189,2.1252,0.0803,2.1252,0.8952,0.5,False
+matgen-00113_hkl_0_1_0_t07,"[0, 1, 0]",same_site,ontop_s00,1.9352,3.9865,4.7913,1.9352,2.0513,0.8048,0.1287,2.0513,0.8213,0.5,False
+matgen-00113_hkl_0_1_0_t07,"[0, 1, 0]",per_slab_min,"min(OH:bridge_s02,O:bridge_s02,OOH:ontop_s00)",1.4956,2.7145,4.7913,1.4956,1.2189,2.0768,0.1287,2.0768,0.8468,0.5,False
+matgen-00113_hkl_0_0_1_t08,"[0, 0, 1]",same_site,ontop_s00,1.3687,3.6692,4.3688,1.3687,2.3005,0.6996,0.5512,2.3005,1.0705,0.5,False
+matgen-00113_hkl_0_0_1_t08,"[0, 0, 1]",same_site,ontop_s01,1.8799,3.7319,4.7342,1.8799,1.852,1.0023,0.1858,1.8799,0.6499,0.5,False
+matgen-00113_hkl_0_0_1_t08,"[0, 0, 1]",per_slab_min,"min(OH:bridge_s01,O:ontop_s00,OOH:ontop_s00)",1.0468,3.6692,4.3688,1.0468,2.6224,0.6996,0.5512,2.6224,1.3924,0.5,False
+matgen-00113_hkl_0_1_1_t17,"[0, 1, 1]",same_site,ontop_s00,0.7274,3.0649,4.3306,0.7274,2.3375,1.2657,0.5894,2.3375,1.1075,0.5,False
+matgen-00113_hkl_0_1_1_t17,"[0, 1, 1]",per_slab_min,"min(OH:ontop_s00,O:bridge_s01,OOH:ontop_s00)",0.7274,3.0129,4.3306,0.7274,2.2855,1.3177,0.5894,2.2855,1.0555,0.5,False

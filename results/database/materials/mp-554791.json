@@ -1,13 +1,13 @@
 {
   "material_id": "mp-554791",
-  "formula": "O32Ru8",
+  "formula": "RuO4",
   "chemsys": "Ru",
   "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\mp-554791_relaxed.cif",
-  "updated_at": "2026-12-04T09:45:17",
+  "updated_at": "2026-12-10T00:52:17",
   "summary": {
     "bulk_pass": true,
     "acid_pass": true,
-    "surface_pass": null,
+    "surface_pass": false,
     "filters_passed_count": 2,
     "passed_all": false
   },
@@ -63,6 +63,12 @@
       "run_id": "2026-12-04_094517_bulk_sync_0p08",
       "timestamp": "2026-12-04T09:45:17",
       "status": "ok"
+    },
+    {
+      "stage": "surface",
+      "run_id": "2026-12-09_233711_option_b_uma",
+      "timestamp": "2026-12-10T00:52:17",
+      "status": "error"
     }
   ],
   "filter_acid": {
@@ -84,5 +90,21 @@
     "points_evaluated": 221,
     "wall_time_s": 0.031,
     "run_id": "2026-12-03_234935_acid_retry_mp_cache"
+  },
+  "filter_surface": {
+    "material_id": "mp-554791",
+    "formula": "RuO4",
+    "status": "error",
+    "error": "No valid complete OER intermediate set survived post-relaxation QC (slabs_evaluated=4, configs_evaluated=48, qc_passed=14)",
+    "surface_pass": false,
+    "backend": "fairchem",
+    "model_used": "uma-s-1p2p1",
+    "n_slabs_evaluated": 4,
+    "n_configs_evaluated": 48,
+    "n_qc_passed": 14,
+    "gas_H2O_eV": -14.062452,
+    "gas_H2_eV": -6.712576,
+    "wall_time_s": 1708.35,
+    "run_id": "2026-12-09_233711_option_b_uma"
   }
 }

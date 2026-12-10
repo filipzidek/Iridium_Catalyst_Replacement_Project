@@ -1,9 +1,10 @@
 # High-Throughput Discovery of Iridium-Free Acidic OER Electrocatalysts
 ## Technical Architecture, Methodology, Usage Guide, Performance Analysis, and Improvement Roadmap
 
-**Repository:** `Ir_Replacement_Project`  
-**Status:** Draft v1 (Sections 1–5 & 7 complete; Section 6 reports all verified results to date and reserves explicit placeholders for the final overnight Option B UMA screening batch — **no assumptions or conclusions are drawn about pending simulations**).  
-**Last Updated:** 2026-12-08  
+**Repository:** `Ir_Replacement_Project`   
+**Link:** https://github.com/GitHubForCS50/Iridium_Catalyst_Replacement_Project.git  
+**Status:** Final Technical Report  
+**Last Updated:** 2026-12-10  
 
 ---
 
@@ -14,7 +15,7 @@
 3. [Filter 1: Bulk Thermodynamic Stability (`MACE-MP` + Convex Hull)](#3-filter-1-bulk-thermodynamic-stability-mace-mp--convex-hull)
 4. [Filter 2: Electrochemical Acid Stability (Pourbaix Diagrams)](#4-filter-2-electrochemical-acid-stability-pourbaix-diagrams)
 5. [Filter 3: Surface & Electrocatalytic OER Activity (`FAIRChem UMA` / `MACE-MP` + CHE)](#5-filter-3-surface--electrocatalytic-oer-activity-fairchem-uma--mace-mp--che)
-6. [Pipeline Performance Analysis (Observed Results to Date)](#6-pipeline-performance-analysis-observed-results-to-date)
+6. [Pipeline Performance Analysis](#6-pipeline-performance-analysis)
 7. [Efficiency–Accuracy Trade-Offs, Proposed Improvements & Validation Roadmap](#7-efficiencyaccuracy-trade-offs-proposed-improvements--validation-roadmap)
 8. [Appendix: Quick-Reference Scientific Glossary](#8-appendix-quick-reference-scientific-glossary)
 
@@ -39,7 +40,7 @@ This repository (`Ir_Replacement_Project`) implements an end-to-end **AI-acceler
 3. **Filter 2 (Acid Stability):** Constructs aqueous electrochemical phase diagrams (**Pourbaix diagrams**) across $\text{pH} \in [0, 3]$ and $U \in [1.23, 2.00]\text{ V}_{\text{RHE}}$ to reject materials that dissolve or corrode in acid ($\Delta G_{\text{pbx, max}} \le 0.10\text{ eV/atom}$).
 4. **Filter 3 (Surface OER Activity):** Cleaves low-index crystal surfaces, attaches the three OER reaction intermediates ($*\text{OH}$, $*\text{O}$, $*\text{OOH}$), relaxes every slab and adsorbate configuration with `FAIRChem UMA (oc22)` (or `MACE-MP`), enforces strict post-relaxation geometric quality control, and computes the theoretical OER overpotential ($\eta_{\text{OER}} \le 0.50\text{ V}$).
 
-> **Current Screening Snapshot (Pre-Option B Run):** Across **554** total structures tracked in `results/database/materials_db.csv` (**379** Materials Project benchmark oxides and **175** MatterGen-generated crystals), **373** pass Filter 1 (`346` MP, `27` MatterGen including `1` unconverged artifact), **149** pass both Filter 1 and Filter 2 (`139` MP, `10` MatterGen), and **15** have been evaluated through Filter 3 with `FAIRChem UMA (oc22)` so far — yielding **3** end-to-end candidates passing all three filters (`mp-1097041` $\text{IrO}_3$, `mp-2723` $\text{IrO}_2$, and generated `matgen-00064` $\text{TiMnO}_4$). An additional 25-crystal overnight batch (`5` remaining MatterGen dual-pass + `20` diverse MP dual-pass) is scheduled next and will be analyzed in Section 6 once completed.
+> **Screening Campaign Summary:** Across **554** total structures tracked in `results/database/materials_db.csv` (**379** Materials Project benchmark oxides and **175** MatterGen-generated crystals), **373** pass Filter 1 (`346` MP, `27` MatterGen including `1` unconverged relaxation artifact), **149** pass both Filter 1 and Filter 2 (`139` MP, `10` MatterGen including `9` physically valid crystals), and **26** have been evaluated through Filter 3 with `FAIRChem UMA (oc22)` — comprising **100% (`9/9`) of all valid MatterGen dual-pass crystals** and **17 representative Materials Project benchmark oxides**. Overall, **4** entries pass all three filters: two iridium benchmark controls (`mp-1097041` $\text{IrO}_3$ at `0.311 V` and `mp-2723` $\text{IrO}_2$ at `0.359 V`) and two MatterGen hits (`matgen-00079` at `0.431 V` and `matgen-00064` at `0.434 V`), which post-relaxation matching identifies as **1 unique orthorhombic ($Cmmm$) $\text{TiMnO}_4$ polymorph** discovered twice independently. Six additional earth-abundant oxides sit within the `0.50–0.70 V` near-miss window prioritized for DFT+U follow-up.
 
 ---
 
@@ -75,7 +76,7 @@ flowchart TD
 Data in this repository is saved in two separate places:
 
 1. **Immutable Run Snapshots (`results/runs/<YYYY-MM-DD_HHMMSS>_<run_name>/`):** Every run of the pipeline creates a self-contained timestamped directory containing `run_manifest.json` (CLI parameters, timestamps, status), stage-specific CSV/JSON summaries, and `run_summary.csv`. Nothing in an earlier run folder is ever overwritten.
-2. **Cumulative Master Database (`results/database/materials_db.csv` and `.json`):** Every real (non-mock) stage upserts its metrics into a single material-keyed table (`material_id`), preserving prior stage columns while updating newly computed stages. In Filter 3, `04_run_surface_filter.py` checkpoints to disk and updates the master database **after every single crystal**, so an overnight power loss or OS reboot loses zero completed work.
+2. **Cumulative Master Database (`results/database/materials_db.csv` and `.json`):** Every real (non-mock) stage upserts its metrics into a single material-keyed table (`material_id`), preserving prior stage columns while updating newly computed stages. In Filter 3, `04_run_surface_filter.py` checkpoints both the run snapshot and the master database **after every single crystal**, so an unexpected crash, power loss, or OS reboot loses zero completed work. In Filters 1 and 2, per-crystal files (`_relaxed.cif`, `_relaxed_meta.json`, and Pourbaix caches) are written immediately as each crystal completes, while the batch snapshot CSV and master database upsert execute at the end of the run.
 
 ---
 
@@ -154,10 +155,10 @@ All commands below are executed from the workspace root (`Ir_Replacement_Project
 Designed to be left running overnight and cleanly stopped with `Ctrl+C` at any time (progress is checkpointed after every crystal):
 ```powershell
 # Run catch-up on any unprocessed CIFs, then interleave MP & MatterGen dual-pass crystals on GPU
-.\.venv\Scripts\python scripts/run_overnight_surface_uma.py --limit 25 --mp-per-matgen 3
+.\.venv\Scripts\python scripts/run_overnight_surface_uma.py --limit 25 --mp-per-matgen 2
 
-# Skip Stage 1/2 catch-up if database is already synchronized (Option B command)
-.\.venv\Scripts\python scripts/run_overnight_surface_uma.py --skip-prep --limit 25 --mp-per-matgen 3
+# Skip Stage 1/2 catch-up if the master database is already synchronized
+.\.venv\Scripts\python scripts/run_overnight_surface_uma.py --skip-prep --limit 25 --mp-per-matgen 2
 ```
 
 #### E. Automated Verification Suite
@@ -435,20 +436,20 @@ Filter 3 lives in (`src/filters/surface_activity/` + `scripts/04_run_surface_fil
   3. **Known Physical Discrepancy Observed on Bare-Slab `RuO2`:** Both MACE-MP (`0.706 V`) and tuned UMA (`0.724 V`) predict `RuO2` (`mp-825`) above the `0.50 V` threshold on a **bare** `(110)` slab. In real OER catalysis literature, rutile $\text{RuO}_2(110)$ only achieves its famous low overpotential ($\sim 0.37\text{–}0.42\text{ V}$) under **high operating `*O` spectator coverage** (where adjacent bridge sites are pre-covered by oxygen under anodic bias) and with **explicit/implicit water solvation** stabilizing `*OOH` via hydrogen bonding (~`0.2–0.3 eV`). Because Filter 3 currently screens bare vacuum slabs without spectator oxygen or solvation, it is systematically conservative on surfaces that rely on coverage-dependent mechanisms.
 * **What has NOT yet been validated:**
   * No large-scale parity benchmark has been run yet comparing UMA `oc22` adsorption energies ($\Delta G_{*\text{OH}}, \Delta G_{*\text{O}}, \Delta G_{*\text{OOH}}$) against **spin-polarized DFT+U** across 15–20 diverse oxides (especially open-shell $3d$ mixed oxides like `matgen-00064` $\text{TiMnO}_4$).
-  * The broader benchmark + generated screening distribution (Option B, +25 crystals) is pending tonight's overnight run. Concrete validation experiments are proposed in Section 7.3.
+  * While 26 oxides (17 MP benchmarks and all 9 valid MatterGen dual-pass crystals) have been screened through Filter 3 with tuned `UMA (oc22)` (Sections 6.4–6.5), systematic spin-polarized DFT+U parity validation of adsorption free energies remains a primary next step (Section 7.3).
 
 ---
 
-## 6. Pipeline Performance Analysis (Observed Results to Date)
+## 6. Pipeline Performance Analysis
 
-> **Reporting Boundary:** This section analyzes **strictly observed, verified outputs** currently recorded in `results/database/materials_db.csv` and repository benchmark logs as of `2026-12-08`. **No conclusions or assumptions are made about the upcoming Option B overnight UMA run (`+25` crystals).** Subsections marked `[PENDING]` will be populated tomorrow once those simulations finish.
+This section evaluates end-to-end pipeline behavior across all **554** tracked materials (`379` Materials Project benchmark oxides and `175` MatterGen-generated crystals) recorded in `results/database/materials_db.csv`, covering Filter 1 bulk stability (`519` completed convex hulls), Filter 2 acid stability (`373/373` bulk-passing oxides), and Filter 3 surface OER screening (`26` oxides evaluated with tuned `FAIRChem UMA oc22`, including `100%` of valid generated dual-pass structures).
 
 ### 6.1 Overall Screening Funnel (`554` Structures)
 
-Figure 1 summarizes the current attrition across all **554** tracked materials (`379` Materials Project benchmark oxides and `175` MatterGen-generated structures).
+Figure 1 summarizes the cumulative attrition across both benchmark and generated datasets.
 
 ![Screening Pipeline Funnel](figures/01_pipeline_funnel.png)
-*Figure 1: Current observed screening funnel for Materials Project benchmarks (`n = 379`) and MatterGen-generated crystals (`n = 175`) prior to the Option B Filter 3 batch.*
+*Figure 1: End-to-end screening funnel comparing Materials Project benchmark oxides (`n = 379`) and MatterGen-generated crystals (`n = 175`). All 9 physically valid MatterGen dual-pass crystals and 17 representative MP benchmarks have been evaluated through Filter 3 with FAIRChem UMA (`oc22`).*
 
 | Pipeline Stage | MP Benchmarks (`n = 379`) | MatterGen Generated (`n = 175`) | Combined Total (`n = 554`) |
 | :--- | :---: | :---: | :---: |
@@ -457,11 +458,11 @@ Figure 1 summarizes the current attrition across all **554** tracked materials (
 | **Filter 1 Passed ($E_{\text{hull}} \le 0.08$)** | **`346`** (91.3%) | **`27`** (15.4% raw / 18.6% valid)\*\* | **`373`** (67.3%) |
 | **Filter 2 Evaluated (on Bulk-Pass)** | `346` (100% of Bulk-Pass) | `27` (100% of Bulk-Pass) | `373` (100% of Bulk-Pass) |
 | **Filter 2 Dual-Pass ($\Delta G_{\text{pbx}} \le 0.10$)** | **`139`** (36.7% of total; 40.2% of F1) | **`10`** (5.7% of total; 37.0% of F1)\*\* | **`149`** (26.9%) |
-| **Filter 3 UMA Evaluated (Pre-Option B)** | `11` (7.9% of dual-pass + `mp-825`) | `4` (40.0% of dual-pass) | `15` |
-| **Passed ALL 3 Filters (Pre-Option B)** | **`2`** (`IrO3`, `IrO2`) | **`1`** (`matgen-00064` $\text{TiMnO}_4$) | **`3`** |
+| **Filter 3 UMA Evaluated** | `17` (`16` dual-pass + `mp-825` ref) | **`9`** (**100%** of valid dual-pass) | **`26`** |
+| **Passed ALL 3 Filters ($\eta_{\text{OER}} \le 0.50\text{ V}$)** | **`2`** (`IrO3`, `IrO2`) | **`2`** (`1` unique $Cmmm$ $\text{TiMnO}_4$) | **`4`** (`3` unique phases) |
 
 *\*35 MatterGen structures completed MACE relaxation but produced `NaN` hull energies due to two diagnosed root causes detailed in Section 6.2.*  
-*\*\*Includes 1 unconverged MACE anomaly (`matgen-00071`), so physically valid MatterGen counts are **26** Bulk-Pass and **9** Dual-Pass (5 of which remain queued for Option B).*
+*\*\*Includes 1 unconverged MACE relaxation anomaly (`matgen-00071`), yielding **26** physically valid Bulk-Pass and **9** physically valid Dual-Pass MatterGen crystals—all 9 of which completed Filter 3.*
 
 ---
 
@@ -489,7 +490,7 @@ All `373` bulk-passing oxides (`346` MP + `27` MatterGen) have been evaluated th
 *Figure 3: Filter 2 Pourbaix acid stability across all `373` bulk-passing oxides ($\text{pH } 0\text{–}3$, $1.23\text{–}2.00\text{ V}_{\text{RHE}}$). (a) Pass rates grouped by chemical family (valve/post-transition blue vs. $3d$ orange vs. PGM purple). (b) Distribution of $\Delta G_{\text{pbx, max}}$ highlighting thermodynamically immune phases (`94`), metastable passing phases (`55`), and corroding phases (`224`).*
 
 #### Key Empirical Findings (Filter 2)
-* **Strong Selectivity (~60% Attrition):** Overall, **`149/373` (`39.9%`)** pass Filter 2 — `139/346` (**40.2%**) for MP benchmarks and `10/27` (**37.0%**, or `9/26 = 34.6%` excluding `matgen-00071`) for MatterGen crystals. Remarkably, the survival rate of generated crystals closely mirrors real MP oxides once bulk stability is satisfied.
+* **Strong Selectivity (~60% Attrition):** Overall, **`149/373` (`39.9%`)** pass Filter 2 — `139/346` (**40.2%**) for MP benchmarks and `10/27` (**37.0%**, or `9/26 = 34.6%` excluding `matgen-00071`) for MatterGen crystals. The passing rate of real vs. generated crystals of this filter seems to be similar, although the very low number of samples must be kept in mind.
 * **Bimodal Immune vs. Corroding Distribution:** Among the `149` passing oxides, **`94` (`63.1%`)** are strictly **thermodynamically immune everywhere** ($\Delta G_{\text{pbx, max}} = 0.000\text{ eV/atom}$), while **`55` (`36.9%`)** fall inside the $0 < \Delta G_{\text{pbx, max}} \le 0.10\text{ eV/atom}$ metastability window.
 * **Chemical Validation of the Valve-Metal Hypothesis:**
   * **Niobium (`Nb`, 55.8% pass, median $\Delta G_{\text{pbx, max}} = 0.040\text{ eV/at}$)**, **Titanium (`Ti`, 45.2%)**, **Tin (`Sn`, 44.8%)**, and **Tantalum (`Ta`, 43.9%)** show the strongest acid resilience among earth-abundant elements.
@@ -498,7 +499,7 @@ All `373` bulk-passing oxides (`346` MP + `27` MatterGen) have been evaluated th
 
 ---
 
-### 6.4 Filter 3 Analysis: Backend Benchmark & Preliminary UMA Subset (`n = 15`)
+### 6.4 Filter 3 Analysis: Backend Benchmark & Full UMA Screening Dataset (`n = 26`)
 
 #### A. MACE-MP (CPU) vs. FAIRChem UMA `oc22` (GPU) 4-Oxide Benchmark
 To select the optimal Filter 3 backend and calibrate slab and step budgets, four canonical rutile oxides—two experimentally active references (`IrO2`, `RuO2`) and two inactive valve/post-transition oxides (`TiO2`, `SnO2`)—were benchmarked across three configurations (Figure 4a):
@@ -514,49 +515,99 @@ To select the optimal Filter 3 backend and calibrate slab and step budgets, four
 **Key Engineering Lessons from the Benchmark:**
 1. **6.5× Speedup Enables Thorough Facet Sampling:** At matched settings (`2 slabs × 4 sites`, `200 steps`), GPU-accelerated `UMA (oc22)` ran **6.5× faster** than CPU `MACE-MP` (`16.9 min` vs. `109.6 min`).
 2. **Why Tuning (`max_slabs=4`, `max_steps=350`, `max_dist=2.70 Å`) Was Essential:** At `max_slabs=2` and `max_steps=200`, UMA missed the catalytically active rutile `(110)` and `(101)` facets and hit the 200-step FIRE cap on `*OOH`, causing `IrO2` to fail narrowly (`0.503 V`) and `RuO2` to spike to `1.190 V`. Raising the budget to `4 slabs × 4 sites` and `350 steps` (and relaxing desorption QC from `2.40` to `2.70 Å`) dropped `IrO2` cleanly to **`0.359 V` (PASS, `(101)` bridge site)** and brought `RuO2` down to `0.724 V` (`(110)` bridge site), matching MACE-MP (`0.706 V`) while keeping inactive `TiO2` and `SnO2` firmly rejected (`0.84 V`).
-3. **Observed Wall-Time Budget:** Across all `17` tuned UMA crystal runs logged so far (including benchmark repeats), runtime averaged **20.5 min/crystal** (median `19.1 min`, range `8.2–55.0 min`, scaling with unit-cell atom count).
+3. **Observed Wall-Time Budget:** Across all **26** tuned UMA crystal runs in the database, total relaxation wall time averaged **19.0 min/crystal** (median `18.2 min`, range `8.2–54.8 min`, scaling primarily with slab atom count and unit-cell complexity).
 
-#### B. Preliminary UMA Screening Results (`n = 15`, Pre-Option B)
+#### B. Complete UMA Screening Results (`n = 26`: All 9 Valid MatterGen + 17 MP Benchmarks)
 
-![Filter 3 MACE vs UMA and Preliminary Results](figures/04_surface_oer_mace_vs_uma.png)
-*Figure 4: Filter 3 performance. (a) Head-to-head comparison of MACE-MP vs. UMA `oc22` (initial and tuned) on the 4 rutile references. (b) Ranked theoretical OER overpotentials for all `15` oxides evaluated with tuned UMA `oc22` prior to Option B.*
+![Filter 3 MACE vs UMA and Full Screening Dataset](figures/04_surface_oer_mace_vs_uma.png)
+*Figure 4: Filter 3 performance. (a) Head-to-head comparison of MACE-MP vs. UMA `oc22` (initial and tuned) on the 4 rutile references. (b) Ranked theoretical OER overpotentials across all 25 oxides with converged complete intermediate sets (`16` MP + `9` MatterGen); the 26th crystal (`mp-554791`, cubic $\text{RuO}_4$) failed post-relaxation QC.*
 
 | Rank | Material ID | Source | Formula (Space Group) | $E_{\text{hull}}$ (eV/at) | $\Delta G_{\text{pbx, max}}$ (eV/at) | $\eta_{\text{OER}}$ (V) | Best Facet & Site | All 3 Pass? |
 | :---: | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | 1 | `mp-1097041` | MP | $\text{IrO}_3$ ($Cmcm$) | 0.000 | 0.000 | **0.311** | `(001)` bridge | **YES** |
 | 2 | `mp-2723` | MP | $\text{IrO}_2$ ($P4_2/mnm$) | 0.005 | 0.000 | **0.359** | `(101)` bridge | **YES** |
-| 3 | **`matgen-00064`** | **MatterGen** | **$\text{TiMnO}_4$ ($Cmmm$)** | **0.062** | **0.076** | **0.434** | **`(100)` bridge** | **YES** |
-| 4 | `mp-1705` | MP | $\text{Sb}_2\text{O}_5$ ($C2/c$) | 0.000 | 0.000 | 0.548 | `(1-10)` per-slab min | No (F3) |
-| 5 | `mp-31755` | MP | $\text{Ta}_2\text{FeO}_6$ ($P4_2/mnm$) | 0.004 | 0.072 | 0.572 | `(101)` per-slab min | No (F3) |
-| 6 | `mp-825` | MP | $\text{RuO}_2$ ($P4_2/mnm$) | 0.014 | 1.132 | 0.724 | `(110)` bridge | No (F2, F3) |
-| 7 | `mp-1099073` | MP | $\text{Ti}_{15}\text{NbO}_{32}$ | 0.000 | 0.000 | 0.728 | `(001)` bridge | No (F3) |
-| 8 | `matgen-00019` | MatterGen | $\text{TiO}_2$ ($I4_1/amd$) | 0.009 | 0.000 | 0.772 | `(100)` per-slab min | No (F3) |
-| 9 | `mp-390` | MP | $\text{TiO}_2$ ($I4_1/amd$) | 0.009 | 0.000 | 0.776 | `(100)` per-slab min | No (F3) |
-| 10 | `mp-2657` | MP | $\text{TiO}_2$ ($P4_2/mnm$) | 0.050 | 0.000 | 0.835 | `(001)` ontop | No (F3) |
-| 11 | `mp-856` | MP | $\text{SnO}_2$ ($P4_2/mnm$) | 0.011 | 0.000 | 0.841 | `(001)` ontop | No (F3) |
-| 12 | `matgen-00008` | MatterGen | $\text{TaTi}_3\text{O}_8$ | 0.000 | 0.055 | 1.045 | `(100)` ontop | No (F3) |
-| 13 | `matgen-00133` | MatterGen | $\text{TaTi}_3\text{O}_8$ | 0.000 | 0.052 | 1.278 | `(010)` ontop | No (F3) |
-| 14 | `mp-547094` | MP | $\text{RuO}_4$ ($C2/c$) | 0.000 | 0.000 | 1.654 | `(100)` bridge | No (F3) |
-| 15 | `mp-780456` | MP | $\text{Ta}_2\text{Nb}_3\text{O}_{12}$ | 0.000 | 0.000 | 2.222 | `(100)` ontop | No (F3) |
+| 3 | **`matgen-00079`**† | **MatterGen** | **$\text{TiMnO}_4$ ($Cmmm$)** | **0.062** | **0.076** | **0.431** | **`(100)` bridge** | **YES** |
+| 4 | **`matgen-00064`**† | **MatterGen** | **$\text{TiMnO}_4$ ($Cmmm$)** | **0.062** | **0.076** | **0.434** | **`(100)` bridge** | **YES** |
+| 5 | `mp-1705` | MP | $\text{Sb}_2\text{O}_5$ ($C2/c$) | 0.000 | 0.000 | 0.548 | `(1-10)` per-slab min | No (Tier 2) |
+| 6 | `matgen-00118`‡ | MatterGen | $\text{NbFeO}_4$ ($Cmmm$) | 0.055 | 0.000 | 0.565 | `(110)` bridge | No (Tier 2) |
+| 7 | `mp-31755` | MP | $\text{Ta}_2\text{FeO}_6$ ($P4_2/mnm$) | 0.004 | 0.072 | 0.572 | `(101)` per-slab min | No (Tier 2) |
+| 8 | `mp-32308` | MP | $\text{Ta}_2\text{NiO}_6$ ($P4_2/mnm$) | 0.006 | 0.000 | 0.597 | `(101)` per-slab min | No (Tier 2) |
+| 9 | `matgen-00113` | MatterGen | $\text{NbFeO}_4$ ($P2/c$) | 0.032 | 0.000 | 0.650 | `(001)` ontop | No (Tier 2) |
+| 10 | `mp-1218072` | MP | $\text{Ta}_4\text{FeCoO}_{12}$ ($Cmmm$) | 0.009 | 0.038 | 0.669 | `(101)` ontop | No (Tier 2) |
+| 11 | `matgen-00059`‡ | MatterGen | $\text{NbFeO}_4$ ($Cmmm$) | 0.055 | 0.000 | 0.708 | `(101)` ontop | No (F3) |
+| 12 | `mp-825` | MP | $\text{RuO}_2$ ($P4_2/mnm$) | 0.014 | 1.132 | 0.724 | `(110)` bridge | No (F2, F3) |
+| 13 | `mp-1099073` | MP | $\text{Ti}_{15}\text{NbO}_{32}$ ($P\bar{4}m2$) | 0.000 | 0.000 | 0.728 | `(001)` bridge | No (F3) |
+| 14 | `matgen-00121` | MatterGen | $\text{Nb}_2\text{FeO}_6$ ($C2/m$) | 0.042 | 0.035 | 0.760 | `(001)` bridge | No (F3) |
+| 15 | `matgen-00019` | MatterGen | $\text{TiO}_2$ ($I4_1/amd$) | 0.009 | 0.000 | 0.772 | `(100)` per-slab min | No (F3) |
+| 16 | `mp-390` | MP | $\text{TiO}_2$ ($I4_1/amd$) | 0.009 | 0.000 | 0.776 | `(100)` per-slab min | No (F3) |
+| 17 | `mp-2657` | MP | $\text{TiO}_2$ ($P4_2/mnm$) | 0.050 | 0.000 | 0.835 | `(001)` ontop | No (F3) |
+| 18 | `mp-856` | MP | $\text{SnO}_2$ ($P4_2/mnm$) | 0.011 | 0.000 | 0.841 | `(001)` ontop | No (F3) |
+| 19 | `mp-554278` | MP | $\text{TiO}_2$ ($C2/m$) | 0.008 | 0.000 | 0.993 | `(100)` ontop | No (F3) |
+| 20 | `matgen-00008` | MatterGen | $\text{TaTi}_3\text{O}_8$ ($C2/m$) | 0.000 | 0.055 | 1.045 | `(100)` ontop | No (F3) |
+| 21 | `mp-1595` | MP | $\text{Nb}_2\text{O}_5$ ($C2/m$) | 0.005 | 0.000 | 1.072 | `(1-10)` bridge | No (F3) |
+| 22 | `mp-1238961` | MP | $\text{Ta}_2\text{O}_5$ ($P2/m$) | 0.008 | 0.000 | 1.130 | `(001)` ontop | No (F3) |
+| 23 | `matgen-00133` | MatterGen | $\text{TaTi}_3\text{O}_8$ ($P2$) | 0.000 | 0.052 | 1.278 | `(010)` ontop | No (F3) |
+| 24 | `mp-547094` | MP | $\text{RuO}_4$ ($C2/c$) | 0.000 | 0.000 | 1.654 | `(100)` bridge | No (F3) |
+| 25 | `mp-780456` | MP | $\text{Ta}_2\text{Nb}_3\text{O}_{12}$ ($Pbcn$) | 0.000 | 0.000 | 2.222 | `(100)` ontop | No (F3) |
+| 26 | `mp-554791` | MP | $\text{RuO}_4$ ($P\bar{4}3n$) | 0.007 | 0.000 | *QC Fail* | *14/48 configs valid* | No (F3) |
 
-#### Notable Observations Already Visible in the `n = 15` Subset
-1. **Organic Reproducibility Check (`matgen-00019` vs. `mp-390`):** MatterGen independently generated anatase $\text{TiO}_2$ (`matgen-00019`, space group $I4_1/amd$). Running both structures independently through all three filters produced virtually identical metrics: $E_{\text{hull}} = 0.00919$ vs. $0.00921\text{ eV/at}$, $\Delta G_{\text{pbx, max}} = 0.000$ vs. $0.000\text{ eV/at}$, identical best facet `(100)`, and $\eta_{\text{OER}} = 0.7718$ vs. $0.7761\text{ V}$ (agreement within **4.3 mV**).
-2. **First End-to-End Generated Hit (`matgen-00064`, $\text{TiMnO}_4$, $Cmmm$):** Passed all three filters (`E_hull = 0.062 eV/at`, `dG_pbx = 0.076 eV/at`, `eta_OER = 0.434 V`, `35/45` adsorbate configurations passing post-relaxation QC). As a mixed Ti–Mn oxide, it is a primary candidate for spin-polarized DFT+U verification.
-3. **Near-Miss Earth-Abundant Benchmark (`mp-31755`, trirutile $\text{Ta}_2\text{FeO}_6$):** Scored `0.572 V` — only `72 mV` above the strict `0.50 V` cutoff — highlighting why ranking candidates continuously rather than using a single hard binary cliff is valuable (Section 7.2).
-4. **Termination-Duplication Bottleneck Observed on `matgen-00133`:** Inspecting `matgen-00133` (`TaTi3O8`) showed that `slabs.py` filled all 4 slab slots with four distinct shift terminations of the *same* `[0, 1, 0]` Miller plane because `[0, 1, 0]` had the lowest atom count, completely skipping `[1, 0, 0]`, `[0, 0, 1]`, and `[1, 1, 0]`. This directly motivates adding a per-`(h,k,l)` termination diversity cap (Section 7.2).
+*†`matgen-00079` and `matgen-00064` are post-relaxation polymorph duplicates ($Cmmm$ $\text{TiMnO}_4$, `StructureMatcher` RMS = `0.00072`).*  
+*‡`matgen-00118` and `matgen-00059` are post-relaxation polymorph duplicates ($Cmmm$ $\text{NbFeO}_4$, `StructureMatcher` RMS = `0.00044`).*
 
 ---
 
-### 6.5 `[PENDING — TO BE COMPLETED AFTER OPTION B OVERNIGHT RUN]`
+### 6.5 Chemical-Family Trends, Structural Uniqueness, QC Diagnostics & Candidate Shortlist
 
-> **Planned Scope (Not Yet Executed):** Run `.venv\Scripts\python scripts/run_overnight_surface_uma.py --skip-prep --limit 25 --mp-per-matgen 3` (~8–8.5 hours on `RTX A1000` GPU) to evaluate the remaining **5** MatterGen dual-pass crystals (`matgen-00059`, `matgen-00079`, `matgen-00113`, `matgen-00118`, `matgen-00121`) and **20** diverse MP benchmark dual-pass oxides spanning all target chemical families.
->
-> **Placeholders Reserved for Tomorrow's Update (No Preliminary Assumptions):**
-> * `[PENDING]` Complete 40-crystal Filter 3 summary table (`10/10` MatterGen dual-pass + `30+` MP benchmarks).
-> * `[PENDING]` Updated Figure 1 (Screening Funnel) and Figure 4b (Ranked UMA Overpotential Chart).
-> * `[PENDING]` Family-level OER activity statistics across `Fe-Nb-O`, `Ti-Mn-O`, `Ta-Co-O`, `Ta-Fe-O`, `Sn-Sb-Ni-O`, and valve-metal oxides.
-> * `[PENDING]` Post-relaxation QC pass/fail breakdown across the expanded dataset (rates of convergence, desorption, `*OOH` dissociation, and surface reconstruction).
-> * `[PENDING]` Updated final candidate shortlist for DFT+U follow-up.
+Figure 6 synthesizes chemical-family OER activity across the 25 oxides with valid overpotentials alongside aggregate post-relaxation quality-control diagnostics across all 26 crystals (`1,212` adsorbate relaxations).
+
+![Chemical Family OER Trends and Post-Relaxation QC Breakdown](figures/06_oer_family_and_qc_breakdown.png)
+*Figure 6: (a) Theoretical OER overpotential grouped by chemical family across the 25 converged UMA oxides, illustrating the `~320 mV` median activity improvement from doping $3d$ transition metals into acid-stable valve-metal hosts. (b) Aggregate post-relaxation QC outcomes across all `1,212` adsorbate configurations evaluated across the 26 crystals.*
+
+#### A. Chemical-Family Activity Trends (Validating the Mixed-Metal Hypothesis)
+
+| Chemical Family | Crystals (`n`) | Min $\eta_{\text{OER}}$ (V) | Median $\eta_{\text{OER}}$ (V) | Mean $\eta_{\text{OER}}$ (V) | Pass ($\le 0.50\text{ V}$) | Tier-2 Near-Miss ($0.50\text{–}0.70\text{ V}$) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Ir-based PGM Controls** (`Ir-O`) | 2 | 0.311 | **0.335** | 0.335 | 2 (100%) | 0 |
+| **$3d$-Doped Valve Oxides** (`Ti/Nb/Ta + Mn/Fe/Co/Ni`) | 9 | 0.431 | **0.597** | 0.598 | 2 (22%) | 5 (56%) |
+| **Pure Valve / Post-Transition Oxides** (`Ti/Nb/Ta/Sn/Sb`) | 12 | 0.548 | **0.917** | 1.020 | 0 (0%) | 1 (8%) |
+| **Ru-based PGM Oxides** (`Ru-O`, bare slab) | 2\* | 0.724 | **1.189** | 1.189 | 0 (0%) | 0 |
+
+*\*Excludes `mp-554791` (cubic $\text{RuO}_4$), which failed post-relaxation QC with no complete intermediate set.*
+
+The separation between chemical families is sharp and physically consistent:
+* **Pure valve-metal and post-transition oxides** (`TiO2`, `SnO2`, `Nb2O5`, `Ta2O5`, `TaTi3O8`, `Ta2Nb3O12`, `Ti15NbO32`, `Sb2O5`) pass Filters 1 and 2 easily, but fail Filter 3 decisively (median $\eta_{\text{OER}} = \mathbf{0.917\text{ V}}$, `0/12` passing).
+* **Embedding $3d$ transition metals ($\text{Mn}, \text{Fe}, \text{Ni}, \text{Co}$) into valve-metal hosts** lowers the median OER overpotential by **320 mV** (from `0.917 V` down to **`0.597 V`**) while preserving acidic Pourbaix stability. Every single earth-abundant candidate below `0.70 V`—aside from `mp-1705` ($\text{Sb}_2\text{O}_5$, `0.548 V`)—belongs to this mixed $3d$/valve-metal class.
+
+#### B. Structural Uniqueness, Reproducibility & Sampling Sensitivity Across All 9 MatterGen Crystals
+Running `pymatgen.analysis.structure_matcher.StructureMatcher` (`ltol=0.2, stol=0.3, angle_tol=5.0`) on all 9 relaxed MatterGen dual-pass crystals against each other and against all 379 MP benchmarks revealed four important operational insights:
+
+1. **High Novelty vs. Known Benchmarks (`6/7` Unique Polymorphs Novel):** Of the 9 valid dual-pass MatterGen structures, **7** are structurally distinct polymorphs. Only `matgen-00019` matched an existing MP benchmark (anatase $\text{TiO}_2$, `mp-390` / `mp-34688`), while all **6** unique mixed-metal polymorphs ($Cmmm$ $\text{TiMnO}_4$, $Cmmm$ $\text{NbFeO}_4$, $P2/c$ $\text{NbFeO}_4$, $C2/m$ $\text{Nb}_2\text{FeO}_6$, $C2/m$ $\text{TaTi}_3\text{O}_8$, and $P2$ $\text{TaTi}_3\text{O}_8$) had **zero structural matches** among the 379 MP benchmarks.
+2. **Organic Pipeline Reproducibility (Two Independent Checks):**
+   * `matgen-00019` vs. `mp-390` (anatase $\text{TiO}_2$, $I4_1/amd$): produced virtually identical metrics across all three filters ($E_{\text{hull}} = 0.00919$ vs. `0.00921 eV/at`, $\Delta G_{\text{pbx}} = 0.000$ vs. `0.000 eV/at`, identical `(100)` facet, and $\eta_{\text{OER}} = 0.7718$ vs. `0.7761 V` — **4.3 mV difference**).
+   * `matgen-00079` vs. `matgen-00064` ($Cmmm$ $\text{TiMnO}_4$, RMS = `0.00072`): independently rediscovered by MatterGen and evaluated in separate UMA runs, agreeing within **`3.0 mV`** (`0.4305` vs. `0.4335 V`) on the same `(100)` bridge active site (`35/45` QC configs passing in both).
+3. **Facet-Sampling Sensitivity Exposed (`matgen-00059` vs. `matgen-00118`):** Although `matgen-00059` and `matgen-00118` relaxed to the exact same $Cmmm$ $\text{NbFeO}_4$ crystal (`RMS = 0.00044`, $E_{\text{hull}} = 0.05493$ vs. `0.05502 eV/at`), Filter 3 produced a **`142 mV` difference** (`0.7077 V` on `(101)` ontop vs. `0.5653 V` on `(110)` bridge). Sub-milliangstrom coordinate perturbations in raw `P1`-generated cells altered slab/site tie-breaking under `max_slabs=4`, causing `matgen-00118` to sample the more active `(110)` facet while `matgen-00059` did not. This directly motivates deterministic bulk symmetrization prior to slab cleavage and a per-`(h,k,l)` termination diversity cap (Section 7.2).
+4. **Termination-Duplication Bottleneck (`matgen-00133`):** On `matgen-00133` ($P2$ $\text{TaTi}_3\text{O}_8$), `slabs.py` allocated all 4 slab slots to four distinct shift terminations of the *same* `[0, 1, 0]` Miller plane because it had the smallest atom count, skipping `[1, 0, 0]`, `[0, 0, 1]`, and `[1, 1, 0]` completely.
+
+#### C. Post-Relaxation QC Breakdown (`1,212` Adsorbate Relaxations)
+Across all 26 UMA-evaluated crystals, **872 of 1,212 adsorbate relaxations (`71.9%`)** passed all seven post-relaxation quality-control checks, while **340 (`28.1%`)** were rejected (non-exclusive failure tags, Figure 6b):
+* **Desorption ($d_{\min} > 2.70\text{ \AA}$): `172` configs (`14.2%`)** — the most frequent failure mode, concentrated on weakly binding pure valve-metal facets (`TiO2`, `Nb2O5`, `Ta2O5`) and molecular $\text{RuO}_4$.
+* **Surface reconstruction ($\Delta r_{\text{slab}} > 1.50\text{ \AA}$): `94` configs (`7.8%`)** — reflecting flexible or unstable surface terminations that rearrange heavily upon adsorption.
+* **Optimizer non-convergence (350-step cap): `61` configs (`5.0%`)** — predominantly bulky `*OOH` intermediates on low-symmetry slabs.
+* **Intramolecular `*OOH` dissociation (`54` configs, `4.5%`) and `*OH` dissociation (`2` configs, `0.2%`)** — confirming the critical value of post-relaxation bond checks; without them, spontaneous `*OOH -> *O + *OH` splitting would generate artificially low, unphysical overpotentials.
+* **Molecular Crystal Rejection (`mp-554791`, cubic $\text{RuO}_4$, $P\bar{4}3n$):** Only `14/48` configurations survived QC, leaving no complete `*OH`/`*O`/`*OOH` set. Physically, solid $\text{RuO}_4$ is a volatile molecular crystal (melting point ~25 °C) rather than an extended rigid oxide lattice, so QC rejection is the correct physical behavior.
+
+#### D. Prioritized Candidate Shortlist for Spin-Polarized DFT+U Verification
+
+| Priority Tier | Candidate ID(s) | Origin | Formula (Space Group) | $E_{\text{hull}}$ (eV/at) | $\Delta G_{\text{pbx, max}}$ (eV/at) | $\eta_{\text{OER}}$ (V) | Rationale for DFT+U Follow-Up |
+| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+| **Tier 1 (All 3 Pass)** | `matgen-00079` / `matgen-00064` | MatterGen (novel vs. MP benchmarks) | $\text{TiMnO}_4$ ($Cmmm$) | 0.062 | 0.076 | **0.431–0.434** | Sole earth-abundant phase passing all 3 filters; independently reproduced within 3 mV; requires spin-polarized DFT+U check on Mn oxidation/spin state. |
+| **Tier 2 (Near-Miss)** | `mp-1705` | MP Benchmark | $\text{Sb}_2\text{O}_5$ ($C2/c$) | 0.000 | 0.000 | **0.548** | Thermodynamically immune in acid; closest non-PGM main-group oxide to `0.50 V`. |
+| **Tier 2 (Near-Miss)** | `matgen-00118` (`00059`) | MatterGen (novel) | $\text{NbFeO}_4$ ($Cmmm$) | 0.055 | 0.000 | **0.565** | Strictly immune in acid ($\Delta G_{\text{pbx}} = 0.000$); active `(110)` bridge site within 65 mV of cutoff. |
+| **Tier 2 (Near-Miss)** | `mp-31755` | MP Benchmark | $\text{Ta}_2\text{FeO}_6$ ($P4_2/mnm$) | 0.004 | 0.072 | **0.572** | Trirutile valve-stabilized Fe oxide within 72 mV of cutoff; strong solvation/coverage candidate. |
+| **Tier 2 (Near-Miss)** | `mp-32308` | MP Benchmark | $\text{Ta}_2\text{NiO}_6$ ($P4_2/mnm$) | 0.006 | 0.000 | **0.597** | Trirutile valve-stabilized Ni oxide strictly immune in acid (`dG_pbx = 0.000`). |
+| **Tier 2 (Near-Miss)** | `matgen-00113` | MatterGen (novel) | $\text{NbFeO}_4$ ($P2/c$) | 0.032 | 0.000 | **0.650** | Distinct monoclinic polymorph of $\text{NbFeO}_4$ with lower bulk $E_{\text{hull}}$ (`0.032 eV/at`) and full acid immunity. |
+| **Tier 2 (Near-Miss)** | `mp-1218072` | MP Benchmark | $\text{Ta}_4\text{FeCoO}_{12}$ ($Cmmm$) | 0.009 | 0.038 | **0.669** | Quaternary dual-$3d$ (Fe/Co) tantalate combining low $E_{\text{hull}}$, acid stability, and moderate $\eta_{\text{OER}}$. |
+| **PGM Controls** | `mp-1097041`, `mp-2723` | MP Benchmarks | $\text{IrO}_3$ ($Cmcm$), $\text{IrO}_2$ ($P4_2/mnm$) | 0.000, 0.005 | 0.000, 0.000 | **0.311, 0.359** | Positive experimental controls verifying pipeline recall on known acidic OER catalysts. |
 
 ---
 
@@ -571,7 +622,7 @@ Every stage of this pipeline balances computational wall time (on a 4 GB laptop 
 | **Stage 0: MatterGen** | Reverse diffusion: `~114 s/crystal` on 4 GB GPU (`batch_size=2`). | Increase `batch_size` on larger GPUs (16–24 GB VRAM); use `"chemical_system_energy_above_hull"` to filter unstable phases during generation; enable hard early duplicate rejection (`audit_mode=False`, saves ~15 s/dup but incurs **40% FDR**). | Lower `diffusion_guidance_factor` (`1.2–1.3`) to prevent mode collapse and explore richer polymorphs; keep `audit_mode=True` and deduplicate *after* MACE relaxation (`0%` false rejects). |
 | **Filter 1: Bulk Stability** | MACE-MP CPU relaxation: `~15–30 s/crystal`. | Use `mace-mp (small)`, looser `fmax=0.10 eV/Å`, or run MACE on CUDA GPU (3–5× speedup). | Switch to **Self-Consistent Pure-MACE Hull** (eliminates `+23.8 meV/atom` MP2020 mixing bias); use `mace-mp (large)` or `UMA (omat)` with `fmax=0.01 eV/Å`; verify final shortlist with **spin-polarized DFT+U** (hours/crystal). |
 | **Filter 2: Acid Stability** | Deterministic Pymatgen Pourbaix: `~0.2–1.5 s/crystal` (offline cached). | Coarsen grid (`ph_step=0.5`, `potential_step=0.10`) or evaluate only the 4 extreme corners of the $(\text{pH}, U)$ box (valid since $\Delta G_{\text{pbx}}$ is piecewise linear). | Feed **DFT-relaxed** (not MACE-relaxed) formation energies for borderline materials (`0.05–0.15 eV/at`); couple with **surface Pourbaix diagrams** (modeling surface oxidation/passivation rather than bulk dissolution). |
-| **Filter 3: Surface OER** | **Dominant bottleneck:** `~19–21 min/crystal` with UMA `oc22` (`4×4`, 350 steps); `~110 min` for 4 oxides on CPU MACE. | **Two-stage funnel inside Filter 3:** Fast prescreen (`max_slabs=2, max_sites=2, max_steps=150`, ~5 min/crystal) to prune clearly inactive insulators ($\eta > 1.2\text{ V}$), followed by deep screening only for promising oxides; or compute only `*OH` and `*O` first and estimate `*OOH` via scaling relations. | Increase `max_slabs=6–8` with `(h,k,l)` diversity cap, `max_sites=6`, `max_steps=400`, thicker slabs (`12–15 Å`), and **pre-relax bulk with UMA (`--pre-relax-bulk`)**; add **high `*O` spectator coverage**, **implicit/explicit solvation**, and **spin-polarized DFT+U** verification of the top ~5–10 hits. |
+| **Filter 3: Surface OER** | **Dominant bottleneck:** `~18–19 min/crystal` with UMA `oc22` (`4×4`, 350 steps); `~110 min` for 4 oxides on CPU MACE. | **Two-stage funnel inside Filter 3:** Fast prescreen (`max_slabs=2, max_sites=2, max_steps=150`, ~5 min/crystal) to prune clearly inactive insulators ($\eta > 1.2\text{ V}$), followed by deep screening only for promising oxides; or compute only `*OH` and `*O` first and estimate `*OOH` via scaling relations. | Increase `max_slabs=6–8` with `(h,k,l)` diversity cap, `max_sites=6`, `max_steps=400`, thicker slabs (`12–15 Å`), and **pre-relax bulk with UMA (`--pre-relax-bulk`)**; add **high `*O` spectator coverage**, **implicit/explicit solvation**, and **spin-polarized DFT+U** verification of the top ~5–10 hits. |
 
 ---
 
@@ -579,38 +630,53 @@ Every stage of this pipeline balances computational wall time (on a 4 GB laptop 
 
 Each improvement below is motivated directly by concrete failure modes observed in Section 6:
 
-#### Priority 1 — Immediate Zero/Low-Cost Bug Fixes (High Impact, < 1 Day)
+#### Priority 1 — Immediate Zero/Low-Cost Bug Fixes
 1. **Fix Quaternary Cache Unary Fallback in `src/filters/bulk_stability/hull.py`:**
    * *Problem observed (Section 6.2):* Three quaternary caches (`Ni-O-Sb-Sn`, `Mn-O-Sn-Ta`, `Co-O-Ta-Ti`) lacked the unary `O` reference entry, causing **26 valid MatterGen crystals** to drop out with `bulk_e_hull = NaN`.
    * *Fix:* Update `hull.py` so that after loading an exact `<chemsys>.json.gz` file, it verifies all constituent elements have unary terminal entries and automatically merges missing unaries/subsystems from other files in `data/mp_cache/` (and update `scripts/00_download_mp_refs.py` to always include `O` and metal unaries). Re-running `--recompute-hull` recovers all 26 crystals in `< 1 minute`.
 2. **Add Convergence & Physical-Energy Sanity Guard in `hull.py`:**
    * *Problem observed (Section 6.2):* Unconverged `matgen-00071` exploded to `-2.54 × 10^10 eV` and falsely passed Filters 1 and 2 (`bulk_pass=True`, `acid_pass=True`).
    * *Fix:* Require `converged == True` (or `max_force <= 0.25 eV/Å`) and plausible per-atom energy bounds (e.g., `-25 <= energy_per_atom_ev <= +5 eV/atom`) before marking `bulk_pass = True`.
-3. **Add Per-`(h,k,l)` Termination Diversity Cap in `src/filters/surface_activity/slabs.py`:**
-   * *Problem observed (Section 6.4):* On `matgen-00133`, all 4 slab slots were consumed by 4 shift terminations of `[0, 1, 0]`, skipping other low-index facets completely.
-   * *Fix:* Add `max_terminations_per_hkl: int = 2` (default `1` or `2`) to `SlabConfig` so `max_slabs=4` guarantees at least 2–4 distinct crystallographic orientations (e.g., `(100)`, `(001)`, `(110)`, `(101)`).
+3. **Add Per-`(h,k,l)` Termination Diversity Cap & Deterministic Symmetrization in `src/filters/surface_activity/slabs.py`:**
+   * *Problems observed (Section 6.5B):* On `matgen-00133`, all 4 slab slots were consumed by 4 shift terminations of `[0, 1, 0]`, skipping other low-index facets completely. Furthermore, structurally identical relaxed duplicates `matgen-00059` and `matgen-00118` ($Cmmm$ $\text{NbFeO}_4$, `RMS = 0.00044`) diverged by `142 mV` (`0.708 V` vs. `0.565 V`) because sub-mÅ coordinate noise altered slab/site tie-breaking.
+   * *Fix:* Add `max_terminations_per_hkl: int = 2` (default `1` or `2`) to `SlabConfig` so `max_slabs=4` guarantees at least 2–4 distinct crystallographic orientations (e.g., `(100)`, `(001)`, `(110)`, `(101)`), and symmetrize relaxed bulk cells (`SpacegroupAnalyzer.get_refined_structure()`) prior to slab cleavage so identical crystals always generate identical slab queues.
 
-#### Priority 2 — Medium-Term Accuracy Upgrades (1–2 Weeks)
+#### Priority 2 — Medium-Term Accuracy Upgrades
 4. **Implement the Self-Consistent Pure-MACE Convex Hull (`docs/future_steps/self_consistent_bulk_filter_spec.md`):**
    * *Motivation:* Pre-relaxing the `165` unique competing reference phases in `data/mp_cache/` with `MACE-MP` (~1.4 hours on CPU, ~15 min on GPU — a one-time investment) eliminates cross-method DFT/MACE mixing and `MaterialsProject2020Compatibility` Hubbard-$U$ approximations entirely, directly targeting the `+23.8 meV/atom` systematic bias.
 5. **Continuous Tiered Scoring Instead of Hard Binary Cutoffs:**
-   * *Motivation:* `mp-31755` ($\text{Ta}_2\text{FeO}_6$, `0.572 V`) and `mp-1705` ($\text{Sb}_2\text{O}_5$, `0.548 V`) sit right outside `0.50 V`, and MLIP surface errors are typically `~0.10–0.15 eV`. Adopting tiered flags (**Tier 1 Strong:** $\eta \le 0.50\text{ V}$; **Tier 2 Promising/DFT-Check:** $0.50 < \eta \le 0.70\text{ V}$) prevents near-miss catalysts from being discarded by model noise.
+   * *Motivation:* Six earth-abundant dual-pass oxides (`mp-1705` $\text{Sb}_2\text{O}_5$ `0.548 V`, `matgen-00118` $\text{NbFeO}_4$ `0.565 V`, `mp-31755` $\text{Ta}_2\text{FeO}_6$ `0.572 V`, `mp-32308` $\text{Ta}_2\text{NiO}_6$ `0.597 V`, `matgen-00113` $\text{NbFeO}_4$ `0.650 V`, and `mp-1218072` $\text{Ta}_4\text{FeCoO}_{12}$ `0.669 V`) sit just above `0.50 V`, well within typical MLIP surface error bars (`~0.10–0.15 eV`) and facet-sampling variance. Adopting tiered flags (**Tier 1 Strong:** $\eta \le 0.50\text{ V}$; **Tier 2 Promising/DFT-Check:** $0.50 < \eta \le 0.70\text{ V}$) prevents high-value candidates from being discarded by a single hard cutoff.
 6. **Two-Stage Hierarchical Screening Inside Filter 3:**
    * Run a fast UMA triage (`2` distinct `(h,k,l)` slabs × `2` sites, `150` steps, ~4–5 min/crystal) to prune clearly inactive oxides ($\eta > 1.1\text{ V}$), then automatically promote promising candidates ($\eta \le 0.9\text{ V}$) to full `6`-slab / `6`-site / `350`-step evaluation. This cuts average wall time by ~2–3× while *increasing* facet coverage on top candidates.
-7. **Post-Relaxation Deduplication & Duplicate Removal in `materials_db.csv`:**
-   * Periodically cluster relaxed MatterGen structures with `StructureMatcher` against both benchmarks and each other (e.g., flagging `matgen-00019` == `mp-390` anatase $\text{TiO}_2$) so expensive Filter 3 GPU time is never spent twice on the same polymorph.
+7. **Post-Relaxation Deduplication Before Filter 3:**
+   * *Problem observed (Section 6.5B):* Three of the nine MatterGen Filter 3 runs evaluated post-relaxation duplicates (`matgen-00019` == `mp-390`, `matgen-00079` == `matgen-00064`, and `matgen-00118` == `matgen-00059`), consuming ~60 minutes of redundant GPU time.
+   * *Fix:* Run automated `StructureMatcher` clustering on relaxed dual-pass structures in `materials_db.csv` *before* launching Filter 3 so expensive surface screening runs only once per unique crystal polymorph.
+8. **GPU Memory Hygiene, Per-Crystal Checkpointing in Filters 1–2 & Linux Cluster Deployment:**
+   * *Problem observed:* Extended unattended multi-hour CUDA runs on the 4 GB Windows laptop GPU (`RTX A1000`, `torch 2.13.0+cu130`) encountered kernel-mode driver crashes (`BSOD 0x0000001E / STATUS_ACCESS_VIOLATION`) after ~2–4 hours of continuous load. Although Filter 3's per-crystal checkpointing preserved 100% of completed crystals, uninterrupted high-throughput campaigns require greater runtime stability.
+   * *Fix:* Insert explicit `gc.collect()` and `torch.cuda.empty_cache()` calls between crystals in `04_run_surface_filter.py`, extend per-crystal database checkpointing to `02_run_bulk_filter.py` and `03_run_acid_filter.py`, and deploy large production batches onto Linux GPU cluster nodes with higher VRAM (`batch_size` scaling for MatterGen and parallel crystal workers for UMA).
 
-#### Priority 3 — Deeper Catalysis Physics (Longer-Term Research Extensions)
-8. **Operating Surface Coverage (`*O` Spectators) & Solvation Corrections in Filter 3:**
+#### Priority 3 — Deeper Catalysis Physics & Generative Exploration (Longer-Term Research Extensions)
+9. **Operating Surface Coverage (`*O` Spectators) & Solvation Corrections in Filter 3:**
    * Under OER anode voltages ($> 1.5\text{ V}_{\text{RHE}}$), active metal-oxide surfaces are rarely bare — bridge sites are typically oxidized (`*O`-covered), and surrounding liquid water stabilizes `*OOH` via hydrogen bonding (~`0.2–0.3 eV`). Modeling a pre-oxidized surface (surface Pourbaix termination) and adding calibrated solvation corrections (or explicit water bilayers for final hits) directly resolves the bare-slab `RuO2` (`0.724 V`) discrepancy.
-9. **Lattice Oxygen Mechanism (LOM) & Electrical Conductivity Screening:**
-   * Some high-activity acidic OER oxides operate via lattice-oxygen participation rather than pure AEM, and practical catalysts also need electrical conductivity (small DFT band gap / metallic DOS). Adding a fast electronic band-gap check (e.g., via `MEGNet`/`CHGNet` or DFT) on dual-pass candidates would filter out wide-gap insulators (like pure $\text{Ta}_2\text{Nb}_3\text{O}_{12}$) before running 20-minute surface relaxations.
+10. **Lattice Oxygen Mechanism (LOM) & Electrical Conductivity Screening:**
+    * Some high-activity acidic OER oxides operate via lattice-oxygen participation rather than pure AEM, and practical catalysts also need electrical conductivity (small DFT band gap / metallic DOS). Adding a fast electronic band-gap check (e.g., via `MEGNet`/`CHGNet` or DFT) on dual-pass candidates would filter out wide-gap insulators (like pure $\text{Ta}_2\text{Nb}_3\text{O}_{12}$, `2.22 V`, or $\text{Nb}_2\text{O}_5$ / $\text{Ta}_2\text{O}_5$, `> 1.07 V`) before running 20-minute surface relaxations.
+11. **Mitigating MatterGen Prototype Repetition & Scaling Generative Diversity:**
+    * *Problem observed (Sections 2.5 & 6.5B):* Even after lowering `diffusion_guidance_factor` from `2.0` to `1.6`, MatterGen repeatedly converged onto the same low-energy prototypes inside constrained ternary spaces—three of the nine dual-pass generated structures were post-relaxation repeats (`matgen-00064` == `matgen-00079` $Cmmm$ $\text{TiMnO}_4$, `matgen-00059` == `matgen-00118` $Cmmm$ $\text{NbFeO}_4$, and `matgen-00019` == `mp-390` anatase $\text{TiO}_2$). At larger generation scales (thousands of crystals), unchecked prototype repetition causes diminishing returns in novel discoveries per GPU hour and warrants dedicated investigation.
+    * *Model and sampling levers for greater structural variety:*
+      * **Guidance and stochasticity tuning:** Systematically sweep lower `diffusion_guidance_factor` settings (`1.0–1.3`), vary random seeds across batches, and adjust reverse-diffusion stochasticity (e.g., corrector/Langevin noise levels in the MatterGen sampler) to escape dominant ground-state basins.
+      * **Metastable-target conditioning & model diversity:** Benchmark the `chemical_system_energy_above_hull` checkpoint using a modest nonzero stability target (e.g., `0.03–0.06 eV/atom`) to encourage novel metastable polymorphs rather than collapsing onto known $0.00\text{ eV/atom}$ ground states; complement MatterGen with space-group conditioning, domain-specific fine-tuning on acid-stable oxide prototypes, or an independent generative/enumeration backend (such as `DiffCSP` or targeted cation-substitution templates).
+    * *Expanding to larger and richer chemical spaces:*
+      * Simple ternary spaces (`Ti-Mn-O`, `Nb-Fe-O`) have relatively few distinct stable structural basins, making mode collapse inherently more likely. Shifting generation budgets toward **quaternary (4-element) and quinary (5-element) spaces** and introducing additional acid-tolerant host or dopant elements (e.g., `W`, `Mo`, `Zr`, `Hf`, `Bi`, `Ce`, or broader combinations of `Ti/Ta/Nb/Sn/Sb` with `Mn/Fe/Co/Ni/Cr`) opens an exponentially larger configuration space where repeated structures become far rarer.
+    * *Downstream implications for Filters 1, 2, and 3:*
+      * **Filter 1 (Bulk Stability):** Expanding chemical spaces requires caching all constituent unary, binary, ternary, and higher-order Materials Project reference phases in `data/mp_cache/` (making the unary-fallback fix in Item 1 mandatory). Higher-order phase diagrams also introduce more competing decomposition pathways—typically reducing the raw bulk pass rate—and produce larger, lower-symmetry unit cells that require higher `FIRE` step limits (`max_steps > 200`) and expand the reference pool if a self-consistent pure-MACE hull (Item 4) is built.
+      * **Filter 2 (Acid Stability):** Pourbaix diagram construction scales combinatorially with the number of non-H/O elements. While binary and ternary oxides evaluate in `< 1 s`, 4- and 5-metal Pourbaix diagrams involve far more multi-entry solid/ion combinations, increasing both MP API cache sizes and Pymatgen solver runtime, and requiring verification that newly added elements have reliable aqueous ion thermochemical data in Pymatgen.
+      * **Filter 3 (Surface OER Activity):** Lower-symmetry, multi-element quaternary/quinary crystals generally yield larger slabs and many chemically inequivalent surface metal sites (`Ti` vs. `Ta` vs. `Co` vs. `Mn` terminations). This increases per-crystal UMA runtime toward the `30–60+ min` regime and raises the risk that a fixed `max_slabs=4, max_sites=4` budget misses the catalytically active site—amplifying the importance of per-`(h,k,l)` termination diversity (Item 3), two-stage hierarchical surface triage (Item 6), post-relaxation deduplication (Item 7), and multi-GPU cluster execution (Item 8).
 
 ---
 
 ### 7.3 Proposed Validation Roadmap (Filters 2, 3 & End-to-End Blind Benchmark)
 
-Because only Filter 1 has been rigorously benchmarked against ground-truth data so far, the following three-part validation plan should be executed before claiming experimental discovery readiness:
+Because only Filter 1 has been benchmarked against ground-truth data so far, the following three-part validation plan should be executed before starting to use the pipeline for its purpose:
 
 #### 1. Filter 2 Validation (Pourbaix Accuracy & Kinetic Gap)
 * **MACE-Fed vs. Pure-DFT Pourbaix Sensitivity Audit:** Evaluate all `346` bulk-passing MP benchmark oxides twice through Filter 2 — once with MACE-MP `e_form_per_atom_ev` (`mode="generated"`, current pipeline) and once with native Materials Project DFT energies (`mode="mp-id"`). Measure the exact false-negative rate caused by MACE's `+23.8 meV/atom` bias propagating into $\Delta G_{\text{pbx}}$ and determine whether `acid_stability_threshold` should be calibrated slightly (e.g., `0.12–0.13 eV/atom`) when fed by MACE.
@@ -620,7 +686,7 @@ Because only Filter 1 has been rigorously benchmarked against ground-truth data 
 * **Adsorption-Energy Parity Benchmark:** Select ~15–20 diverse oxides spanning valve metals, $3d$ magnetic mixed oxides (`Ti-Mn-O`, `Fe-Nb-O`, `Ta-Co-O`), and PGM references (`IrO2`, `RuO2`). Compute $\Delta G_{*\text{OH}}$, $\Delta G_{*\text{O}}$, $\Delta G_{*\text{OOH}}$, and $\eta_{\text{OER}}$ with **spin-polarized PBE+U (VASP or Quantum ESPRESSO)** on the exact same relaxed slab and active site selected by UMA `oc22`.
 * **Key Validation Metrics:** Measure MAE and Spearman rank correlation ($\rho$) for $\Delta G_{\text{ads}}$ and $\eta_{\text{OER}}$, check whether UMA `oc22` obeys expected oxide scaling relations ($\Delta G_{*\text{OOH}} - \Delta G_{*\text{OH}} \approx 3.2\text{ eV}$), and verify whether magnetic $3d$ oxides (like `matgen-00064` $\text{TiMnO}_4$) suffer spin-state errors similar to those seen in Filter 1.
 
-#### 3. Supervisor's End-to-End Out-of-Distribution (Non-MP) Blind Benchmark
+#### 3. End-to-End Out-of-Distribution (Non-MP) Blind Benchmark
 * **The Data-Leakage Problem:** Both `MACE-MP` (trained on `MPtrj`) and Materials Project convex-hull/Pourbaix caches already contain almost all MP benchmark oxides. Passing `mp-2723` ($\text{IrO}_2$) therefore tests *in-distribution* recall rather than true *generalization* to genuinely novel MatterGen crystals.
 * **Proposed Blind Validation Protocol:** Select **3–5 experimentally well-characterized acidic OER oxides that are NOT present in Materials Project** (for example: newly reported quaternary/doped rutile, pyrochlore, or antimonate OER catalysts from 2023–2026 literature such as substituted $\text{Co}_x\text{Mn}_{1-x}\text{Sb}_2\text{O}_6$, $\text{Ti}$-stabilized $\text{MnO}_x$ polymorphs, or $\text{Ta}/\text{Nb}$-doped mixed oxides taken from ICSD/COD/crystallographic supplementary files — or, as a complementary controlled test, perform **strict leave-one-out holdouts** by stripping a known non-MP-trained polymorph from `data/mp_cache/`).
 * **Execution & Acceptance Criteria:** Feed the raw unrelaxed CIF directly into `scripts/run_screening_pipeline.py` (Filters 1 → 2 → 3) completely blind, without manual intervention, and compare:
@@ -628,8 +694,6 @@ Because only Filter 1 has been rigorously benchmarked against ground-truth data 
   2. Predicted $E_{\text{hull}}$ vs. known synthesizability (should pass $\le 0.08\text{ eV/atom}$).
   3. Predicted $\Delta G_{\text{pbx, max}}$ vs. experimental acidic durability (should match observed stability/corrosion behavior).
   4. Predicted $\eta_{\text{OER}}$ and active facet vs. published DFT/experimental overpotential rankings.
-
-> *Placeholder Note:* Any additional failure modes or unexpected chemical trends uncovered in tomorrow's Option B 25-crystal run will be integrated directly into Sections 7.2 and 7.3 once the data are available.
 
 ---
 

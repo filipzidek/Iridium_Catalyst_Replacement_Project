@@ -1,0 +1,26 @@
+material_id,formula,chemsys,bulk_pass,acid_pass,bulk_e_hull_ev_per_atom,acid_delta_g_pbx_max_ev_per_atom,bulk_converged,surface_pass,relaxed_cif_path
+mp-1595,Nb2O5,Nb,True,True,0.00517,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-1595_relaxed.cif
+mp-32308,Ni2O12Ta4,Ni-Ta,True,True,0.00596,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-32308_relaxed.cif
+matgen-00113,Fe2Nb2O8,Fe-Nb,True,True,0.03168,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\matgen-00113_relaxed.cif
+mp-554791,O32Ru8,Ru,True,True,0.00715,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-554791_relaxed.cif
+mp-1238961,O5Ta2,Ta,True,True,0.00765,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-1238961_relaxed.cif
+matgen-00121,Fe2Nb4O12,Fe-Nb,True,True,0.04206,0.03524,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\matgen-00121_relaxed.cif
+mp-554278,O8Ti4,Ti,True,True,0.00819,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-554278_relaxed.cif
+mp-1218072,Co2Fe2O24Ta8,Co-Fe-Ta,True,True,0.00894,0.03837,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-1218072_relaxed.cif
+matgen-00059,Fe2Nb2O8,Fe-Nb,True,True,0.05493,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\matgen-00059_relaxed.cif
+mp-1272680,Co4O8,Co,True,True,0.00954,0.01799,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-1272680_relaxed.cif
+mp-505271,Ni4O24Sb8,Ni-Sb,True,True,0.01075,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-505271_relaxed.cif
+matgen-00118,Fe2Nb2O8,Fe-Nb,True,True,0.05502,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\matgen-00118_relaxed.cif
+mp-1217062,Nb6O21Ti3,Nb-Ti,True,True,0.01147,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-1217062_relaxed.cif
+mp-1041584,O8Sn4,Sn,True,True,0.01168,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-1041584_relaxed.cif
+matgen-00079,Mn2O8Ti2,Mn-Ti,True,True,0.06248,0.07616,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\matgen-00079_relaxed.cif
+mp-505009,Fe4O24Sb8,Fe-Sb,True,True,0.01437,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-505009_relaxed.cif
+mp-22576,Mn6O36Sb12,Mn-Sb,True,True,0.01527,0.08021,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-22576_relaxed.cif
+mp-31517,Co4O24Ta8,Co-Ta,True,True,0.01606,0.00649,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-31517_relaxed.cif
+mp-1173143,Fe6O36Ta12,Fe-Ta,True,True,0.01634,0.08475,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-1173143_relaxed.cif
+mp-504552,Co4Nb8O24,Co-Nb,True,True,0.01744,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-504552_relaxed.cif
+mp-22366,Fe4Nb8O24,Fe-Nb,True,True,0.01894,0.01212,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-22366_relaxed.cif
+mp-1221926,Fe3MnNb8O24,Fe-Mn-Nb,True,True,0.0201,0.05715,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-1221926_relaxed.cif
+mp-766163,O20Sn9Ti,Sn-Ti,True,True,0.02238,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-766163_relaxed.cif
+mp-1216868,Fe2O12Sb2Ti2,Fe-Sb-Ti,True,True,0.02252,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-1216868_relaxed.cif
+mp-22198,Nb8Ni4O24,Nb-Ni,True,True,0.02301,0.0,True,,C:\Users\Filip Zidek\Documents\Ir_Replacement_Project\results\01_bulk_stability\relaxed_cifs\mp-22198_relaxed.cif

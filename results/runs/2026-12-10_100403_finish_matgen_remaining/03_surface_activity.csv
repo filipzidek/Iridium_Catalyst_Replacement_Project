@@ -1,0 +1,4 @@
+material_id,formula,status,backend,model_used,matching_mode,surface_pass,overpotential_V,limiting_potential_V,dG1_eV,dG2_eV,dG3_eV,dG4_eV,dG_OH_eV,dG_O_eV,dG_OOH_eV,best_slab_id,best_site_type,n_slabs_evaluated,n_configs_evaluated,n_qc_passed,wall_time_s,error
+matgen-00059,NbFeO4,ok,fairchem,uma-s-1p2p1,same_site,False,0.7077,1.9377,1.9377,1.4155,0.9045,0.6623,1.9377,3.3532,4.2577,matgen-00059_hkl_1_0_1_t07,ontop_s01,4,42,30,1536.926,
+matgen-00079,TiMnO4,ok,fairchem,uma-s-1p2p1,same_site,True,0.4305,1.6605,1.5746,1.167,1.6605,0.5179,1.5746,2.7416,4.4021,matgen-00079_hkl_1_0_0_t01,bridge_s00,4,45,35,1194.219,
+matgen-00118,NbFeO4,ok,fairchem,uma-s-1p2p1,same_site,False,0.5653,1.7953,1.7953,1.6212,0.6119,0.8916,1.7953,3.4165,4.0284,matgen-00118_hkl_1_1_0_t05,bridge_s02,4,42,35,658.92,

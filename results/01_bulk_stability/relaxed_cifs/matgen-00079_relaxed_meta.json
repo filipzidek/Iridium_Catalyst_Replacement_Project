@@ -26,5 +26,16 @@
     "MnO4[-1]",
     "TiMnO4(s)",
     "TiO2(s)"
-  ]
+  ],
+  "surface_pass": true,
+  "surface_best_slab": "matgen-00079_hkl_1_0_0_t01",
+  "surface_best_site": "bridge_s00",
+  "surface_limiting_potential_V": 1.6605,
+  "surface_overpotential_V": 0.4305,
+  "surface_dG1_eV": 1.5746,
+  "surface_dG2_eV": 1.167,
+  "surface_dG3_eV": 1.6605,
+  "surface_dG4_eV": 0.5179,
+  "surface_backend": "fairchem",
+  "surface_model": "uma-s-1p2p1"
 }

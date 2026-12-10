@@ -1,15 +1,15 @@
 {
   "material_id": "matgen-00079",
-  "formula": "Mn2O8Ti2",
+  "formula": "TiMnO4",
   "chemsys": "Mn-Ti",
   "relaxed_cif_path": "C:\\Users\\Filip Zidek\\Documents\\Ir_Replacement_Project\\results\\01_bulk_stability\\relaxed_cifs\\matgen-00079_relaxed.cif",
-  "updated_at": "2026-12-03T23:24:45",
+  "updated_at": "2026-12-10T10:49:44",
   "summary": {
     "bulk_pass": true,
     "acid_pass": true,
-    "surface_pass": null,
-    "filters_passed_count": 2,
-    "passed_all": false
+    "surface_pass": true,
+    "filters_passed_count": 3,
+    "passed_all": true
   },
   "filter_bulk": {
     "material_id": "matgen-00079",
@@ -45,6 +45,12 @@
       "run_id": "2026-12-03_231134_overnight_uma",
       "timestamp": "2026-12-03T23:24:45",
       "status": "ok"
+    },
+    {
+      "stage": "surface",
+      "run_id": "2026-12-10_100403_finish_matgen_remaining",
+      "timestamp": "2026-12-10T10:49:44",
+      "status": "ok"
     }
   ],
   "filter_acid": {
@@ -68,5 +74,38 @@
     "points_evaluated": 221,
     "wall_time_s": 0.396,
     "run_id": "2026-12-03_231134_overnight_uma"
+  },
+  "filter_surface": {
+    "material_id": "matgen-00079",
+    "formula": "TiMnO4",
+    "status": "ok",
+    "backend": "fairchem",
+    "model_used": "uma-s-1p2p1",
+    "matching_mode": "same_site",
+    "best_slab_id": "matgen-00079_hkl_1_0_0_t01",
+    "best_site_type": "bridge_s00",
+    "slab_miller_index": [
+      1,
+      0,
+      0
+    ],
+    "dG_OH_eV": 1.5746,
+    "dG_O_eV": 2.7416,
+    "dG_OOH_eV": 4.4021,
+    "dG1_eV": 1.5746,
+    "dG2_eV": 1.167,
+    "dG3_eV": 1.6605,
+    "dG4_eV": 0.5179,
+    "limiting_potential_V": 1.6605,
+    "overpotential_V": 0.4305,
+    "overpotential_threshold_V": 0.5,
+    "surface_pass": true,
+    "n_slabs_evaluated": 4,
+    "n_configs_evaluated": 45,
+    "n_qc_passed": 35,
+    "gas_H2O_eV": -14.062452,
+    "gas_H2_eV": -6.712576,
+    "wall_time_s": 1194.219,
+    "run_id": "2026-12-10_100403_finish_matgen_remaining"
   }
 }

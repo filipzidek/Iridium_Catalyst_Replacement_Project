@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-09_233711_option_b_uma",
+  "created_at": "2026-12-09T23:37:11",
+  "stages": {
+    "overnight_queue": {
+      "mp_dual_pass": 129,
+      "matgen_dual_pass": 5,
+      "matgen_bulk_only_fallback": 0,
+      "total_queued": 134,
+      "mp_per_matgen": 2,
+      "queue_csv": "results\\runs\\2026-12-09_233711_option_b_uma\\overnight_surface_queue.csv",
+      "uma_model": "uma-s-1p2p1",
+      "uma_task": "oc22",
+      "max_slabs": 4,
+      "max_sites": 4,
+      "max_steps": 350
+    },
+    "surface_activity": {
+      "input_csv": "results\\runs\\2026-12-09_233711_option_b_uma\\overnight_surface_queue.csv",
+      "cifs": null,
+      "backend": "fairchem",
+      "model_provenance": {
+        "backend": "fairchem",
+        "model": "uma-s-1p2p1",
+        "task": "oc22",
+        "inference_settings": "batch",
+        "device": "cuda",
+        "package_version": "2.26.0"
+      },
+      "overpotential_threshold_V": 0.5,
+      "mock_mode": false,
+      "total": 25,
+      "completed": 8,
+      "passed": 0,
+      "failed": 8,
+      "interrupted": false,
+      "wall_time_s": 7984.96
+    }
+  },
+  "updated_at": "2026-12-10T01:50:36"
+}
